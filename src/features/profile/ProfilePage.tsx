@@ -10,6 +10,7 @@ import { TopBar } from '../../components/TopBar';
 import { LEVELS } from '../../content/schema';
 import { isLevelUnlocked } from '../../lib/progress';
 import { addDays, currentStreak, dayKey } from '../../lib/scoring';
+import { sfx, setSfxEnabled } from '../../lib/sound';
 import { speak } from '../../lib/speech';
 
 const GOALS = [10, 20, 30, 50, 80];
@@ -88,6 +89,25 @@ export function ProfilePage() {
                 </button>
               ))}
             </div>
+          </div>
+          <div className="mb-4 flex items-center gap-3 rounded-2xl border-2 border-line bg-white p-4">
+            <div className="flex-1">
+              <div className="font-bold">{t.profile.sfx}</div>
+              <div className="text-sm font-semibold text-muted">{t.profile.sfxDesc}</div>
+            </div>
+            <button
+              role="switch"
+              aria-checked={p.sfx}
+              aria-label={t.profile.sfx}
+              onClick={() => {
+                p.setSfx(!p.sfx);
+                setSfxEnabled(!p.sfx);
+                if (!p.sfx) sfx.correct();
+              }}
+              className={`relative h-9 w-16 shrink-0 rounded-full transition-colors ${p.sfx ? 'bg-brand' : 'bg-line'}`}
+            >
+              <span className={`absolute top-1 h-7 w-7 rounded-full bg-white shadow transition-all ${p.sfx ? 'left-8' : 'left-1'}`} />
+            </button>
           </div>
           <div className="mb-4 rounded-2xl border-2 border-line bg-white p-4">
             <div className="mb-2 font-bold">{t.profile.accent}</div>

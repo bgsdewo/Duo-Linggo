@@ -2,6 +2,7 @@ import { useCallback, useMemo, useRef } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
 import { t } from '../../app/strings';
 import { useProgress } from '../../app/store';
+import { useCelebrate } from '../../app/celebrate';
 import { findLesson, units } from '../../lib/content';
 import { shuffle } from '../../lib/lessons';
 import { accuracy, dayKey, lessonXp } from '../../lib/scoring';
@@ -37,6 +38,7 @@ export function LessonPage() {
       const acc = accuracy(r.firstTryCorrect, r.total);
       st.addXp(xp);
       st.completeLesson(lessonId, acc);
+      useCelebrate.getState().set(lessonId);
       const s = useProgress.getState();
       const state: ResultState = {
         kind: 'lesson',

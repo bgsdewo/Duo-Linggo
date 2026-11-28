@@ -6,6 +6,7 @@ import { ProgressBar } from '../../components/ProgressBar';
 import { Sheet } from '../../components/Sheet';
 import type { Question } from '../../content/schema';
 import { checkAnswer, correctAnswerText, type Response } from '../../lib/answer';
+import { sfx } from '../../lib/sound';
 import { QuestionView } from './QuestionView';
 
 export interface QuizResult {
@@ -37,6 +38,7 @@ export function QuizRunner({ questions, requeue, onAnswer, onFinish, onQuit, hea
   const [cleared, setCleared] = useState<Set<string>>(new Set());
   const [outcomes, setOutcomes] = useState<Map<string, boolean>>(new Map());
   const [confirmQuit, setConfirmQuit] = useState(false);
+  const [combo, setCombo] = useState(0);
 
   const q = queue[0];
   const total = questions.length;
@@ -46,6 +48,9 @@ export function QuizRunner({ questions, requeue, onAnswer, onFinish, onQuit, hea
     if (!q || !response || feedback) return;
     const correct = checkAnswer(q, response);
     setFeedback({ correct });
+    setCombo((c) => (correct ? c + 1 : 0));
+    if (correct) sfx.correct();
+    else sfx.wrong();
     if (!outcomes.has(q.id)) setOutcomes(new Map(outcomes).set(q.id, correct));
     onAnswer?.(q, correct);
   }, [q, response, feedback, outcomes, onAnswer]);
@@ -104,7 +109,9 @@ export function QuizRunner({ questions, requeue, onAnswer, onFinish, onQuit, hea
 
       <main className="flex-1 px-5 pb-48 pt-6">
         {context && <div className="mb-5">{context}</div>}
+        <div className={feedback && !feedback.correct ? 'animate-shake' : ''}>
         <QuestionView key={`${q.id}-${step}`} question={q} locked={!!feedback} onResponse={setResponse} />
+        </div>
       </main>
 
       <footer
@@ -116,8 +123,11 @@ export function QuizRunner({ questions, requeue, onAnswer, onFinish, onQuit, hea
           {feedback && (
             <div className="animate-pop mb-3" role="status" aria-live="polite">
               <div className={`flex items-center gap-2 text-xl font-black ${feedback.correct ? 'text-brand-dark' : 'text-wrong'}`}>
-                {feedback.correct ? <CircleCheck size={28} strokeWidth={2.6} /> : <CircleX size={28} strokeWidth={2.6} />}
+                {feedback.correct ? <CircleCheck size={28} strokeWidth={2.6} className="animate-bounce-in" /> : <CircleX size={28} strokeWidth={2.6} />}
                 {feedback.correct ? praise : t.lesson.wrong}
+                {feedback.correct && combo >= 3 && (
+                  <span className="animate-bounce-in ml-auto rounded-full bg-streak px-3 py-1 text-sm text-white">{t.lesson.combo(combo)}</span>
+                )}
               </div>
               {!feedback.correct && (
                 <p className="mt-1 font-bold text-wrong">

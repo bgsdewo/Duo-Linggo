@@ -10,6 +10,8 @@ import { unitsOf } from '../../lib/content';
 import { shuffle } from '../../lib/lessons';
 import { isLevelUnlocked } from '../../lib/progress';
 import { LEVEL_EXAM_PASS, XP_PER_CORRECT } from '../../lib/scoring';
+import { Confetti } from '../../components/Confetti';
+import { sfx } from '../../lib/sound';
 import { QuizRunner, type QuizResult } from '../lesson/QuizRunner';
 
 const EXAM_SIZE = 20;
@@ -39,6 +41,8 @@ export function LevelExamPage() {
     st.recordExam(lvl, s);
     st.addXp(r.firstTryCorrect * XP_PER_CORRECT);
     setScore(s);
+    if (s >= LEVEL_EXAM_PASS) sfx.complete();
+    else sfx.wrong();
     setPhase('result');
   }, [lvl]);
 
@@ -62,7 +66,8 @@ export function LevelExamPage() {
           </>
         ) : (
           <>
-            <h2 className={`text-3xl font-black ${passed ? 'text-brand' : 'text-wrong'}`}>{passed ? t.exam.passed : t.exam.failed}</h2>
+            {passed && <Confetti />}
+            <h2 className={`animate-bounce-in text-3xl font-black ${passed ? 'text-brand' : 'text-wrong'}`}>{passed ? t.exam.passed : t.exam.failed}</h2>
             <p className="text-5xl font-black">{Math.round(score * 100)}%</p>
             <p className="font-semibold text-muted">{passed ? (next ? t.exam.passedDesc(next) : '') : t.exam.failedDesc}</p>
             <div className="mt-auto flex flex-col gap-3">

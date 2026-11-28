@@ -1,4 +1,5 @@
 import type { ButtonHTMLAttributes } from 'react';
+import { sfx } from '../lib/sound';
 
 interface Props extends ButtonHTMLAttributes<HTMLButtonElement> {
   selected?: boolean;
@@ -6,7 +7,7 @@ interface Props extends ButtonHTMLAttributes<HTMLButtonElement> {
 }
 
 /** Tappable answer chip / option card */
-export function Chip({ selected, state, className = '', ...rest }: Props) {
+export function Chip({ selected, state, className = '', onClick, ...rest }: Props) {
   let cls = 'bg-white border-line text-ink';
   let shadow = '#E3E7DF';
   if (selected) { cls = 'bg-[#E7F5FF] border-audio text-audio'; shadow = '#A5D0F5'; }
@@ -16,6 +17,10 @@ export function Chip({ selected, state, className = '', ...rest }: Props) {
   return (
     <button
       {...rest}
+      onClick={(e) => {
+        sfx.tap();
+        onClick?.(e);
+      }}
       style={{ '--shadow': shadow } as React.CSSProperties}
       className={`btn3d min-h-[44px] rounded-btn border-2 px-4 py-2 font-bold text-[16px] ${cls} ${className}`}
     />

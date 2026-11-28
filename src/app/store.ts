@@ -17,6 +17,8 @@ export interface ProgressData {
   streak: StreakState;
   dailyGoal: number;
   accent: Accent;
+  /** sound effects + vibration */
+  sfx: boolean;
   completedLessons: Record<string, LessonRecord>;
   /** best level-exam score (0..1) per level */
   examScores: Partial<Record<Level, number>>;
@@ -36,6 +38,7 @@ interface ProgressActions {
   recordExamPrep: (setId: string, score: number) => void;
   setDailyGoal: (n: number) => void;
   setAccent: (a: Accent) => void;
+  setSfx: (on: boolean) => void;
   importData: (d: ProgressData) => void;
   resetAll: () => void;
 }
@@ -46,6 +49,7 @@ const initial: ProgressData = {
   streak: { streak: 0, lastGoalDay: null },
   dailyGoal: DEFAULT_DAILY_GOAL,
   accent: 'en-US',
+  sfx: true,
   completedLessons: {},
   examScores: {},
   placementDone: false,
@@ -98,6 +102,7 @@ export const useProgress = create<ProgressData & ProgressActions & { hydrated: b
         setState({ dailyGoal: n, streak: updateStreak(s.streak, s.xpByDay[today] ?? 0, n, today) });
       },
       setAccent: (accent) => setState({ accent }),
+      setSfx: (sfx) => setState({ sfx }),
       importData: (d) => setState({ ...initial, ...d }),
       resetAll: () => setState({ ...initial }),
     }),

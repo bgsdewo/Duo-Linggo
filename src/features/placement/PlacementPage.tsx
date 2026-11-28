@@ -9,6 +9,7 @@ import { TopBar } from '../../components/TopBar';
 import type { Level } from '../../content/schema';
 import { placement } from '../../lib/content';
 import { placementLevel } from '../../lib/placement';
+import { sfx } from '../../lib/sound';
 import { QuizRunner } from '../lesson/QuizRunner';
 
 export function PlacementPage() {
@@ -28,6 +29,7 @@ export function PlacementPage() {
           const res = placementLevel(placement.questions, r.outcomes);
           setPlacement(res.level);
           setResult(res);
+          sfx.complete();
           setPhase('result');
         }}
       />
@@ -51,7 +53,7 @@ export function PlacementPage() {
         )}
         {phase === 'result' && result && (
           <>
-            <h2 className="text-center text-3xl font-black text-audio">{t.placement.resultLevel(result.level)}</h2>
+            <h2 className="animate-bounce-in text-center text-3xl font-black text-audio">{t.placement.resultLevel(result.level)}</h2>
             <p className="text-center font-semibold text-muted">{t.placement.resultDesc}</p>
             <div className="rounded-2xl border-2 border-line bg-white p-4">
               <h3 className="mb-3 text-sm font-black uppercase text-muted">{t.placement.perLevel}</h3>

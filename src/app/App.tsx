@@ -1,4 +1,6 @@
+import { useEffect } from 'react';
 import { HashRouter, Outlet, Route, Routes } from 'react-router-dom';
+import { setSfxEnabled } from '../lib/sound';
 import { BottomNav } from '../components/BottomNav';
 import { LevelExamPage } from '../features/exam/LevelExamPage';
 import { ExamPrepPage } from '../features/exam/ExamPrepPage';
@@ -28,6 +30,8 @@ function TabsLayout() {
 
 export function App() {
   const hydrated = useProgress((s) => s.hydrated);
+  const sfxOn = useProgress((s) => s.sfx);
+  useEffect(() => setSfxEnabled(sfxOn), [sfxOn]);
   if (!hydrated) return <div className="flex h-full items-center justify-center font-bold text-muted">{t.common.loading}</div>;
   // HashRouter: works on any static host (incl. GitHub Pages) without rewrite rules
   return (

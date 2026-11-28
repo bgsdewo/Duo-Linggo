@@ -10,6 +10,8 @@ import { correctAnswerText } from '../../lib/answer';
 import { getExamSet } from '../../lib/content';
 import { estimateBand, formatBand } from '../../lib/ielts';
 import { speakScript, stopSpeaking, ttsSupported } from '../../lib/speech';
+import { Confetti } from '../../components/Confetti';
+import { sfx } from '../../lib/sound';
 import { QuizRunner, type QuizResult } from '../lesson/QuizRunner';
 
 function Passage({ text }: { text: string }) {
@@ -69,7 +71,8 @@ function ResultView({ set, result, onAgain }: { set: ExamSet; result: QuizResult
     <div className="mx-auto max-w-md">
       <TopBar title={t.examPrep.resultTitle} />
       <main className="px-4 pb-10 pt-6">
-        <div className="mb-5 rounded-2xl border-2 border-audio/40 bg-[#E7F5FF] p-5 text-center">
+        {band >= 6.5 && <Confetti />}
+        <div className="animate-bounce-in mb-5 rounded-2xl border-2 border-audio/40 bg-[#E7F5FF] p-5 text-center">
           <div className="text-sm font-black uppercase text-audio">{t.examPrep.band}</div>
           <div className="text-5xl font-black text-[#1561A8]">{formatBand(band)}</div>
           <div className="mt-1 font-bold text-muted">{t.examPrep.correct(result.firstTryCorrect, result.total)}</div>
@@ -125,6 +128,7 @@ export function ExamSetPage() {
           stopSpeaking();
           recordExamPrep(set.id, r.firstTryCorrect / r.total);
           setResult(r);
+          sfx.complete();
           setPhase('result');
         }}
       />
