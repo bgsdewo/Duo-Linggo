@@ -47,6 +47,28 @@ export function similarity(spoken: string, target: string): number {
 
 export const SPEAK_PASS = 0.75;
 
+/** Dictation of longer sentences (6+ words): one small slip is accepted — the skill is listening, not typing. */
+const DICTATION_PASS = 0.85;
+function dictationClose(input: string, accepted: string[]): boolean {
+  return accepted.some((a) => normalize(a).split(' ').length >= 6 && similarity(input, a) >= DICTATION_PASS);
+}
+
+/**
+ * When speaking questions are turned off (default: browsers like iPhone home-screen apps can't
+ * recognise speech), a speak question becomes a dictation of the same sentence. Same id → SRS intact.
+ */
+export function asDictation(q: Question): Question {
+  if (q.type !== 'speak') return q;
+  return {
+    id: q.id, level: q.level, module: q.module, topic: q.topic, exam: q.exam, skill: q.skill, part: q.part,
+    type: 'listen',
+    prompt: 'Dengarkan lalu tulis kalimatnya',
+    audio: q.target,
+    answer: [q.target],
+    explanation: q.explanation,
+  };
+}
+
 /** The user's response for a question. Shape depends on question type. */
 export type Response =
   | { kind: 'index'; value: number }
@@ -66,7 +88,7 @@ export function checkAnswer(q: Question, r: Response): boolean {
       return r.kind === 'words' && normalize(r.value.join(' ')) === normalize(q.answer);
     case 'listen':
       if (typeof q.answer === 'number') return r.kind === 'index' && r.value === q.answer;
-      return r.kind === 'text' && matchesAny(r.value, q.answer);
+      return r.kind === 'text' && (matchesAny(r.value, q.answer) || dictationClose(r.value, q.answer));
     case 'speak':
       return r.kind === 'speech' && (r.selfConfirmed === true || similarity(r.value, q.target) >= SPEAK_PASS);
     case 'match':

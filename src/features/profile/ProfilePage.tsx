@@ -92,6 +92,21 @@ export function ProfilePage() {
           </div>
           <div className="mb-4 flex items-center gap-3 rounded-2xl border-2 border-line bg-white p-4">
             <div className="flex-1">
+              <div className="font-bold">{t.profile.speakQ}</div>
+              <div className="text-sm font-semibold text-muted">{t.profile.speakQDesc}</div>
+            </div>
+            <button
+              role="switch"
+              aria-checked={p.speakQuestions}
+              aria-label={t.profile.speakQ}
+              onClick={() => p.setSpeakQuestions(!p.speakQuestions)}
+              className={`relative h-9 w-16 shrink-0 rounded-full transition-colors ${p.speakQuestions ? 'bg-brand' : 'bg-line'}`}
+            >
+              <span className={`absolute top-1 h-7 w-7 rounded-full bg-white shadow transition-all ${p.speakQuestions ? 'left-8' : 'left-1'}`} />
+            </button>
+          </div>
+          <div className="mb-4 flex items-center gap-3 rounded-2xl border-2 border-line bg-white p-4">
+            <div className="flex-1">
               <div className="font-bold">{t.profile.sfx}</div>
               <div className="text-sm font-semibold text-muted">{t.profile.sfxDesc}</div>
             </div>

@@ -19,6 +19,8 @@ export interface ProgressData {
   accent: Accent;
   /** sound effects + vibration */
   sfx: boolean;
+  /** speaking questions with the microphone (off → they become dictation) */
+  speakQuestions: boolean;
   completedLessons: Record<string, LessonRecord>;
   /** best level-exam score (0..1) per level */
   examScores: Partial<Record<Level, number>>;
@@ -45,6 +47,7 @@ interface ProgressActions {
   setDailyGoal: (n: number) => void;
   setAccent: (a: Accent) => void;
   setSfx: (on: boolean) => void;
+  setSpeakQuestions: (on: boolean) => void;
   importData: (d: ProgressData) => void;
   resetAll: () => void;
 }
@@ -56,6 +59,7 @@ const initial: ProgressData = {
   dailyGoal: DEFAULT_DAILY_GOAL,
   accent: 'en-US',
   sfx: true,
+  speakQuestions: false,
   completedLessons: {},
   examScores: {},
   placementDone: false,
@@ -116,6 +120,7 @@ export const useProgress = create<ProgressData & ProgressActions & { hydrated: b
       },
       setAccent: (accent) => setState({ accent }),
       setSfx: (sfx) => setState({ sfx }),
+      setSpeakQuestions: (speakQuestions) => setState({ speakQuestions }),
       importData: (d) => setState({ ...initial, ...d }),
       resetAll: () => setState({ ...initial }),
     }),

@@ -5,7 +5,8 @@ import { Button } from '../../components/Button';
 import { ProgressBar } from '../../components/ProgressBar';
 import { Sheet } from '../../components/Sheet';
 import type { Question } from '../../content/schema';
-import { checkAnswer, correctAnswerText, type Response } from '../../lib/answer';
+import { asDictation, checkAnswer, correctAnswerText, type Response } from '../../lib/answer';
+import { useProgress } from '../../app/store';
 import { sfx } from '../../lib/sound';
 import { QuestionView } from './QuestionView';
 
@@ -31,7 +32,8 @@ interface Props {
 }
 
 export function QuizRunner({ questions, requeue, onAnswer, onFinish, onQuit, header, context }: Props) {
-  const [queue, setQueue] = useState<Question[]>(questions);
+  const speakOn = useProgress((s) => s.speakQuestions);
+  const [queue, setQueue] = useState<Question[]>(() => (speakOn ? questions : questions.map(asDictation)));
   const [step, setStep] = useState(0);
   const [response, setResponse] = useState<Response | null>(null);
   const [feedback, setFeedback] = useState<null | { correct: boolean }>(null);

@@ -254,6 +254,8 @@ export const t = {
     accentUS: 'Amerika (en-US)',
     accentGB: 'Inggris (en-GB)',
     testVoice: 'Tes suara',
+    speakQ: 'Soal bicara (mic)',
+    speakQDesc: 'Mati: soal "ucapkan kalimat" diganti dikte (dengar lalu ketik). Nyalakan hanya jika browsermu mendukung pengenalan suara (mis. Chrome di Android/laptop).',
     sfx: 'Efek suara & getar',
     sfxDesc: 'Bunyi saat benar, salah, dan menyelesaikan pelajaran.',
     testSfx: 'Tes efek suara',
