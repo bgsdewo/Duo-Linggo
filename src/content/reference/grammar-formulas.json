@@ -1,0 +1,789 @@
+{
+ "id": "grammar-formulas",
+ "items": [
+  {
+   "id": "present-simple",
+   "group": "Tenses",
+   "name": "Simple Present",
+   "nameId": "Kebiasaan & fakta",
+   "formulas": [
+    {
+     "label": "(+)",
+     "pattern": "S + V1 (+s/es untuk he/she/it) + O"
+    },
+    {
+     "label": "(−)",
+     "pattern": "S + do/does + not + V1 + O"
+    },
+    {
+     "label": "(?)",
+     "pattern": "Do/Does + S + V1 + O?"
+    }
+   ],
+   "usage": "Kebiasaan, rutinitas, fakta umum, jadwal tetap. Untuk to be: S + am/is/are + kata benda/sifat.",
+   "examples": [
+    "She works in a bank.",
+    "He doesn't drink coffee.",
+    "Do you live near here?"
+   ],
+   "signals": [
+    "always",
+    "usually",
+    "often",
+    "sometimes",
+    "never",
+    "every day"
+   ],
+   "related": [
+    "a1-u03",
+    "a1-u01"
+   ]
+  },
+  {
+   "id": "present-continuous",
+   "group": "Tenses",
+   "name": "Present Continuous",
+   "nameId": "Sedang terjadi sekarang",
+   "formulas": [
+    {
+     "label": "(+)",
+     "pattern": "S + am/is/are + V-ing + O"
+    },
+    {
+     "label": "(−)",
+     "pattern": "S + am/is/are + not + V-ing + O"
+    },
+    {
+     "label": "(?)",
+     "pattern": "Am/Is/Are + S + V-ing + O?"
+    }
+   ],
+   "usage": "Kegiatan yang sedang berlangsung sekarang atau sementara, dan rencana pasti di masa dekat.",
+   "examples": [
+    "I am studying now.",
+    "They aren't working today.",
+    "Are you coming to the party?"
+   ],
+   "signals": [
+    "now",
+    "right now",
+    "at the moment",
+    "currently",
+    "Look!",
+    "Listen!"
+   ],
+   "related": []
+  },
+  {
+   "id": "present-perfect",
+   "group": "Tenses",
+   "name": "Present Perfect",
+   "nameId": "Sudah (hasil masih terasa)",
+   "formulas": [
+    {
+     "label": "(+)",
+     "pattern": "S + have/has + V3 + O"
+    },
+    {
+     "label": "(−)",
+     "pattern": "S + have/has + not + V3 + O"
+    },
+    {
+     "label": "(?)",
+     "pattern": "Have/Has + S + V3 + O?"
+    }
+   ],
+   "usage": "Pengalaman, kejadian yang baru saja selesai, atau masa lalu yang hasilnya masih terasa sekarang. Waktu tidak disebut spesifik.",
+   "examples": [
+    "I have visited Bali twice.",
+    "She hasn't finished yet.",
+    "Have you ever tried durian?"
+   ],
+   "signals": [
+    "ever",
+    "never",
+    "already",
+    "yet",
+    "just",
+    "since",
+    "for",
+    "so far"
+   ],
+   "related": [
+    "a2-u04"
+   ]
+  },
+  {
+   "id": "present-perfect-continuous",
+   "group": "Tenses",
+   "name": "Present Perfect Continuous",
+   "nameId": "Sudah sedang (dari dulu sampai sekarang)",
+   "formulas": [
+    {
+     "label": "(+)",
+     "pattern": "S + have/has + been + V-ing + O"
+    },
+    {
+     "label": "(−)",
+     "pattern": "S + have/has + not + been + V-ing + O"
+    },
+    {
+     "label": "(?)",
+     "pattern": "Have/Has + S + been + V-ing + O?"
+    }
+   ],
+   "usage": "Kegiatan yang dimulai di masa lalu dan masih berlangsung (atau baru berhenti), menekankan durasi.",
+   "examples": [
+    "I have been learning English for three years.",
+    "It hasn't been raining since noon.",
+    "How long have you been waiting?"
+   ],
+   "signals": [
+    "for",
+    "since",
+    "how long",
+    "all day",
+    "lately"
+   ],
+   "related": []
+  },
+  {
+   "id": "past-simple",
+   "group": "Tenses",
+   "name": "Simple Past",
+   "nameId": "Kejadian lampau yang selesai",
+   "formulas": [
+    {
+     "label": "(+)",
+     "pattern": "S + V2 + O"
+    },
+    {
+     "label": "(−)",
+     "pattern": "S + did + not + V1 + O"
+    },
+    {
+     "label": "(?)",
+     "pattern": "Did + S + V1 + O?"
+    }
+   ],
+   "usage": "Kejadian yang sudah selesai di waktu tertentu di masa lalu. Untuk to be: was (I/he/she/it), were (you/we/they).",
+   "examples": [
+    "We visited Bali last year.",
+    "She didn't come to class.",
+    "Did you see the film?"
+   ],
+   "signals": [
+    "yesterday",
+    "last week",
+    "ago",
+    "in 2020",
+    "when I was young"
+   ],
+   "related": [
+    "a2-u01"
+   ]
+  },
+  {
+   "id": "past-continuous",
+   "group": "Tenses",
+   "name": "Past Continuous",
+   "nameId": "Sedang terjadi di masa lalu",
+   "formulas": [
+    {
+     "label": "(+)",
+     "pattern": "S + was/were + V-ing + O"
+    },
+    {
+     "label": "(−)",
+     "pattern": "S + was/were + not + V-ing + O"
+    },
+    {
+     "label": "(?)",
+     "pattern": "Was/Were + S + V-ing + O?"
+    }
+   ],
+   "usage": "Kegiatan yang sedang berlangsung pada waktu tertentu di masa lalu, sering disela oleh kejadian lain (past simple).",
+   "examples": [
+    "I was cooking when you called.",
+    "They weren't listening.",
+    "What were you doing at 8 p.m.?"
+   ],
+   "signals": [
+    "while",
+    "when",
+    "at 8 p.m. yesterday",
+    "all evening"
+   ],
+   "related": [
+    "b1-u02"
+   ]
+  },
+  {
+   "id": "past-perfect",
+   "group": "Tenses",
+   "name": "Past Perfect",
+   "nameId": "Sudah (sebelum kejadian lampau lain)",
+   "formulas": [
+    {
+     "label": "(+)",
+     "pattern": "S + had + V3 + O"
+    },
+    {
+     "label": "(−)",
+     "pattern": "S + had + not + V3 + O"
+    },
+    {
+     "label": "(?)",
+     "pattern": "Had + S + V3 + O?"
+    }
+   ],
+   "usage": "Kejadian yang terjadi lebih dulu sebelum kejadian lain di masa lalu.",
+   "examples": [
+    "The film had started when we arrived.",
+    "She hadn't eaten before the meeting.",
+    "Had you met him before?"
+   ],
+   "signals": [
+    "before",
+    "after",
+    "by the time",
+    "already",
+    "never … before"
+   ],
+   "related": [
+    "b2-u02"
+   ]
+  },
+  {
+   "id": "past-perfect-continuous",
+   "group": "Tenses",
+   "name": "Past Perfect Continuous",
+   "nameId": "Sudah sedang (sampai titik di masa lalu)",
+   "formulas": [
+    {
+     "label": "(+)",
+     "pattern": "S + had + been + V-ing + O"
+    },
+    {
+     "label": "(−)",
+     "pattern": "S + had + not + been + V-ing + O"
+    },
+    {
+     "label": "(?)",
+     "pattern": "Had + S + been + V-ing + O?"
+    }
+   ],
+   "usage": "Kegiatan yang berlangsung terus sampai titik tertentu di masa lalu, menekankan durasi atau penyebab.",
+   "examples": [
+    "She was tired because she had been working all night.",
+    "They hadn't been waiting long.",
+    "How long had you been living there?"
+   ],
+   "signals": [
+    "for",
+    "since",
+    "how long",
+    "before",
+    "until"
+   ],
+   "related": []
+  },
+  {
+   "id": "future-simple",
+   "group": "Tenses",
+   "name": "Simple Future (will)",
+   "nameId": "Akan (spontan, janji, prediksi)",
+   "formulas": [
+    {
+     "label": "(+)",
+     "pattern": "S + will + V1 + O"
+    },
+    {
+     "label": "(−)",
+     "pattern": "S + will + not (won't) + V1 + O"
+    },
+    {
+     "label": "(?)",
+     "pattern": "Will + S + V1 + O?"
+    }
+   ],
+   "usage": "Keputusan spontan, janji, tawaran, dan prediksi tanpa bukti kuat.",
+   "examples": [
+    "I'll help you.",
+    "It won't rain tomorrow.",
+    "Will you marry me?"
+   ],
+   "signals": [
+    "tomorrow",
+    "next week",
+    "soon",
+    "I think",
+    "probably"
+   ],
+   "related": [
+    "a2-u02"
+   ]
+  },
+  {
+   "id": "future-continuous",
+   "group": "Tenses",
+   "name": "Future Continuous",
+   "nameId": "Akan sedang",
+   "formulas": [
+    {
+     "label": "(+)",
+     "pattern": "S + will + be + V-ing + O"
+    },
+    {
+     "label": "(−)",
+     "pattern": "S + will + not + be + V-ing + O"
+    },
+    {
+     "label": "(?)",
+     "pattern": "Will + S + be + V-ing + O?"
+    }
+   ],
+   "usage": "Kegiatan yang sedang berlangsung pada waktu tertentu di masa depan.",
+   "examples": [
+    "This time tomorrow I'll be flying to London.",
+    "She won't be working on Sunday.",
+    "Will you be using the car tonight?"
+   ],
+   "signals": [
+    "this time tomorrow",
+    "at 9 a.m. tomorrow",
+    "all day tomorrow"
+   ],
+   "related": []
+  },
+  {
+   "id": "future-perfect",
+   "group": "Tenses",
+   "name": "Future Perfect",
+   "nameId": "Akan sudah",
+   "formulas": [
+    {
+     "label": "(+)",
+     "pattern": "S + will + have + V3 + O"
+    },
+    {
+     "label": "(−)",
+     "pattern": "S + will + not + have + V3 + O"
+    },
+    {
+     "label": "(?)",
+     "pattern": "Will + S + have + V3 + O?"
+    }
+   ],
+   "usage": "Kegiatan yang sudah selesai sebelum waktu tertentu di masa depan.",
+   "examples": [
+    "By 2030, I will have graduated.",
+    "They won't have finished by Friday.",
+    "Will you have arrived by noon?"
+   ],
+   "signals": [
+    "by + waktu",
+    "by the time",
+    "before"
+   ],
+   "related": []
+  },
+  {
+   "id": "future-perfect-continuous",
+   "group": "Tenses",
+   "name": "Future Perfect Continuous",
+   "nameId": "Akan sudah sedang",
+   "formulas": [
+    {
+     "label": "(+)",
+     "pattern": "S + will + have + been + V-ing + O"
+    },
+    {
+     "label": "(−)",
+     "pattern": "S + will + not + have + been + V-ing + O"
+    },
+    {
+     "label": "(?)",
+     "pattern": "Will + S + have + been + V-ing + O?"
+    }
+   ],
+   "usage": "Durasi suatu kegiatan sampai titik tertentu di masa depan.",
+   "examples": [
+    "By June, I will have been teaching for ten years.",
+    "Next month she will have been living here for a year.",
+    "How long will you have been studying by then?"
+   ],
+   "signals": [
+    "for … by",
+    "by the time"
+   ],
+   "related": []
+  },
+  {
+   "id": "going-to",
+   "group": "Tenses",
+   "name": "Be Going To",
+   "nameId": "Rencana & prediksi berbukti",
+   "formulas": [
+    {
+     "label": "(+)",
+     "pattern": "S + am/is/are + going to + V1 + O"
+    },
+    {
+     "label": "(−)",
+     "pattern": "S + am/is/are + not + going to + V1 + O"
+    },
+    {
+     "label": "(?)",
+     "pattern": "Am/Is/Are + S + going to + V1 + O?"
+    }
+   ],
+   "usage": "Rencana yang sudah diputuskan, atau prediksi berdasarkan bukti yang terlihat sekarang.",
+   "examples": [
+    "I'm going to study abroad next year.",
+    "Look at those clouds — it's going to rain.",
+    "Are you going to apply?"
+   ],
+   "signals": [
+    "next year",
+    "tonight",
+    "Look!"
+   ],
+   "related": [
+    "a2-u02"
+   ]
+  },
+  {
+   "id": "passive",
+   "group": "Struktur penting",
+   "name": "Passive Voice",
+   "nameId": "Kalimat pasif",
+   "formulas": [
+    {
+     "label": "Rumus umum",
+     "pattern": "Objek + to be (sesuai tense) + V3 (+ by pelaku)"
+    },
+    {
+     "label": "Present simple",
+     "pattern": "am/is/are + V3"
+    },
+    {
+     "label": "Past simple",
+     "pattern": "was/were + V3"
+    },
+    {
+     "label": "Present perfect",
+     "pattern": "have/has + been + V3"
+    },
+    {
+     "label": "Continuous",
+     "pattern": "am/is/are/was/were + being + V3"
+    },
+    {
+     "label": "Modal",
+     "pattern": "will/can/must/should + be + V3"
+    }
+   ],
+   "usage": "Dipakai saat pelaku tidak penting/tidak diketahui, atau fokus pada objek/hasil. Umum di tulisan akademik.",
+   "examples": [
+    "English is spoken worldwide.",
+    "The bridge was built in 1990.",
+    "The results have been published.",
+    "The report must be submitted today."
+   ],
+   "signals": [],
+   "related": [
+    "b1-u03",
+    "c1-u02"
+   ]
+  },
+  {
+   "id": "conditionals",
+   "group": "Struktur penting",
+   "name": "Conditionals",
+   "nameId": "Kalimat pengandaian",
+   "formulas": [
+    {
+     "label": "Zero",
+     "pattern": "If + present simple, present simple (fakta)"
+    },
+    {
+     "label": "First",
+     "pattern": "If + present simple, will + V1 (mungkin terjadi)"
+    },
+    {
+     "label": "Second",
+     "pattern": "If + past simple (were), would + V1 (tidak nyata sekarang)"
+    },
+    {
+     "label": "Third",
+     "pattern": "If + had + V3, would have + V3 (tidak terjadi di masa lalu)"
+    },
+    {
+     "label": "Mixed",
+     "pattern": "If + had + V3, would + V1 (masa lalu → akibat sekarang)"
+    },
+    {
+     "label": "Inversi (formal)",
+     "pattern": "Should you…, Were I…, Had we known…"
+    }
+   ],
+   "usage": "Pilih tipe berdasarkan seberapa nyata situasinya dan kapan terjadinya.",
+   "examples": [
+    "If you heat ice, it melts.",
+    "If it rains, we'll stay home.",
+    "If I were rich, I would travel.",
+    "If she had studied, she would have passed."
+   ],
+   "signals": [
+    "if",
+    "unless",
+    "provided that",
+    "as long as"
+   ],
+   "related": [
+    "b1-u01",
+    "b2-u01",
+    "c2-u01"
+   ]
+  },
+  {
+   "id": "modals",
+   "group": "Struktur penting",
+   "name": "Modal Verbs",
+   "nameId": "Kata kerja modal",
+   "formulas": [
+    {
+     "label": "Rumus",
+     "pattern": "S + modal + V1 (tanpa to, tanpa -s)"
+    },
+    {
+     "label": "Negatif",
+     "pattern": "S + modal + not + V1"
+    },
+    {
+     "label": "Tanya",
+     "pattern": "Modal + S + V1?"
+    },
+    {
+     "label": "Masa lalu",
+     "pattern": "S + modal + have + V3 (must have, might have, should have)"
+    }
+   ],
+   "usage": "can (bisa), could (bisa/sopan), may/might (mungkin), must (harus/pasti), should (sebaiknya), have to (harus karena keadaan), will/would.",
+   "examples": [
+    "You should see a doctor.",
+    "She can't be at home.",
+    "You must wear a seatbelt.",
+    "He might have missed the bus."
+   ],
+   "signals": [],
+   "related": [
+    "a2-u05",
+    "b2-u04"
+   ]
+  },
+  {
+   "id": "reported-speech",
+   "group": "Struktur penting",
+   "name": "Reported Speech",
+   "nameId": "Kalimat tidak langsung",
+   "formulas": [
+    {
+     "label": "Pernyataan",
+     "pattern": "S + said (that) / told + orang + (that) + kalimat (tense mundur)"
+    },
+    {
+     "label": "Pertanyaan ya/tidak",
+     "pattern": "S + asked + if/whether + S + V"
+    },
+    {
+     "label": "Pertanyaan WH",
+     "pattern": "S + asked + wh- + S + V"
+    },
+    {
+     "label": "Perintah",
+     "pattern": "S + told/asked + orang + to + V1"
+    }
+   ],
+   "usage": "Tense mundur satu langkah: present → past, past/present perfect → past perfect, will → would, can → could.",
+   "examples": [
+    "She said that she was tired.",
+    "He asked if I was ready.",
+    "They asked where I lived.",
+    "The teacher told us to be quiet."
+   ],
+   "signals": [],
+   "related": [
+    "b1-u05"
+   ]
+  },
+  {
+   "id": "comparison",
+   "group": "Struktur penting",
+   "name": "Comparatives & Superlatives",
+   "nameId": "Perbandingan",
+   "formulas": [
+    {
+     "label": "Lebih (pendek)",
+     "pattern": "S + be + adj-er + than + O"
+    },
+    {
+     "label": "Lebih (panjang)",
+     "pattern": "S + be + more + adj + than + O"
+    },
+    {
+     "label": "Paling",
+     "pattern": "S + be + the + adj-est / the most + adj"
+    },
+    {
+     "label": "Sama",
+     "pattern": "S + be + as + adj + as + O"
+    }
+   ],
+   "usage": "Kata 1 suku kata (dan 2 suku berakhiran -y) → -er/-est. Kata panjang → more/most. Irregular: good–better–best, bad–worse–worst, far–further–furthest.",
+   "examples": [
+    "The train is faster than the bus.",
+    "London is more expensive than Jakarta.",
+    "This is the best café in town.",
+    "She is as tall as her brother."
+   ],
+   "signals": [
+    "than",
+    "the",
+    "as … as"
+   ],
+   "related": [
+    "a2-u03"
+   ]
+  },
+  {
+   "id": "relative-clauses",
+   "group": "Struktur penting",
+   "name": "Relative Clauses",
+   "nameId": "Anak kalimat keterangan",
+   "formulas": [
+    {
+     "label": "Orang",
+     "pattern": "who / that"
+    },
+    {
+     "label": "Benda",
+     "pattern": "which / that"
+    },
+    {
+     "label": "Milik",
+     "pattern": "whose + kata benda"
+    },
+    {
+     "label": "Tempat / waktu",
+     "pattern": "where / when"
+    },
+    {
+     "label": "Non-defining",
+     "pattern": ", which / , who … , (pakai koma, tanpa that)"
+    }
+   ],
+   "usage": "Menjelaskan kata benda. Kata penghubung boleh dihilangkan bila menjadi objek (The book (that) I read).",
+   "examples": [
+    "The man who called is my uncle.",
+    "This is the house where I grew up.",
+    "My sister, who lives in Bali, is a doctor."
+   ],
+   "signals": [],
+   "related": [
+    "b2-u03"
+   ]
+  },
+  {
+   "id": "wish",
+   "group": "Struktur penting",
+   "name": "Wish / If only",
+   "nameId": "Pengandaian penyesalan",
+   "formulas": [
+    {
+     "label": "Sekarang",
+     "pattern": "S + wish + S + V2 (were)"
+    },
+    {
+     "label": "Masa lalu",
+     "pattern": "S + wish + S + had + V3"
+    },
+    {
+     "label": "Keluhan/harapan",
+     "pattern": "S + wish + S + would + V1"
+    }
+   ],
+   "usage": "Menyatakan keinginan yang tidak sesuai kenyataan atau penyesalan.",
+   "examples": [
+    "I wish I were taller.",
+    "She wishes she had studied harder.",
+    "I wish you would stop talking."
+   ],
+   "signals": [
+    "wish",
+    "if only"
+   ],
+   "related": []
+  },
+  {
+   "id": "used-to",
+   "group": "Struktur penting",
+   "name": "Used to / Be used to",
+   "nameId": "Kebiasaan lampau vs terbiasa",
+   "formulas": [
+    {
+     "label": "Kebiasaan lampau",
+     "pattern": "S + used to + V1"
+    },
+    {
+     "label": "Negatif",
+     "pattern": "S + didn't use to + V1"
+    },
+    {
+     "label": "Terbiasa",
+     "pattern": "S + be/get + used to + V-ing / kata benda"
+    }
+   ],
+   "usage": "used to + V1 = dulu sering (sekarang tidak). be used to + V-ing = sudah terbiasa.",
+   "examples": [
+    "I used to live in Bandung.",
+    "She didn't use to like coffee.",
+    "I'm used to waking up early."
+   ],
+   "signals": [],
+   "related": []
+  },
+  {
+   "id": "gerund-infinitive",
+   "group": "Struktur penting",
+   "name": "Gerund & Infinitive",
+   "nameId": "-ing atau to + V1",
+   "formulas": [
+    {
+     "label": "+ -ing",
+     "pattern": "enjoy, avoid, finish, mind, suggest, keep + V-ing"
+    },
+    {
+     "label": "+ to V1",
+     "pattern": "want, decide, plan, hope, need, agree, refuse + to V1"
+    },
+    {
+     "label": "Setelah preposisi",
+     "pattern": "preposisi + V-ing (interested in learning)"
+    }
+   ],
+   "usage": "Hafalkan kata kerja yang diikuti masing-masing bentuk; sebagian (stop, remember, forget, try) berubah arti.",
+   "examples": [
+    "I enjoy reading.",
+    "She decided to leave.",
+    "He is good at cooking.",
+    "Stop smoking. / Stop to smoke."
+   ],
+   "signals": [],
+   "related": [
+    "b1-u04"
+   ]
+  }
+ ]
+}

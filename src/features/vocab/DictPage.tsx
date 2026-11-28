@@ -8,9 +8,13 @@ import { TopBar } from '../../components/TopBar';
 import { units } from '../../lib/content';
 import { lookup, type DictEntry } from '../../lib/dictionary';
 import { speak } from '../../lib/speech';
+import { GrammarFormulas } from '../grammar/GrammarFormulas';
+import { AzDictionary } from './AzDictionary';
+import { IrregularVerbs } from './IrregularVerbs';
 import { useUnlockedUnits } from './useUnlockedUnits';
 
-type Tab = 'search' | 'vocab' | 'grammar';
+type Tab = 'az' | 'verbs' | 'formulas' | 'search' | 'vocab' | 'grammar';
+const TABS: Tab[] = ['az', 'verbs', 'formulas', 'search', 'vocab', 'grammar'];
 
 function SearchTab() {
   const accent = useProgress((s) => s.accent);
@@ -131,24 +135,27 @@ function GrammarTab() {
 
 export function DictPage() {
   const [params, setParams] = useSearchParams();
-  const tab = (['search', 'vocab', 'grammar'].includes(params.get('tab') ?? '') ? params.get('tab') : 'search') as Tab;
+  const tab = (TABS.includes(params.get('tab') as Tab) ? params.get('tab') : 'az') as Tab;
   return (
     <div className="mx-auto max-w-md">
       <TopBar title={t.dict.title} back={false} />
-      <div className="flex gap-2 px-4 pt-4" role="tablist">
-        {(Object.keys(t.dict.tabs) as Tab[]).map((k) => (
+      <div className="flex gap-2 overflow-x-auto px-4 pb-1 pt-4" role="tablist">
+        {TABS.map((k) => (
           <button
             key={k}
             role="tab"
             aria-selected={tab === k}
             onClick={() => setParams({ tab: k }, { replace: true })}
-            className={`min-h-[44px] flex-1 rounded-xl border-2 text-sm font-black ${tab === k ? 'border-audio bg-[#E7F5FF] text-audio' : 'border-line bg-white text-muted'}`}
+            className={`min-h-[44px] shrink-0 whitespace-nowrap rounded-xl border-2 px-3 text-sm font-black ${tab === k ? 'border-audio bg-[#E7F5FF] text-audio' : 'border-line bg-white text-muted'}`}
           >
             {t.dict.tabs[k]}
           </button>
         ))}
       </div>
       <main className="px-4 pb-28 pt-4">
+        {tab === 'az' && <AzDictionary />}
+        {tab === 'verbs' && <IrregularVerbs />}
+        {tab === 'formulas' && <GrammarFormulas />}
         {tab === 'search' && <SearchTab />}
         {tab === 'vocab' && <VocabTab />}
         {tab === 'grammar' && <GrammarTab />}

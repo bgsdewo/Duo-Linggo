@@ -1,7 +1,7 @@
 /* Validate all content JSON against the zod schema + check that ids are unique. */
 import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
-import { examSetSchema, placementSchema, rubricSchema, speakingTaskSchema, unitSchema, writingTaskSchema } from '../src/content/schema';
+import { dictionarySchema, examSetSchema, grammarFormulasSchema, irregularVerbsSchema, placementSchema, rubricSchema, speakingTaskSchema, unitSchema, writingTaskSchema } from '../src/content/schema';
 
 const root = join(import.meta.dirname, '..', 'src', 'content');
 const files: string[] = [];
@@ -28,7 +28,11 @@ for (const file of files) {
     continue;
   }
   const kind = (raw as { kind?: string }).kind;
-  const schema = rel.startsWith('placement')
+  const schema = rel.startsWith('reference/')
+    ? ({ 'irregular-verbs': irregularVerbsSchema, dictionary: dictionarySchema, 'grammar-formulas': grammarFormulasSchema } as const)[
+        (raw as { id: string }).id as 'dictionary'
+      ] ?? unitSchema
+    : rel.startsWith('placement')
     ? placementSchema
     : rel.startsWith('exam/rubrics')
       ? rubricSchema
@@ -53,6 +57,20 @@ for (const file of files) {
   qCount += qIds.length;
   console.log(`✓ ${rel}${qIds.length ? ` (${qIds.length} soal)` : ''}`);
 }
+// reference links must point to existing units; dictionary/verb words must be unique
+const unitIds = new Set([...ids.keys()].filter((k) => /^(a1|a2|b1|b2|c1|c2)-u\d{2}$/.test(k)));
+const formulas = JSON.parse(readFileSync(join(root, 'reference', 'grammar-formulas.json'), 'utf8')) as { items: { id: string; related?: string[] }[] };
+for (const f of formulas.items) for (const r of f.related ?? []) if (!unitIds.has(r)) { console.error(`✗ grammar-formulas ${f.id}: unit "${r}" tidak ada`); errors++; }
+for (const [file, key, field] of [['dictionary.json', 'words', 'word'], ['irregular-verbs.json', 'verbs', 'v1']] as const) {
+  const list = (JSON.parse(readFileSync(join(root, 'reference', file), 'utf8')) as Record<string, Record<string, string>[]>)[key];
+  const seen = new Set<string>();
+  for (const w of list) {
+    const k = w[field].toLowerCase();
+    if (seen.has(k)) { console.error(`✗ ${file}: duplikat "${k}"`); errors++; }
+    seen.add(k);
+  }
+}
+
 if (errors) {
   console.error(`\n${errors} error.`);
   process.exit(1);

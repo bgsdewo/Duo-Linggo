@@ -1,0 +1,1430 @@
+{
+ "id": "dictionary",
+ "words": [
+  {
+   "word": "ability",
+   "pos": "n",
+   "meaning": "kemampuan"
+  },
+  {
+   "word": "able",
+   "pos": "adj",
+   "meaning": "mampu"
+  },
+  {
+   "word": "about",
+   "pos": "prep",
+   "meaning": "tentang"
+  },
+  {
+   "word": "above",
+   "pos": "prep",
+   "meaning": "di atas"
+  },
+  {
+   "word": "abroad",
+   "pos": "adv",
+   "meaning": "di luar negeri"
+  },
+  {
+   "word": "absence",
+   "pos": "n",
+   "meaning": "ketidakhadiran"
+  },
+  {
+   "word": "absolutely",
+   "pos": "adv",
+   "meaning": "sungguh, mutlak"
+  },
+  {
+   "word": "academic",
+   "pos": "adj",
+   "meaning": "akademik"
+  },
+  {
+   "word": "accept",
+   "pos": "v",
+   "meaning": "menerima"
+  },
+  {
+   "word": "access",
+   "pos": "n",
+   "meaning": "akses"
+  },
+  {
+   "word": "accident",
+   "pos": "n",
+   "meaning": "kecelakaan"
+  },
+  {
+   "word": "accurate",
+   "pos": "adj",
+   "meaning": "akurat, tepat"
+  },
+  {
+   "word": "achieve",
+   "pos": "v",
+   "meaning": "mencapai"
+  },
+  {
+   "word": "achievement",
+   "pos": "n",
+   "meaning": "prestasi"
+  },
+  {
+   "word": "acknowledge",
+   "pos": "v",
+   "meaning": "mengakui"
+  },
+  {
+   "word": "across",
+   "pos": "prep",
+   "meaning": "melintasi, di seberang"
+  },
+  {
+   "word": "activity",
+   "pos": "n",
+   "meaning": "kegiatan"
+  },
+  {
+   "word": "actually",
+   "pos": "adv",
+   "meaning": "sebenarnya"
+  },
+  {
+   "word": "adapt",
+   "pos": "v",
+   "meaning": "menyesuaikan diri"
+  },
+  {
+   "word": "add",
+   "pos": "v",
+   "meaning": "menambahkan"
+  },
+  {
+   "word": "address",
+   "pos": "n",
+   "meaning": "alamat"
+  },
+  {
+   "word": "adequate",
+   "pos": "adj",
+   "meaning": "memadai"
+  },
+  {
+   "word": "admire",
+   "pos": "v",
+   "meaning": "mengagumi"
+  },
+  {
+   "word": "admit",
+   "pos": "v",
+   "meaning": "mengakui"
+  },
+  {
+   "word": "adult",
+   "pos": "n",
+   "meaning": "orang dewasa"
+  },
+  {
+   "word": "advantage",
+   "pos": "n",
+   "meaning": "keuntungan, kelebihan"
+  },
+  {
+   "word": "affect",
+   "pos": "v",
+   "meaning": "memengaruhi"
+  },
+  {
+   "word": "afford",
+   "pos": "v",
+   "meaning": "mampu membayar"
+  },
+  {
+   "word": "afraid",
+   "pos": "adj",
+   "meaning": "takut"
+  },
+  {
+   "word": "after",
+   "pos": "prep",
+   "meaning": "setelah"
+  },
+  {
+   "word": "against",
+   "pos": "prep",
+   "meaning": "melawan, menentang"
+  },
+  {
+   "word": "age",
+   "pos": "n",
+   "meaning": "usia"
+  },
+  {
+   "word": "agency",
+   "pos": "n",
+   "meaning": "agen, badan"
+  },
+  {
+   "word": "aim",
+   "pos": "n",
+   "meaning": "tujuan"
+  },
+  {
+   "word": "allow",
+   "pos": "v",
+   "meaning": "mengizinkan"
+  },
+  {
+   "word": "almost",
+   "pos": "adv",
+   "meaning": "hampir"
+  },
+  {
+   "word": "already",
+   "pos": "adv",
+   "meaning": "sudah"
+  },
+  {
+   "word": "although",
+   "pos": "conj",
+   "meaning": "meskipun"
+  },
+  {
+   "word": "amount",
+   "pos": "n",
+   "meaning": "jumlah"
+  },
+  {
+   "word": "analyse",
+   "pos": "v",
+   "meaning": "menganalisis"
+  },
+  {
+   "word": "ancient",
+   "pos": "adj",
+   "meaning": "kuno"
+  },
+  {
+   "word": "anxious",
+   "pos": "adj",
+   "meaning": "cemas"
+  },
+  {
+   "word": "apparent",
+   "pos": "adj",
+   "meaning": "tampak jelas"
+  },
+  {
+   "word": "appear",
+   "pos": "v",
+   "meaning": "muncul, tampak"
+  },
+  {
+   "word": "appreciate",
+   "pos": "v",
+   "meaning": "menghargai"
+  },
+  {
+   "word": "appropriate",
+   "pos": "adj",
+   "meaning": "sesuai, pantas"
+  },
+  {
+   "word": "approximately",
+   "pos": "adv",
+   "meaning": "kira-kira"
+  },
+  {
+   "word": "area",
+   "pos": "n",
+   "meaning": "daerah, bidang"
+  },
+  {
+   "word": "argue",
+   "pos": "v",
+   "meaning": "berpendapat, berdebat"
+  },
+  {
+   "word": "arrange",
+   "pos": "v",
+   "meaning": "mengatur"
+  },
+  {
+   "word": "arrive",
+   "pos": "v",
+   "meaning": "tiba"
+  },
+  {
+   "word": "aspect",
+   "pos": "n",
+   "meaning": "aspek"
+  },
+  {
+   "word": "assess",
+   "pos": "v",
+   "meaning": "menilai"
+  },
+  {
+   "word": "assignment",
+   "pos": "n",
+   "meaning": "tugas"
+  },
+  {
+   "word": "assist",
+   "pos": "v",
+   "meaning": "membantu"
+  },
+  {
+   "word": "assume",
+   "pos": "v",
+   "meaning": "menganggap"
+  },
+  {
+   "word": "attempt",
+   "pos": "n",
+   "meaning": "usaha, percobaan"
+  },
+  {
+   "word": "attend",
+   "pos": "v",
+   "meaning": "menghadiri"
+  },
+  {
+   "word": "attitude",
+   "pos": "n",
+   "meaning": "sikap"
+  },
+  {
+   "word": "attract",
+   "pos": "v",
+   "meaning": "menarik"
+  },
+  {
+   "word": "available",
+   "pos": "adj",
+   "meaning": "tersedia"
+  },
+  {
+   "word": "average",
+   "pos": "adj",
+   "meaning": "rata-rata"
+  },
+  {
+   "word": "avoid",
+   "pos": "v",
+   "meaning": "menghindari"
+  },
+  {
+   "word": "aware",
+   "pos": "adj",
+   "meaning": "sadar"
+  },
+  {
+   "word": "balance",
+   "pos": "n",
+   "meaning": "keseimbangan"
+  },
+  {
+   "word": "basic",
+   "pos": "adj",
+   "meaning": "dasar"
+  },
+  {
+   "word": "because",
+   "pos": "conj",
+   "meaning": "karena"
+  },
+  {
+   "word": "behaviour",
+   "pos": "n",
+   "meaning": "perilaku"
+  },
+  {
+   "word": "believe",
+   "pos": "v",
+   "meaning": "percaya"
+  },
+  {
+   "word": "benefit",
+   "pos": "n",
+   "meaning": "manfaat"
+  },
+  {
+   "word": "beyond",
+   "pos": "prep",
+   "meaning": "melampaui"
+  },
+  {
+   "word": "borrow",
+   "pos": "v",
+   "meaning": "meminjam"
+  },
+  {
+   "word": "brief",
+   "pos": "adj",
+   "meaning": "singkat"
+  },
+  {
+   "word": "budget",
+   "pos": "n",
+   "meaning": "anggaran"
+  },
+  {
+   "word": "burden",
+   "pos": "n",
+   "meaning": "beban"
+  },
+  {
+   "word": "capable",
+   "pos": "adj",
+   "meaning": "mampu"
+  },
+  {
+   "word": "career",
+   "pos": "n",
+   "meaning": "karier"
+  },
+  {
+   "word": "careful",
+   "pos": "adj",
+   "meaning": "hati-hati"
+  },
+  {
+   "word": "cause",
+   "pos": "n",
+   "meaning": "penyebab"
+  },
+  {
+   "word": "challenge",
+   "pos": "n",
+   "meaning": "tantangan"
+  },
+  {
+   "word": "change",
+   "pos": "v",
+   "meaning": "mengubah"
+  },
+  {
+   "word": "character",
+   "pos": "n",
+   "meaning": "karakter, tokoh"
+  },
+  {
+   "word": "cheap",
+   "pos": "adj",
+   "meaning": "murah"
+  },
+  {
+   "word": "choice",
+   "pos": "n",
+   "meaning": "pilihan"
+  },
+  {
+   "word": "citizen",
+   "pos": "n",
+   "meaning": "warga negara"
+  },
+  {
+   "word": "claim",
+   "pos": "v",
+   "meaning": "mengklaim, menyatakan"
+  },
+  {
+   "word": "clear",
+   "pos": "adj",
+   "meaning": "jelas"
+  },
+  {
+   "word": "climate",
+   "pos": "n",
+   "meaning": "iklim"
+  },
+  {
+   "word": "collapse",
+   "pos": "v",
+   "meaning": "runtuh"
+  },
+  {
+   "word": "community",
+   "pos": "n",
+   "meaning": "masyarakat, komunitas"
+  },
+  {
+   "word": "compare",
+   "pos": "v",
+   "meaning": "membandingkan"
+  },
+  {
+   "word": "compete",
+   "pos": "v",
+   "meaning": "bersaing"
+  },
+  {
+   "word": "complex",
+   "pos": "adj",
+   "meaning": "rumit"
+  },
+  {
+   "word": "concern",
+   "pos": "n",
+   "meaning": "kekhawatiran"
+  },
+  {
+   "word": "conclude",
+   "pos": "v",
+   "meaning": "menyimpulkan"
+  },
+  {
+   "word": "condition",
+   "pos": "n",
+   "meaning": "kondisi, syarat"
+  },
+  {
+   "word": "confident",
+   "pos": "adj",
+   "meaning": "percaya diri"
+  },
+  {
+   "word": "conflict",
+   "pos": "n",
+   "meaning": "konflik"
+  },
+  {
+   "word": "consequence",
+   "pos": "n",
+   "meaning": "akibat"
+  },
+  {
+   "word": "consider",
+   "pos": "v",
+   "meaning": "mempertimbangkan"
+  },
+  {
+   "word": "constant",
+   "pos": "adj",
+   "meaning": "tetap, terus-menerus"
+  },
+  {
+   "word": "contribute",
+   "pos": "v",
+   "meaning": "berkontribusi"
+  },
+  {
+   "word": "convenient",
+   "pos": "adj",
+   "meaning": "praktis, nyaman"
+  },
+  {
+   "word": "convince",
+   "pos": "v",
+   "meaning": "meyakinkan"
+  },
+  {
+   "word": "crisis",
+   "pos": "n",
+   "meaning": "krisis"
+  },
+  {
+   "word": "criticise",
+   "pos": "v",
+   "meaning": "mengkritik"
+  },
+  {
+   "word": "crucial",
+   "pos": "adj",
+   "meaning": "sangat penting"
+  },
+  {
+   "word": "current",
+   "pos": "adj",
+   "meaning": "saat ini"
+  },
+  {
+   "word": "damage",
+   "pos": "n",
+   "meaning": "kerusakan"
+  },
+  {
+   "word": "decade",
+   "pos": "n",
+   "meaning": "dekade"
+  },
+  {
+   "word": "decline",
+   "pos": "v",
+   "meaning": "menurun"
+  },
+  {
+   "word": "decrease",
+   "pos": "v",
+   "meaning": "berkurang"
+  },
+  {
+   "word": "define",
+   "pos": "v",
+   "meaning": "mendefinisikan"
+  },
+  {
+   "word": "demand",
+   "pos": "n",
+   "meaning": "permintaan"
+  },
+  {
+   "word": "depend",
+   "pos": "v",
+   "meaning": "bergantung"
+  },
+  {
+   "word": "describe",
+   "pos": "v",
+   "meaning": "menggambarkan"
+  },
+  {
+   "word": "despite",
+   "pos": "prep",
+   "meaning": "meskipun"
+  },
+  {
+   "word": "develop",
+   "pos": "v",
+   "meaning": "mengembangkan"
+  },
+  {
+   "word": "disadvantage",
+   "pos": "n",
+   "meaning": "kerugian, kekurangan"
+  },
+  {
+   "word": "discuss",
+   "pos": "v",
+   "meaning": "mendiskusikan"
+  },
+  {
+   "word": "distance",
+   "pos": "n",
+   "meaning": "jarak"
+  },
+  {
+   "word": "dramatic",
+   "pos": "adj",
+   "meaning": "drastis"
+  },
+  {
+   "word": "due to",
+   "pos": "prep",
+   "meaning": "karena, akibat"
+  },
+  {
+   "word": "earn",
+   "pos": "v",
+   "meaning": "mendapatkan (uang)"
+  },
+  {
+   "word": "effect",
+   "pos": "n",
+   "meaning": "dampak, efek"
+  },
+  {
+   "word": "efficient",
+   "pos": "adj",
+   "meaning": "efisien"
+  },
+  {
+   "word": "effort",
+   "pos": "n",
+   "meaning": "usaha"
+  },
+  {
+   "word": "eliminate",
+   "pos": "v",
+   "meaning": "menghilangkan"
+  },
+  {
+   "word": "emphasise",
+   "pos": "v",
+   "meaning": "menekankan"
+  },
+  {
+   "word": "employ",
+   "pos": "v",
+   "meaning": "mempekerjakan"
+  },
+  {
+   "word": "encourage",
+   "pos": "v",
+   "meaning": "mendorong, menyemangati"
+  },
+  {
+   "word": "enormous",
+   "pos": "adj",
+   "meaning": "sangat besar"
+  },
+  {
+   "word": "ensure",
+   "pos": "v",
+   "meaning": "memastikan"
+  },
+  {
+   "word": "environment",
+   "pos": "n",
+   "meaning": "lingkungan"
+  },
+  {
+   "word": "equal",
+   "pos": "adj",
+   "meaning": "sama, setara"
+  },
+  {
+   "word": "essential",
+   "pos": "adj",
+   "meaning": "penting, mendasar"
+  },
+  {
+   "word": "estimate",
+   "pos": "v",
+   "meaning": "memperkirakan"
+  },
+  {
+   "word": "evaluate",
+   "pos": "v",
+   "meaning": "mengevaluasi"
+  },
+  {
+   "word": "eventually",
+   "pos": "adv",
+   "meaning": "akhirnya"
+  },
+  {
+   "word": "evidence",
+   "pos": "n",
+   "meaning": "bukti"
+  },
+  {
+   "word": "examine",
+   "pos": "v",
+   "meaning": "memeriksa"
+  },
+  {
+   "word": "expand",
+   "pos": "v",
+   "meaning": "memperluas"
+  },
+  {
+   "word": "expect",
+   "pos": "v",
+   "meaning": "mengharapkan"
+  },
+  {
+   "word": "expensive",
+   "pos": "adj",
+   "meaning": "mahal"
+  },
+  {
+   "word": "explore",
+   "pos": "v",
+   "meaning": "menjelajahi"
+  },
+  {
+   "word": "factor",
+   "pos": "n",
+   "meaning": "faktor"
+  },
+  {
+   "word": "fail",
+   "pos": "v",
+   "meaning": "gagal"
+  },
+  {
+   "word": "fair",
+   "pos": "adj",
+   "meaning": "adil"
+  },
+  {
+   "word": "familiar",
+   "pos": "adj",
+   "meaning": "akrab, familier"
+  },
+  {
+   "word": "feature",
+   "pos": "n",
+   "meaning": "ciri"
+  },
+  {
+   "word": "flexible",
+   "pos": "adj",
+   "meaning": "fleksibel"
+  },
+  {
+   "word": "focus",
+   "pos": "v",
+   "meaning": "berfokus"
+  },
+  {
+   "word": "former",
+   "pos": "adj",
+   "meaning": "mantan, sebelumnya"
+  },
+  {
+   "word": "frequently",
+   "pos": "adv",
+   "meaning": "sering"
+  },
+  {
+   "word": "fund",
+   "pos": "n",
+   "meaning": "dana"
+  },
+  {
+   "word": "generation",
+   "pos": "n",
+   "meaning": "generasi"
+  },
+  {
+   "word": "global",
+   "pos": "adj",
+   "meaning": "global"
+  },
+  {
+   "word": "goal",
+   "pos": "n",
+   "meaning": "tujuan, sasaran"
+  },
+  {
+   "word": "gradually",
+   "pos": "adv",
+   "meaning": "secara bertahap"
+  },
+  {
+   "word": "growth",
+   "pos": "n",
+   "meaning": "pertumbuhan"
+  },
+  {
+   "word": "guarantee",
+   "pos": "v",
+   "meaning": "menjamin"
+  },
+  {
+   "word": "habit",
+   "pos": "n",
+   "meaning": "kebiasaan"
+  },
+  {
+   "word": "harm",
+   "pos": "n",
+   "meaning": "kerugian, bahaya"
+  },
+  {
+   "word": "however",
+   "pos": "adv",
+   "meaning": "namun"
+  },
+  {
+   "word": "identify",
+   "pos": "v",
+   "meaning": "mengidentifikasi"
+  },
+  {
+   "word": "ignore",
+   "pos": "v",
+   "meaning": "mengabaikan"
+  },
+  {
+   "word": "illustrate",
+   "pos": "v",
+   "meaning": "menggambarkan"
+  },
+  {
+   "word": "impact",
+   "pos": "n",
+   "meaning": "dampak"
+  },
+  {
+   "word": "improve",
+   "pos": "v",
+   "meaning": "meningkatkan"
+  },
+  {
+   "word": "include",
+   "pos": "v",
+   "meaning": "mencakup"
+  },
+  {
+   "word": "income",
+   "pos": "n",
+   "meaning": "pendapatan"
+  },
+  {
+   "word": "increase",
+   "pos": "v",
+   "meaning": "meningkat"
+  },
+  {
+   "word": "independent",
+   "pos": "adj",
+   "meaning": "mandiri"
+  },
+  {
+   "word": "indicate",
+   "pos": "v",
+   "meaning": "menunjukkan"
+  },
+  {
+   "word": "individual",
+   "pos": "n",
+   "meaning": "individu"
+  },
+  {
+   "word": "industry",
+   "pos": "n",
+   "meaning": "industri"
+  },
+  {
+   "word": "influence",
+   "pos": "n",
+   "meaning": "pengaruh"
+  },
+  {
+   "word": "initial",
+   "pos": "adj",
+   "meaning": "awal"
+  },
+  {
+   "word": "issue",
+   "pos": "n",
+   "meaning": "masalah, isu"
+  },
+  {
+   "word": "journey",
+   "pos": "n",
+   "meaning": "perjalanan"
+  },
+  {
+   "word": "knowledge",
+   "pos": "n",
+   "meaning": "pengetahuan"
+  },
+  {
+   "word": "lack",
+   "pos": "n",
+   "meaning": "kekurangan"
+  },
+  {
+   "word": "likely",
+   "pos": "adj",
+   "meaning": "mungkin, kemungkinan besar"
+  },
+  {
+   "word": "limit",
+   "pos": "n",
+   "meaning": "batas"
+  },
+  {
+   "word": "maintain",
+   "pos": "v",
+   "meaning": "mempertahankan"
+  },
+  {
+   "word": "major",
+   "pos": "adj",
+   "meaning": "utama, besar"
+  },
+  {
+   "word": "manage",
+   "pos": "v",
+   "meaning": "mengelola, berhasil"
+  },
+  {
+   "word": "measure",
+   "pos": "v",
+   "meaning": "mengukur"
+  },
+  {
+   "word": "method",
+   "pos": "n",
+   "meaning": "metode"
+  },
+  {
+   "word": "minor",
+   "pos": "adj",
+   "meaning": "kecil, minor"
+  },
+  {
+   "word": "moreover",
+   "pos": "adv",
+   "meaning": "selain itu"
+  },
+  {
+   "word": "necessary",
+   "pos": "adj",
+   "meaning": "perlu"
+  },
+  {
+   "word": "negative",
+   "pos": "adj",
+   "meaning": "negatif"
+  },
+  {
+   "word": "obtain",
+   "pos": "v",
+   "meaning": "memperoleh"
+  },
+  {
+   "word": "obvious",
+   "pos": "adj",
+   "meaning": "jelas"
+  },
+  {
+   "word": "occur",
+   "pos": "v",
+   "meaning": "terjadi"
+  },
+  {
+   "word": "opinion",
+   "pos": "n",
+   "meaning": "pendapat"
+  },
+  {
+   "word": "opportunity",
+   "pos": "n",
+   "meaning": "kesempatan"
+  },
+  {
+   "word": "option",
+   "pos": "n",
+   "meaning": "pilihan"
+  },
+  {
+   "word": "overall",
+   "pos": "adv",
+   "meaning": "secara keseluruhan"
+  },
+  {
+   "word": "particular",
+   "pos": "adj",
+   "meaning": "tertentu"
+  },
+  {
+   "word": "perform",
+   "pos": "v",
+   "meaning": "melakukan, tampil"
+  },
+  {
+   "word": "period",
+   "pos": "n",
+   "meaning": "periode"
+  },
+  {
+   "word": "persuade",
+   "pos": "v",
+   "meaning": "membujuk"
+  },
+  {
+   "word": "policy",
+   "pos": "n",
+   "meaning": "kebijakan"
+  },
+  {
+   "word": "population",
+   "pos": "n",
+   "meaning": "penduduk"
+  },
+  {
+   "word": "positive",
+   "pos": "adj",
+   "meaning": "positif"
+  },
+  {
+   "word": "possible",
+   "pos": "adj",
+   "meaning": "mungkin"
+  },
+  {
+   "word": "potential",
+   "pos": "n",
+   "meaning": "potensi"
+  },
+  {
+   "word": "prefer",
+   "pos": "v",
+   "meaning": "lebih suka"
+  },
+  {
+   "word": "pressure",
+   "pos": "n",
+   "meaning": "tekanan"
+  },
+  {
+   "word": "previous",
+   "pos": "adj",
+   "meaning": "sebelumnya"
+  },
+  {
+   "word": "primary",
+   "pos": "adj",
+   "meaning": "utama, dasar"
+  },
+  {
+   "word": "priority",
+   "pos": "n",
+   "meaning": "prioritas"
+  },
+  {
+   "word": "process",
+   "pos": "n",
+   "meaning": "proses"
+  },
+  {
+   "word": "produce",
+   "pos": "v",
+   "meaning": "menghasilkan"
+  },
+  {
+   "word": "promote",
+   "pos": "v",
+   "meaning": "mempromosikan"
+  },
+  {
+   "word": "proportion",
+   "pos": "n",
+   "meaning": "proporsi"
+  },
+  {
+   "word": "propose",
+   "pos": "v",
+   "meaning": "mengusulkan"
+  },
+  {
+   "word": "provide",
+   "pos": "v",
+   "meaning": "menyediakan"
+  },
+  {
+   "word": "purpose",
+   "pos": "n",
+   "meaning": "tujuan"
+  },
+  {
+   "word": "quality",
+   "pos": "n",
+   "meaning": "kualitas"
+  },
+  {
+   "word": "range",
+   "pos": "n",
+   "meaning": "rentang, kisaran"
+  },
+  {
+   "word": "rapid",
+   "pos": "adj",
+   "meaning": "cepat"
+  },
+  {
+   "word": "rarely",
+   "pos": "adv",
+   "meaning": "jarang"
+  },
+  {
+   "word": "reason",
+   "pos": "n",
+   "meaning": "alasan"
+  },
+  {
+   "word": "recent",
+   "pos": "adj",
+   "meaning": "baru-baru ini"
+  },
+  {
+   "word": "recognise",
+   "pos": "v",
+   "meaning": "mengenali"
+  },
+  {
+   "word": "recommend",
+   "pos": "v",
+   "meaning": "merekomendasikan"
+  },
+  {
+   "word": "reduce",
+   "pos": "v",
+   "meaning": "mengurangi"
+  },
+  {
+   "word": "reflect",
+   "pos": "v",
+   "meaning": "mencerminkan"
+  },
+  {
+   "word": "region",
+   "pos": "n",
+   "meaning": "wilayah"
+  },
+  {
+   "word": "rely on",
+   "pos": "v",
+   "meaning": "bergantung pada"
+  },
+  {
+   "word": "remain",
+   "pos": "v",
+   "meaning": "tetap"
+  },
+  {
+   "word": "remove",
+   "pos": "v",
+   "meaning": "menghapus, memindahkan"
+  },
+  {
+   "word": "replace",
+   "pos": "v",
+   "meaning": "mengganti"
+  },
+  {
+   "word": "require",
+   "pos": "v",
+   "meaning": "membutuhkan"
+  },
+  {
+   "word": "resource",
+   "pos": "n",
+   "meaning": "sumber daya"
+  },
+  {
+   "word": "respond",
+   "pos": "v",
+   "meaning": "menanggapi"
+  },
+  {
+   "word": "responsibility",
+   "pos": "n",
+   "meaning": "tanggung jawab"
+  },
+  {
+   "word": "result",
+   "pos": "n",
+   "meaning": "hasil"
+  },
+  {
+   "word": "reveal",
+   "pos": "v",
+   "meaning": "mengungkapkan"
+  },
+  {
+   "word": "rise",
+   "pos": "n",
+   "meaning": "kenaikan"
+  },
+  {
+   "word": "risk",
+   "pos": "n",
+   "meaning": "risiko"
+  },
+  {
+   "word": "role",
+   "pos": "n",
+   "meaning": "peran"
+  },
+  {
+   "word": "satisfy",
+   "pos": "v",
+   "meaning": "memuaskan"
+  },
+  {
+   "word": "section",
+   "pos": "n",
+   "meaning": "bagian"
+  },
+  {
+   "word": "seek",
+   "pos": "v",
+   "meaning": "mencari"
+  },
+  {
+   "word": "significant",
+   "pos": "adj",
+   "meaning": "signifikan"
+  },
+  {
+   "word": "similar",
+   "pos": "adj",
+   "meaning": "mirip"
+  },
+  {
+   "word": "skill",
+   "pos": "n",
+   "meaning": "keterampilan"
+  },
+  {
+   "word": "society",
+   "pos": "n",
+   "meaning": "masyarakat"
+  },
+  {
+   "word": "solution",
+   "pos": "n",
+   "meaning": "solusi"
+  },
+  {
+   "word": "source",
+   "pos": "n",
+   "meaning": "sumber"
+  },
+  {
+   "word": "specific",
+   "pos": "adj",
+   "meaning": "spesifik"
+  },
+  {
+   "word": "stable",
+   "pos": "adj",
+   "meaning": "stabil"
+  },
+  {
+   "word": "standard",
+   "pos": "n",
+   "meaning": "standar"
+  },
+  {
+   "word": "strategy",
+   "pos": "n",
+   "meaning": "strategi"
+  },
+  {
+   "word": "strength",
+   "pos": "n",
+   "meaning": "kekuatan"
+  },
+  {
+   "word": "structure",
+   "pos": "n",
+   "meaning": "struktur"
+  },
+  {
+   "word": "succeed",
+   "pos": "v",
+   "meaning": "berhasil"
+  },
+  {
+   "word": "sufficient",
+   "pos": "adj",
+   "meaning": "cukup"
+  },
+  {
+   "word": "suggest",
+   "pos": "v",
+   "meaning": "menyarankan"
+  },
+  {
+   "word": "support",
+   "pos": "v",
+   "meaning": "mendukung"
+  },
+  {
+   "word": "survey",
+   "pos": "n",
+   "meaning": "survei"
+  },
+  {
+   "word": "technique",
+   "pos": "n",
+   "meaning": "teknik"
+  },
+  {
+   "word": "temporary",
+   "pos": "adj",
+   "meaning": "sementara"
+  },
+  {
+   "word": "tend to",
+   "pos": "v",
+   "meaning": "cenderung"
+  },
+  {
+   "word": "therefore",
+   "pos": "adv",
+   "meaning": "oleh karena itu"
+  },
+  {
+   "word": "threat",
+   "pos": "n",
+   "meaning": "ancaman"
+  },
+  {
+   "word": "trend",
+   "pos": "n",
+   "meaning": "tren"
+  },
+  {
+   "word": "typical",
+   "pos": "adj",
+   "meaning": "khas, umum"
+  },
+  {
+   "word": "unemployment",
+   "pos": "n",
+   "meaning": "pengangguran"
+  },
+  {
+   "word": "unique",
+   "pos": "adj",
+   "meaning": "unik"
+  },
+  {
+   "word": "urban",
+   "pos": "adj",
+   "meaning": "perkotaan"
+  },
+  {
+   "word": "valuable",
+   "pos": "adj",
+   "meaning": "berharga"
+  },
+  {
+   "word": "various",
+   "pos": "adj",
+   "meaning": "berbagai"
+  },
+  {
+   "word": "vary",
+   "pos": "v",
+   "meaning": "bervariasi"
+  },
+  {
+   "word": "vital",
+   "pos": "adj",
+   "meaning": "sangat penting"
+  },
+  {
+   "word": "wealth",
+   "pos": "n",
+   "meaning": "kekayaan"
+  },
+  {
+   "word": "welfare",
+   "pos": "n",
+   "meaning": "kesejahteraan"
+  },
+  {
+   "word": "whereas",
+   "pos": "conj",
+   "meaning": "sedangkan"
+  },
+  {
+   "word": "whole",
+   "pos": "adj",
+   "meaning": "seluruh"
+  },
+  {
+   "word": "widespread",
+   "pos": "adj",
+   "meaning": "tersebar luas"
+  },
+  {
+   "word": "worth",
+   "pos": "adj",
+   "meaning": "bernilai, layak"
+  }
+ ]
+}

@@ -235,3 +235,39 @@ export const rubricSchema = z.object({
     .min(1),
 });
 export type Rubric = z.infer<typeof rubricSchema>;
+
+/* ---------- Reference (Kamus A–Z, V1 V2 V3, Rumus Grammar) ---------- */
+
+export const irregularVerbsSchema = z.object({
+  id: z.literal('irregular-verbs'),
+  note: z.string().min(1),
+  verbs: z.array(z.object({ v1: z.string().min(1), v2: z.string().min(1), v3: z.string().min(1), meaning: z.string().min(1) })).min(1),
+});
+export type IrregularVerb = z.infer<typeof irregularVerbsSchema>['verbs'][number];
+
+export const POS = ['n', 'v', 'adj', 'adv', 'prep', 'conj'] as const;
+export const dictionarySchema = z.object({
+  id: z.literal('dictionary'),
+  words: z.array(z.object({ word: z.string().min(1), pos: z.enum(POS), meaning: z.string().min(1) })).min(1),
+});
+
+export const grammarFormulasSchema = z.object({
+  id: z.literal('grammar-formulas'),
+  items: z
+    .array(
+      z.object({
+        id: z.string().regex(/^[a-z0-9-]+$/),
+        group: z.string().min(1),
+        name: z.string().min(1),
+        nameId: z.string().min(1),
+        formulas: z.array(z.object({ label: z.string().min(1), pattern: z.string().min(1) })).min(1),
+        usage: z.string().min(1),
+        examples: z.array(z.string().min(1)).min(1),
+        signals: z.array(z.string()).default([]),
+        /** unit ids whose Grammar Book page explains this */
+        related: z.array(z.string().regex(/^(a1|a2|b1|b2|c1|c2)-u\d{2}$/)).default([]),
+      }),
+    )
+    .min(1),
+});
+export type GrammarFormula = z.infer<typeof grammarFormulasSchema>['items'][number];

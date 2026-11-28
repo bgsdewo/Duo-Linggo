@@ -1,0 +1,894 @@
+{
+ "id": "irregular-verbs",
+ "note": "Kata kerja beraturan (regular) cukup ditambah -ed untuk V2 dan V3: work → worked → worked, study → studied → studied, stop → stopped → stopped. Daftar ini berisi kata kerja TIDAK beraturan (irregular) yang paling sering dipakai. V2 dipakai untuk past simple; V3 untuk perfect tenses (have/has/had + V3) dan kalimat pasif (be + V3).",
+ "verbs": [
+  {
+   "v1": "arise",
+   "v2": "arose",
+   "v3": "arisen",
+   "meaning": "muncul, timbul"
+  },
+  {
+   "v1": "awake",
+   "v2": "awoke",
+   "v3": "awoken",
+   "meaning": "bangun, terjaga"
+  },
+  {
+   "v1": "be",
+   "v2": "was/were",
+   "v3": "been",
+   "meaning": "adalah, ada"
+  },
+  {
+   "v1": "bear",
+   "v2": "bore",
+   "v3": "borne",
+   "meaning": "menanggung, menahan"
+  },
+  {
+   "v1": "beat",
+   "v2": "beat",
+   "v3": "beaten",
+   "meaning": "memukul, mengalahkan"
+  },
+  {
+   "v1": "become",
+   "v2": "became",
+   "v3": "become",
+   "meaning": "menjadi"
+  },
+  {
+   "v1": "begin",
+   "v2": "began",
+   "v3": "begun",
+   "meaning": "memulai"
+  },
+  {
+   "v1": "bend",
+   "v2": "bent",
+   "v3": "bent",
+   "meaning": "membengkokkan, menekuk"
+  },
+  {
+   "v1": "bet",
+   "v2": "bet",
+   "v3": "bet",
+   "meaning": "bertaruh"
+  },
+  {
+   "v1": "bind",
+   "v2": "bound",
+   "v3": "bound",
+   "meaning": "mengikat"
+  },
+  {
+   "v1": "bite",
+   "v2": "bit",
+   "v3": "bitten",
+   "meaning": "menggigit"
+  },
+  {
+   "v1": "bleed",
+   "v2": "bled",
+   "v3": "bled",
+   "meaning": "berdarah"
+  },
+  {
+   "v1": "blow",
+   "v2": "blew",
+   "v3": "blown",
+   "meaning": "meniup, bertiup"
+  },
+  {
+   "v1": "break",
+   "v2": "broke",
+   "v3": "broken",
+   "meaning": "memecahkan, merusak"
+  },
+  {
+   "v1": "breed",
+   "v2": "bred",
+   "v3": "bred",
+   "meaning": "mengembangbiakkan"
+  },
+  {
+   "v1": "bring",
+   "v2": "brought",
+   "v3": "brought",
+   "meaning": "membawa (ke sini)"
+  },
+  {
+   "v1": "broadcast",
+   "v2": "broadcast",
+   "v3": "broadcast",
+   "meaning": "menyiarkan"
+  },
+  {
+   "v1": "build",
+   "v2": "built",
+   "v3": "built",
+   "meaning": "membangun"
+  },
+  {
+   "v1": "burn",
+   "v2": "burnt/burned",
+   "v3": "burnt/burned",
+   "meaning": "membakar"
+  },
+  {
+   "v1": "burst",
+   "v2": "burst",
+   "v3": "burst",
+   "meaning": "meledak, pecah"
+  },
+  {
+   "v1": "buy",
+   "v2": "bought",
+   "v3": "bought",
+   "meaning": "membeli"
+  },
+  {
+   "v1": "cast",
+   "v2": "cast",
+   "v3": "cast",
+   "meaning": "melempar, memerankan"
+  },
+  {
+   "v1": "catch",
+   "v2": "caught",
+   "v3": "caught",
+   "meaning": "menangkap"
+  },
+  {
+   "v1": "choose",
+   "v2": "chose",
+   "v3": "chosen",
+   "meaning": "memilih"
+  },
+  {
+   "v1": "cling",
+   "v2": "clung",
+   "v3": "clung",
+   "meaning": "berpegang erat"
+  },
+  {
+   "v1": "come",
+   "v2": "came",
+   "v3": "come",
+   "meaning": "datang"
+  },
+  {
+   "v1": "cost",
+   "v2": "cost",
+   "v3": "cost",
+   "meaning": "berharga, menghabiskan biaya"
+  },
+  {
+   "v1": "creep",
+   "v2": "crept",
+   "v3": "crept",
+   "meaning": "merayap"
+  },
+  {
+   "v1": "cut",
+   "v2": "cut",
+   "v3": "cut",
+   "meaning": "memotong"
+  },
+  {
+   "v1": "deal",
+   "v2": "dealt",
+   "v3": "dealt",
+   "meaning": "menangani, berurusan"
+  },
+  {
+   "v1": "dig",
+   "v2": "dug",
+   "v3": "dug",
+   "meaning": "menggali"
+  },
+  {
+   "v1": "do",
+   "v2": "did",
+   "v3": "done",
+   "meaning": "melakukan, mengerjakan"
+  },
+  {
+   "v1": "draw",
+   "v2": "drew",
+   "v3": "drawn",
+   "meaning": "menggambar, menarik"
+  },
+  {
+   "v1": "dream",
+   "v2": "dreamt/dreamed",
+   "v3": "dreamt/dreamed",
+   "meaning": "bermimpi"
+  },
+  {
+   "v1": "drink",
+   "v2": "drank",
+   "v3": "drunk",
+   "meaning": "minum"
+  },
+  {
+   "v1": "drive",
+   "v2": "drove",
+   "v3": "driven",
+   "meaning": "mengemudi"
+  },
+  {
+   "v1": "eat",
+   "v2": "ate",
+   "v3": "eaten",
+   "meaning": "makan"
+  },
+  {
+   "v1": "fall",
+   "v2": "fell",
+   "v3": "fallen",
+   "meaning": "jatuh"
+  },
+  {
+   "v1": "feed",
+   "v2": "fed",
+   "v3": "fed",
+   "meaning": "memberi makan"
+  },
+  {
+   "v1": "feel",
+   "v2": "felt",
+   "v3": "felt",
+   "meaning": "merasa"
+  },
+  {
+   "v1": "fight",
+   "v2": "fought",
+   "v3": "fought",
+   "meaning": "berkelahi, berjuang"
+  },
+  {
+   "v1": "find",
+   "v2": "found",
+   "v3": "found",
+   "meaning": "menemukan"
+  },
+  {
+   "v1": "flee",
+   "v2": "fled",
+   "v3": "fled",
+   "meaning": "melarikan diri"
+  },
+  {
+   "v1": "fly",
+   "v2": "flew",
+   "v3": "flown",
+   "meaning": "terbang"
+  },
+  {
+   "v1": "forbid",
+   "v2": "forbade",
+   "v3": "forbidden",
+   "meaning": "melarang"
+  },
+  {
+   "v1": "forecast",
+   "v2": "forecast",
+   "v3": "forecast",
+   "meaning": "meramalkan"
+  },
+  {
+   "v1": "forget",
+   "v2": "forgot",
+   "v3": "forgotten",
+   "meaning": "lupa"
+  },
+  {
+   "v1": "forgive",
+   "v2": "forgave",
+   "v3": "forgiven",
+   "meaning": "memaafkan"
+  },
+  {
+   "v1": "freeze",
+   "v2": "froze",
+   "v3": "frozen",
+   "meaning": "membeku"
+  },
+  {
+   "v1": "get",
+   "v2": "got",
+   "v3": "got/gotten",
+   "meaning": "mendapat, menjadi"
+  },
+  {
+   "v1": "give",
+   "v2": "gave",
+   "v3": "given",
+   "meaning": "memberi"
+  },
+  {
+   "v1": "go",
+   "v2": "went",
+   "v3": "gone",
+   "meaning": "pergi"
+  },
+  {
+   "v1": "grind",
+   "v2": "ground",
+   "v3": "ground",
+   "meaning": "menggiling"
+  },
+  {
+   "v1": "grow",
+   "v2": "grew",
+   "v3": "grown",
+   "meaning": "tumbuh, menanam"
+  },
+  {
+   "v1": "hang",
+   "v2": "hung",
+   "v3": "hung",
+   "meaning": "menggantung"
+  },
+  {
+   "v1": "have",
+   "v2": "had",
+   "v3": "had",
+   "meaning": "mempunyai"
+  },
+  {
+   "v1": "hear",
+   "v2": "heard",
+   "v3": "heard",
+   "meaning": "mendengar"
+  },
+  {
+   "v1": "hide",
+   "v2": "hid",
+   "v3": "hidden",
+   "meaning": "bersembunyi, menyembunyikan"
+  },
+  {
+   "v1": "hit",
+   "v2": "hit",
+   "v3": "hit",
+   "meaning": "memukul"
+  },
+  {
+   "v1": "hold",
+   "v2": "held",
+   "v3": "held",
+   "meaning": "memegang, mengadakan"
+  },
+  {
+   "v1": "hurt",
+   "v2": "hurt",
+   "v3": "hurt",
+   "meaning": "menyakiti, terluka"
+  },
+  {
+   "v1": "keep",
+   "v2": "kept",
+   "v3": "kept",
+   "meaning": "menyimpan, menjaga"
+  },
+  {
+   "v1": "kneel",
+   "v2": "knelt",
+   "v3": "knelt",
+   "meaning": "berlutut"
+  },
+  {
+   "v1": "know",
+   "v2": "knew",
+   "v3": "known",
+   "meaning": "tahu, mengenal"
+  },
+  {
+   "v1": "lay",
+   "v2": "laid",
+   "v3": "laid",
+   "meaning": "meletakkan, bertelur"
+  },
+  {
+   "v1": "lead",
+   "v2": "led",
+   "v3": "led",
+   "meaning": "memimpin"
+  },
+  {
+   "v1": "lean",
+   "v2": "leant/leaned",
+   "v3": "leant/leaned",
+   "meaning": "bersandar"
+  },
+  {
+   "v1": "leap",
+   "v2": "leapt/leaped",
+   "v3": "leapt/leaped",
+   "meaning": "melompat"
+  },
+  {
+   "v1": "learn",
+   "v2": "learnt/learned",
+   "v3": "learnt/learned",
+   "meaning": "belajar"
+  },
+  {
+   "v1": "leave",
+   "v2": "left",
+   "v3": "left",
+   "meaning": "meninggalkan, berangkat"
+  },
+  {
+   "v1": "lend",
+   "v2": "lent",
+   "v3": "lent",
+   "meaning": "meminjamkan"
+  },
+  {
+   "v1": "let",
+   "v2": "let",
+   "v3": "let",
+   "meaning": "membiarkan"
+  },
+  {
+   "v1": "lie",
+   "v2": "lay",
+   "v3": "lain",
+   "meaning": "berbaring"
+  },
+  {
+   "v1": "light",
+   "v2": "lit",
+   "v3": "lit",
+   "meaning": "menyalakan"
+  },
+  {
+   "v1": "lose",
+   "v2": "lost",
+   "v3": "lost",
+   "meaning": "kehilangan, kalah"
+  },
+  {
+   "v1": "make",
+   "v2": "made",
+   "v3": "made",
+   "meaning": "membuat"
+  },
+  {
+   "v1": "mean",
+   "v2": "meant",
+   "v3": "meant",
+   "meaning": "berarti, bermaksud"
+  },
+  {
+   "v1": "meet",
+   "v2": "met",
+   "v3": "met",
+   "meaning": "bertemu"
+  },
+  {
+   "v1": "mislead",
+   "v2": "misled",
+   "v3": "misled",
+   "meaning": "menyesatkan"
+  },
+  {
+   "v1": "mistake",
+   "v2": "mistook",
+   "v3": "mistaken",
+   "meaning": "salah mengira"
+  },
+  {
+   "v1": "misunderstand",
+   "v2": "misunderstood",
+   "v3": "misunderstood",
+   "meaning": "salah paham"
+  },
+  {
+   "v1": "overcome",
+   "v2": "overcame",
+   "v3": "overcome",
+   "meaning": "mengatasi"
+  },
+  {
+   "v1": "oversleep",
+   "v2": "overslept",
+   "v3": "overslept",
+   "meaning": "kesiangan"
+  },
+  {
+   "v1": "overtake",
+   "v2": "overtook",
+   "v3": "overtaken",
+   "meaning": "menyalip, mengambil alih"
+  },
+  {
+   "v1": "pay",
+   "v2": "paid",
+   "v3": "paid",
+   "meaning": "membayar"
+  },
+  {
+   "v1": "prove",
+   "v2": "proved",
+   "v3": "proven/proved",
+   "meaning": "membuktikan"
+  },
+  {
+   "v1": "put",
+   "v2": "put",
+   "v3": "put",
+   "meaning": "menaruh"
+  },
+  {
+   "v1": "quit",
+   "v2": "quit",
+   "v3": "quit",
+   "meaning": "berhenti"
+  },
+  {
+   "v1": "read",
+   "v2": "read",
+   "v3": "read",
+   "meaning": "membaca (V2/V3 dibaca \"red\")"
+  },
+  {
+   "v1": "ride",
+   "v2": "rode",
+   "v3": "ridden",
+   "meaning": "mengendarai"
+  },
+  {
+   "v1": "ring",
+   "v2": "rang",
+   "v3": "rung",
+   "meaning": "berbunyi, menelepon"
+  },
+  {
+   "v1": "rise",
+   "v2": "rose",
+   "v3": "risen",
+   "meaning": "naik, terbit"
+  },
+  {
+   "v1": "run",
+   "v2": "ran",
+   "v3": "run",
+   "meaning": "berlari, menjalankan"
+  },
+  {
+   "v1": "say",
+   "v2": "said",
+   "v3": "said",
+   "meaning": "berkata"
+  },
+  {
+   "v1": "see",
+   "v2": "saw",
+   "v3": "seen",
+   "meaning": "melihat"
+  },
+  {
+   "v1": "seek",
+   "v2": "sought",
+   "v3": "sought",
+   "meaning": "mencari"
+  },
+  {
+   "v1": "sell",
+   "v2": "sold",
+   "v3": "sold",
+   "meaning": "menjual"
+  },
+  {
+   "v1": "send",
+   "v2": "sent",
+   "v3": "sent",
+   "meaning": "mengirim"
+  },
+  {
+   "v1": "set",
+   "v2": "set",
+   "v3": "set",
+   "meaning": "mengatur, menetapkan"
+  },
+  {
+   "v1": "sew",
+   "v2": "sewed",
+   "v3": "sewn",
+   "meaning": "menjahit"
+  },
+  {
+   "v1": "shake",
+   "v2": "shook",
+   "v3": "shaken",
+   "meaning": "mengguncang, berjabat"
+  },
+  {
+   "v1": "shine",
+   "v2": "shone",
+   "v3": "shone",
+   "meaning": "bersinar"
+  },
+  {
+   "v1": "shoot",
+   "v2": "shot",
+   "v3": "shot",
+   "meaning": "menembak, memotret"
+  },
+  {
+   "v1": "show",
+   "v2": "showed",
+   "v3": "shown",
+   "meaning": "menunjukkan"
+  },
+  {
+   "v1": "shrink",
+   "v2": "shrank",
+   "v3": "shrunk",
+   "meaning": "menyusut"
+  },
+  {
+   "v1": "shut",
+   "v2": "shut",
+   "v3": "shut",
+   "meaning": "menutup"
+  },
+  {
+   "v1": "sing",
+   "v2": "sang",
+   "v3": "sung",
+   "meaning": "bernyanyi"
+  },
+  {
+   "v1": "sink",
+   "v2": "sank",
+   "v3": "sunk",
+   "meaning": "tenggelam"
+  },
+  {
+   "v1": "sit",
+   "v2": "sat",
+   "v3": "sat",
+   "meaning": "duduk"
+  },
+  {
+   "v1": "sleep",
+   "v2": "slept",
+   "v3": "slept",
+   "meaning": "tidur"
+  },
+  {
+   "v1": "slide",
+   "v2": "slid",
+   "v3": "slid",
+   "meaning": "meluncur"
+  },
+  {
+   "v1": "speak",
+   "v2": "spoke",
+   "v3": "spoken",
+   "meaning": "berbicara"
+  },
+  {
+   "v1": "speed",
+   "v2": "sped",
+   "v3": "sped",
+   "meaning": "melaju cepat"
+  },
+  {
+   "v1": "spell",
+   "v2": "spelt/spelled",
+   "v3": "spelt/spelled",
+   "meaning": "mengeja"
+  },
+  {
+   "v1": "spend",
+   "v2": "spent",
+   "v3": "spent",
+   "meaning": "menghabiskan (waktu/uang)"
+  },
+  {
+   "v1": "spill",
+   "v2": "spilt/spilled",
+   "v3": "spilt/spilled",
+   "meaning": "menumpahkan"
+  },
+  {
+   "v1": "spin",
+   "v2": "spun",
+   "v3": "spun",
+   "meaning": "berputar"
+  },
+  {
+   "v1": "split",
+   "v2": "split",
+   "v3": "split",
+   "meaning": "membelah, membagi"
+  },
+  {
+   "v1": "spread",
+   "v2": "spread",
+   "v3": "spread",
+   "meaning": "menyebar"
+  },
+  {
+   "v1": "spring",
+   "v2": "sprang",
+   "v3": "sprung",
+   "meaning": "melompat, muncul"
+  },
+  {
+   "v1": "stand",
+   "v2": "stood",
+   "v3": "stood",
+   "meaning": "berdiri"
+  },
+  {
+   "v1": "steal",
+   "v2": "stole",
+   "v3": "stolen",
+   "meaning": "mencuri"
+  },
+  {
+   "v1": "stick",
+   "v2": "stuck",
+   "v3": "stuck",
+   "meaning": "menempel"
+  },
+  {
+   "v1": "sting",
+   "v2": "stung",
+   "v3": "stung",
+   "meaning": "menyengat"
+  },
+  {
+   "v1": "strike",
+   "v2": "struck",
+   "v3": "struck",
+   "meaning": "memukul, mogok"
+  },
+  {
+   "v1": "strive",
+   "v2": "strove",
+   "v3": "striven",
+   "meaning": "berusaha keras"
+  },
+  {
+   "v1": "swear",
+   "v2": "swore",
+   "v3": "sworn",
+   "meaning": "bersumpah"
+  },
+  {
+   "v1": "sweep",
+   "v2": "swept",
+   "v3": "swept",
+   "meaning": "menyapu"
+  },
+  {
+   "v1": "swim",
+   "v2": "swam",
+   "v3": "swum",
+   "meaning": "berenang"
+  },
+  {
+   "v1": "swing",
+   "v2": "swung",
+   "v3": "swung",
+   "meaning": "mengayun"
+  },
+  {
+   "v1": "take",
+   "v2": "took",
+   "v3": "taken",
+   "meaning": "mengambil"
+  },
+  {
+   "v1": "teach",
+   "v2": "taught",
+   "v3": "taught",
+   "meaning": "mengajar"
+  },
+  {
+   "v1": "tear",
+   "v2": "tore",
+   "v3": "torn",
+   "meaning": "merobek"
+  },
+  {
+   "v1": "tell",
+   "v2": "told",
+   "v3": "told",
+   "meaning": "memberi tahu, bercerita"
+  },
+  {
+   "v1": "think",
+   "v2": "thought",
+   "v3": "thought",
+   "meaning": "berpikir"
+  },
+  {
+   "v1": "throw",
+   "v2": "threw",
+   "v3": "thrown",
+   "meaning": "melempar"
+  },
+  {
+   "v1": "understand",
+   "v2": "understood",
+   "v3": "understood",
+   "meaning": "mengerti"
+  },
+  {
+   "v1": "undergo",
+   "v2": "underwent",
+   "v3": "undergone",
+   "meaning": "menjalani, mengalami"
+  },
+  {
+   "v1": "undertake",
+   "v2": "undertook",
+   "v3": "undertaken",
+   "meaning": "melaksanakan"
+  },
+  {
+   "v1": "upset",
+   "v2": "upset",
+   "v3": "upset",
+   "meaning": "membuat kesal"
+  },
+  {
+   "v1": "wake",
+   "v2": "woke",
+   "v3": "woken",
+   "meaning": "bangun"
+  },
+  {
+   "v1": "wear",
+   "v2": "wore",
+   "v3": "worn",
+   "meaning": "memakai (pakaian)"
+  },
+  {
+   "v1": "weave",
+   "v2": "wove",
+   "v3": "woven",
+   "meaning": "menenun"
+  },
+  {
+   "v1": "weep",
+   "v2": "wept",
+   "v3": "wept",
+   "meaning": "menangis"
+  },
+  {
+   "v1": "win",
+   "v2": "won",
+   "v3": "won",
+   "meaning": "menang"
+  },
+  {
+   "v1": "wind",
+   "v2": "wound",
+   "v3": "wound",
+   "meaning": "memutar, berliku"
+  },
+  {
+   "v1": "withdraw",
+   "v2": "withdrew",
+   "v3": "withdrawn",
+   "meaning": "menarik (uang), mundur"
+  },
+  {
+   "v1": "write",
+   "v2": "wrote",
+   "v3": "written",
+   "meaning": "menulis"
+  }
+ ]
+}

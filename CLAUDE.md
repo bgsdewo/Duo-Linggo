@@ -68,7 +68,8 @@ src/
     a1/           # unit-01-greetings.json, ...
     a2/
     b1/ b2/ c1/ c2/
-    exam/ielts/ exam/toefl/
+    exam/ielts/ exam/toefl/ exam/rubrics/
+    reference/    # dictionary.json, irregular-verbs.json, grammar-formulas.json
     schema.ts     # tipe + validasi (zod)
   lib/
     srs.ts        # algoritma spaced repetition (SM-2)
@@ -90,7 +91,7 @@ Level (A1–C2)
          └─ practice  → soal campuran
 ```
 
-Menu terpisah: **Vocab Bank**, **Grammar Book**, **Ujian Naik Level**, **Exam Prep** (IELTS/TOEFL, terbuka mulai B1), **Placement Test** di awal.
+Menu terpisah: **Kamus** (tab Kamus A–Z, V1 V2 V3, Rumus Grammar, Cari online, Vocab Bank, Grammar Book), **Ujian Naik Level**, **Exam Prep** (IELTS/TOEFL, terbuka mulai B1), **Placement Test** di awal.
 
 Lesson tidak ditulis manual: dibentuk otomatis dari `questions` unit, dikelompokkan per `module` (vocab → grammar → practice), maks. 10 soal per lesson (`src/lib/lessons.ts`). Id lesson = `<unitId>-l<n>`.
 
@@ -154,6 +155,13 @@ File di `src/content/exam/<ielts|toefl>/<id>.json` (id `ielts-reading-01`, `toef
 - `samples` = contoh jawaban `{ score, question?, text, comment }`; contoh untuk band ≥6 harus memenuhi `minWords`.
 - Rubrik penilaian mandiri di `src/content/exam/rubrics/<exam>-<skill>.json`. IELTS: rata-rata 4 kriteria dibulatkan ke 0.5. TOEFL: skor holistik 0–5 → perkiraan skala 1–6.
 - Skor latihan → perkiraan band IELTS / skor TOEFL 1–6 (`src/lib/examScore.ts`, `src/lib/ielts.ts`). Soal Exam Prep tidak masuk menu Ulang.
+
+### Referensi (menu Kamus)
+
+- `reference/dictionary.json` → `{ words: [{ word, pos: n|v|adj|adv|prep|conj, meaning }] }` (kata umum/akademik).
+- `reference/irregular-verbs.json` → `{ note, verbs: [{ v1, v2, v3, meaning }] }`.
+- `reference/grammar-formulas.json` → `{ items: [{ id, group, name, nameId, formulas: [{ label, pattern }], usage, examples, signals, related: [unitId] }] }`.
+- Kamus A–Z = gabungan vocab semua unit + `dictionary.json` + V1 dari `irregular-verbs.json`, tanpa duplikat (`src/lib/reference.ts`). Semua bisa dipakai offline dan tidak dikunci level.
 
 `id` harus unik dan stabil. Jangan mengganti `id` soal yang sudah ada, karena progres SRS tersimpan berdasarkan `id`.
 
