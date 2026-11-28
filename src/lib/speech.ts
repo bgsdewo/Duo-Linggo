@@ -1,4 +1,5 @@
 /** Text-to-speech and speech-to-text via the free Web Speech API. */
+import { prepareForMic, restoreAfterMic } from './sound';
 
 export type Accent = 'en-US' | 'en-GB';
 
@@ -102,6 +103,20 @@ export function sttSupported(): boolean {
   return getRecognitionCtor() !== null;
 }
 
+/** Opened from the home screen (installed PWA). */
+export function isStandalone(): boolean {
+  if (typeof window === 'undefined') return false;
+  return window.matchMedia?.('(display-mode: standalone)').matches || (navigator as Navigator & { standalone?: boolean }).standalone === true;
+}
+
+/**
+ * Speech recognition we can rely on. iPhone home-screen apps expose the API but it usually
+ * fails there, so we use record-and-compare instead.
+ */
+export function sttUsable(): boolean {
+  return sttSupported() && !(isIOS() && isStandalone());
+}
+
 export function isIOS(): boolean {
   if (typeof navigator === 'undefined') return false;
   return /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
@@ -133,6 +148,7 @@ export function listenOnce(lang: Accent = 'en-US', onPartial?: (text: string) =>
   const Ctor = getRecognitionCtor();
   if (!Ctor) return { promise: Promise.reject(new SpeechError('unsupported')), stop: () => {} };
   stopSpeaking(); // TTS and recognition fight over the audio session on iOS
+  prepareForMic();
   const rec = new Ctor();
   rec.lang = lang;
   rec.continuous = false;
@@ -149,6 +165,7 @@ export function listenOnce(lang: Accent = 'en-US', onPartial?: (text: string) =>
       if (settled) return;
       settled = true;
       clearTimeout(timer.id);
+      restoreAfterMic();
       fn();
     };
     rec.onresult = (e) => {

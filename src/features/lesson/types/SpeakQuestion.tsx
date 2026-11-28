@@ -1,12 +1,70 @@
-import { Mic } from 'lucide-react';
+import { Mic, RotateCcw, Square } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import { t } from '../../../app/strings';
 import { useProgress } from '../../../app/store';
 import { Button } from '../../../components/Button';
 import { similarity } from '../../../lib/answer';
-import { isIOS, listenOnce, speak, SpeechError, sttSupported, type SttError } from '../../../lib/speech';
+import { recorderSupported, startRecording, type Recording } from '../../../lib/recorder';
+import { isIOS, listenOnce, speak, SpeechError, sttUsable, type SttError } from '../../../lib/speech';
 import { SpeakerButtons } from './ListenQuestion';
 import type { QProps } from './common';
+
+/** Record-and-compare: works everywhere MediaRecorder does (incl. iPhone home-screen apps). */
+function RecordCompare({ locked }: { locked: boolean }) {
+  const [state, setState] = useState<'idle' | 'recording' | 'done' | 'error'>('idle');
+  const [url, setUrl] = useState<string>();
+  const rec = useRef<Recording | null>(null);
+  useEffect(() => () => { rec.current?.cancel(); }, []);
+  useEffect(() => () => { if (url) URL.revokeObjectURL(url); }, [url]);
+
+  const start = async () => {
+    try {
+      rec.current = await startRecording();
+      setState('recording');
+    } catch {
+      setState('error');
+    }
+  };
+  const stop = async () => {
+    const blob = await rec.current?.stop();
+    rec.current = null;
+    if (blob) setUrl(URL.createObjectURL(blob));
+    setState(blob ? 'done' : 'error');
+  };
+
+  if (!recorderSupported()) return null;
+  return (
+    <div className="flex w-full flex-col gap-3">
+      <p className="text-center text-sm font-bold text-muted">{t.lesson.recordMode}</p>
+      {state === 'recording' ? (
+        <button
+          onClick={() => void stop()}
+          style={{ '--shadow': '#B02525' } as React.CSSProperties}
+          className="btn3d flex min-h-[64px] w-full items-center justify-center gap-3 rounded-btn bg-wrong text-lg font-extrabold text-white"
+        >
+          <Square size={24} strokeWidth={2.6} /> {t.lesson.recordStop}
+        </button>
+      ) : (
+        <button
+          disabled={locked}
+          onClick={() => void start()}
+          style={{ '--shadow': '#E3E7DF' } as React.CSSProperties}
+          className="btn3d flex min-h-[64px] w-full items-center justify-center gap-3 rounded-btn border-2 border-line bg-white text-lg font-extrabold text-audio"
+        >
+          {state === 'done' ? <RotateCcw size={24} strokeWidth={2.4} /> : <Mic size={28} strokeWidth={2.4} />}
+          {state === 'done' ? t.lesson.recordAgain : t.lesson.recordStart}
+        </button>
+      )}
+      {state === 'done' && url && (
+        <div>
+          <p className="mb-1 text-sm font-bold text-muted">{t.lesson.recordYours}</p>
+          <audio controls src={url} className="w-full" />
+        </div>
+      )}
+      {state === 'error' && <p className="text-center font-bold text-wrong">{t.lesson.micBlocked}</p>}
+    </div>
+  );
+}
 
 export function SpeakQuestion({ question, locked, onResponse }: QProps) {
   const accent = useProgress((s) => s.accent);
@@ -14,6 +72,8 @@ export function SpeakQuestion({ question, locked, onResponse }: QProps) {
   const [heard, setHeard] = useState('');
   const [live, setLive] = useState('');
   const [errCode, setErrCode] = useState<SttError>('other');
+  // speech recognition unavailable (iPhone home-screen app) or failed → record & compare
+  const [recordMode, setRecordMode] = useState(() => !sttUsable());
   const stopRef = useRef<() => void>(() => {});
   const target = question.type === 'speak' ? question.target : '';
   const hidden = question.type === 'speak' && !!question.hideTarget;
@@ -23,7 +83,6 @@ export function SpeakQuestion({ question, locked, onResponse }: QProps) {
     return () => clearTimeout(id);
   }, [hidden, target, accent]);
   if (question.type !== 'speak') return null;
-  const supported = sttSupported();
 
   const start = async () => {
     setState('listening');
@@ -49,7 +108,12 @@ export function SpeakQuestion({ question, locked, onResponse }: QProps) {
     <div className="flex flex-col items-center gap-5">
       <SpeakerButtons text={question.target} />
       {hidden && locked && <p className="rounded-2xl bg-white p-3 text-center text-lg font-black">{question.target}</p>}
-      {supported ? (
+      {recordMode ? (
+        <>
+          {isIOS() && !sttUsable() && <p className="text-center text-xs font-semibold text-muted">{t.lesson.recordModeWhy}</p>}
+          <RecordCompare locked={locked} />
+        </>
+      ) : (
         <>
           <button
             disabled={locked}
@@ -68,11 +132,16 @@ export function SpeakQuestion({ question, locked, onResponse }: QProps) {
               {t.lesson.speakHeard} <span className="text-ink">“{heard}”</span>
             </p>
           )}
-          {state === 'error' && <p className="text-center font-bold text-wrong">{t.lesson.speakErrors[errCode]}</p>}
+          {state === 'error' && (
+            <>
+              <p className="text-center font-bold text-wrong">{t.lesson.speakErrors[errCode]}</p>
+              {recorderSupported() && errCode !== 'no-speech' && (
+                <Button variant="outline" block onClick={() => setRecordMode(true)}>{t.lesson.recordFallback}</Button>
+              )}
+            </>
+          )}
           {state === 'idle' && isIOS() && <p className="text-center text-xs font-semibold text-muted">{t.lesson.speakIosTip}</p>}
         </>
-      ) : (
-        <p className="rounded-2xl bg-white p-4 text-center font-semibold text-muted">{t.lesson.speakUnsupported}</p>
       )}
       {!locked && state !== 'listening' && (
         <Button variant="outline" block onClick={() => onResponse({ kind: 'speech', value: heard, selfConfirmed: true })}>

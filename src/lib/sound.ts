@@ -14,9 +14,35 @@ function audio(): AudioContext | null {
   if (typeof window === 'undefined') return null;
   const Ctor = window.AudioContext ?? (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
   if (!Ctor) return null;
+  // iOS puts the context into "interrupted" (or closes it) after the microphone was used: start fresh
+  const state = ctx?.state as string | undefined;
+  if (state === 'interrupted' || state === 'closed') ctx = null;
   ctx ??= new Ctor();
-  if (ctx.state === 'suspended') void ctx.resume();
+  if (ctx.state !== 'running') void ctx.resume().catch(() => {});
   return ctx;
+}
+
+type AudioSessionNav = Navigator & { audioSession?: { type: string } };
+
+/** Call before using the microphone (iOS Safari 17+ audio session API, ignored elsewhere). */
+export function prepareForMic(): void {
+  const s = (navigator as AudioSessionNav).audioSession;
+  if (s) s.type = 'play-and-record';
+}
+
+/**
+ * Call after the microphone is released. On iPhone the audio session stays in "record" mode
+ * (sound muted or routed to the earpiece) — switch back to playback and rebuild the context.
+ */
+export function restoreAfterMic(): void {
+  const s = (navigator as AudioSessionNav).audioSession;
+  if (s) s.type = 'playback';
+  if (ctx) {
+    const old = ctx;
+    ctx = null;
+    void old.close().catch(() => {});
+  }
+  audio();
 }
 
 function play(tones: Tone[]) {

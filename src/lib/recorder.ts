@@ -1,3 +1,4 @@
+import { prepareForMic, restoreAfterMic } from './sound';
 import { kv } from './storage';
 
 /** Microphone recording via MediaRecorder (free, on-device). Recordings stay in IndexedDB on this device. */
@@ -11,14 +12,24 @@ export interface Recording {
 }
 
 export async function startRecording(): Promise<Recording> {
-  const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+  prepareForMic();
+  let stream: MediaStream;
+  try {
+    stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+  } catch (e) {
+    restoreAfterMic();
+    throw e;
+  }
   // iOS Safari records audio/mp4, Chrome/Android webm/opus — pick one the browser supports
   const mimeType = ['audio/mp4', 'audio/webm;codecs=opus', 'audio/webm'].find((m) => MediaRecorder.isTypeSupported?.(m));
   const rec = mimeType ? new MediaRecorder(stream, { mimeType }) : new MediaRecorder(stream);
   const chunks: Blob[] = [];
   rec.ondataavailable = (e) => e.data.size && chunks.push(e.data);
   rec.start();
-  const release = () => stream.getTracks().forEach((t) => t.stop());
+  const release = () => {
+    stream.getTracks().forEach((t) => t.stop());
+    restoreAfterMic(); // give sound effects their speaker back (iPhone)
+  };
   return {
     stop: () =>
       new Promise<Blob>((resolve) => {
