@@ -110,6 +110,21 @@ export function ProfilePage() {
             </button>
           </div>
           <div className="mb-4 rounded-2xl border-2 border-line bg-white p-4">
+            <Button
+              variant="outline"
+              block
+              onClick={() => {
+                setSfxEnabled(true);
+                sfx.correct();
+                setTimeout(() => sfx.wrong(), 700);
+                setTimeout(() => { sfx.complete(); setSfxEnabled(p.sfx); }, 1500);
+              }}
+            >
+              {t.profile.testSfx}
+            </Button>
+            <p className="mt-2 text-sm font-semibold text-muted">{t.profile.sfxHint}</p>
+          </div>
+          <div className="mb-4 rounded-2xl border-2 border-line bg-white p-4">
             <div className="mb-2 font-bold">{t.profile.accent}</div>
             <div className="mb-3 flex gap-2">
               {(['en-US', 'en-GB'] as const).map((a) => (
@@ -136,6 +151,7 @@ export function ProfilePage() {
           <Link to="/placement"><Button variant="outline" block>{t.profile.retakePlacement}</Button></Link>
           <Button variant="ghost" block className="!text-wrong" onClick={() => setConfirmReset(true)}>{t.profile.reset}</Button>
         </div>
+        <p className="mt-6 text-center text-xs font-bold text-muted">{t.profile.version(__APP_VERSION__)}</p>
       </main>
 
       <Sheet open={confirmReset} onClose={() => setConfirmReset(false)}>

@@ -3,7 +3,11 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
 
+// version shown in Profile: date + time of the build (UTC)
+const buildVersion = new Date().toISOString().slice(0, 16).replace('T', ' ');
+
 export default defineConfig({
+  define: { __APP_VERSION__: JSON.stringify(buildVersion) },
   // relative base so the build works on GitHub Pages sub-paths and any static host
   base: './',
   plugins: [

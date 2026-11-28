@@ -25,7 +25,7 @@ function play(tones: Tone[]) {
   if (!ac) return;
   const t0 = ac.currentTime + 0.01;
   const master = ac.createGain();
-  master.gain.value = 0.22;
+  master.gain.value = 0.6;
   master.connect(ac.destination);
   for (const tn of tones) {
     const osc = ac.createOscillator();
@@ -48,9 +48,37 @@ function vibrate(pattern: number | number[]) {
   if (enabled && typeof navigator !== 'undefined' && 'vibrate' in navigator) navigator.vibrate(pattern);
 }
 
+/**
+ * Mobile browsers only allow audio after a user gesture. Create/resume the context on the
+ * first touch anywhere and play a silent buffer (needed on iOS Safari).
+ */
+export function unlockAudioOnFirstGesture() {
+  if (typeof window === 'undefined') return;
+  const unlock = () => {
+    const ac = audio();
+    if (ac) {
+      const buf = ac.createBuffer(1, 1, 22050);
+      const src = ac.createBufferSource();
+      src.buffer = buf;
+      src.connect(ac.destination);
+      src.start(0);
+    }
+    if (ac?.state === 'running') {
+      window.removeEventListener('pointerdown', unlock, true);
+      window.removeEventListener('keydown', unlock, true);
+    }
+  };
+  window.addEventListener('pointerdown', unlock, true);
+  window.addEventListener('keydown', unlock, true);
+}
+
+export function audioState(): string {
+  return ctx?.state ?? 'belum aktif';
+}
+
 export const sfx = {
   /** soft tap when choosing an option */
-  tap: () => play([{ freq: 600, start: 0, dur: 0.05, type: 'triangle', gain: 0.35 }]),
+  tap: () => play([{ freq: 660, start: 0, dur: 0.06, type: 'triangle', gain: 0.5 }]),
   /** bright two-note chime */
   correct: () =>
     play([
@@ -61,8 +89,8 @@ export const sfx = {
   /** low, short "bonk" + small vibration */
   wrong: () => {
     play([
-      { freq: 260, start: 0, dur: 0.16, type: 'square', gain: 0.25, slideTo: 200 },
-      { freq: 190, start: 0.14, dur: 0.26, type: 'square', gain: 0.25, slideTo: 140 },
+      { freq: 330, start: 0, dur: 0.16, type: 'square', gain: 0.35, slideTo: 260 },
+      { freq: 250, start: 0.14, dur: 0.28, type: 'square', gain: 0.35, slideTo: 180 },
     ]);
     vibrate(120);
   },
