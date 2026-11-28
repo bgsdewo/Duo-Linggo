@@ -357,6 +357,147 @@
         "The government has cut fuel subsidies",
         "The government reduced fuel subsidies"
       ]
+    },
+    {
+      "id": "c1-u02-q19",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "passive-reporting",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "It ___ that the company will cut jobs.",
+      "options": [
+        "is rumoured",
+        "rumours",
+        "is rumouring"
+      ],
+      "answer": 0,
+      "explanation": "It is + V3 + that.",
+      "part": 2
+    },
+    {
+      "id": "c1-u02-q20",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "passive-reporting",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "The minister is said ___ last week.",
+      "options": [
+        "to resign",
+        "to have resigned",
+        "resigning"
+      ],
+      "answer": 1,
+      "explanation": "Kejadian lampau → to have + V3.",
+      "part": 2
+    },
+    {
+      "id": "c1-u02-q21",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "passive-reporting",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "Unemployment is expected ___ rise next year.",
+      "answer": [
+        "to"
+      ],
+      "explanation": "be expected to + V1.",
+      "part": 2
+    },
+    {
+      "id": "c1-u02-q22",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "passive-reporting",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "It ___ estimated that 2 million people lost their jobs. (to be, lampau)",
+      "answer": [
+        "was"
+      ],
+      "explanation": "It was estimated that…",
+      "part": 2
+    },
+    {
+      "id": "c1-u02-q23",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "passive-reporting",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "The painting is believed ___ worth millions.",
+      "options": [
+        "being",
+        "to be",
+        "be"
+      ],
+      "answer": 1,
+      "explanation": "Keadaan sekarang → to be.",
+      "part": 2
+    },
+    {
+      "id": "c1-u02-q24",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "passive-reporting",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Ubah: \"People think the economy is recovering.\" →",
+      "options": [
+        "The economy is thought to be recovering.",
+        "The economy thinks to recover.",
+        "It is thought the economy to recover."
+      ],
+      "answer": 0,
+      "explanation": "Subjek + is thought + to be + V-ing.",
+      "part": 2
+    },
+    {
+      "id": "c1-u02-q25",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "passive-reporting",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Diperkirakan harga akan turun.\"",
+      "words": [
+        "it",
+        "is",
+        "expected",
+        "that",
+        "prices",
+        "will",
+        "fall",
+        "expects"
+      ],
+      "answer": "It is expected that prices will fall.",
+      "part": 2
+    },
+    {
+      "id": "c1-u02-q26",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "passive-reporting",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Perusahaan itu dilaporkan telah merugi.",
+      "answer": [
+        "The company is reported to have lost money",
+        "The company was reported to have lost money",
+        "The company is reported to have made a loss",
+        "It is reported that the company has lost money"
+      ],
+      "part": 2
     }
   ]
 }

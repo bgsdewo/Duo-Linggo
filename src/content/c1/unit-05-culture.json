@@ -362,6 +362,149 @@
         "Globalisation has changed local culture",
         "Globalization has changed local culture"
       ]
+    },
+    {
+      "id": "c1-u05-q19",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "participle-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "___ the email, she deleted it immediately.",
+      "options": [
+        "Read",
+        "Having read",
+        "Reading had"
+      ],
+      "answer": 1,
+      "explanation": "Selesai lebih dulu → Having + V3.",
+      "part": 2
+    },
+    {
+      "id": "c1-u05-q20",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "participle-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "___ by millions, the song became a global hit.",
+      "options": [
+        "Streaming",
+        "Streamed",
+        "Having stream"
+      ],
+      "answer": 1,
+      "explanation": "Makna pasif → V3.",
+      "part": 2
+    },
+    {
+      "id": "c1-u05-q21",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "participle-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "___ (feel) homesick, he called his mother. (karena merasa)",
+      "answer": [
+        "Feeling"
+      ],
+      "explanation": "Sebab/bersamaan → -ing.",
+      "part": 2
+    },
+    {
+      "id": "c1-u05-q22",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "participle-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "Not ___ (want) to be late, we took a taxi.",
+      "answer": [
+        "wanting"
+      ],
+      "explanation": "Not + -ing.",
+      "part": 2
+    },
+    {
+      "id": "c1-u05-q23",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "participle-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "The man ___ next to me on the plane was a chef.",
+      "options": [
+        "sat",
+        "sitting",
+        "having sit"
+      ],
+      "answer": 1,
+      "explanation": "Reduced relative clause aktif → -ing (= who was sitting).",
+      "part": 2
+    },
+    {
+      "id": "c1-u05-q24",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "participle-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih yang benar:",
+      "options": [
+        "Arriving at the airport, my passport was lost.",
+        "Arriving at the airport, I realised I had lost my passport.",
+        "Arrived at the airport, I lost my passport."
+      ],
+      "answer": 1,
+      "explanation": "Subjek klausa utama harus pelaku \"arriving\".",
+      "part": 2
+    },
+    {
+      "id": "c1-u05-q25",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "participle-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Lahir di Bali, dia fasih berbahasa Bali.\"",
+      "words": [
+        "born",
+        "in",
+        "Bali",
+        "she",
+        "speaks",
+        "Balinese",
+        "fluently",
+        "bearing"
+      ],
+      "answer": "Born in Bali, she speaks Balinese fluently.",
+      "part": 2
+    },
+    {
+      "id": "c1-u05-q26",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "participle-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Setelah menyelesaikan kuliahnya, dia bekerja di Jakarta.",
+      "answer": [
+        "Having finished her studies, she worked in Jakarta",
+        "Having finished his studies, he worked in Jakarta",
+        "After finishing her studies, she worked in Jakarta",
+        "After finishing his studies, he worked in Jakarta",
+        "Having completed her studies, she worked in Jakarta",
+        "Having completed his studies, he worked in Jakarta"
+      ],
+      "part": 2
     }
   ]
 }

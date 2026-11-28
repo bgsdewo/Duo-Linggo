@@ -353,6 +353,141 @@
         "What did you do at the weekend",
         "What did you do on the weekend"
       ]
+    },
+    {
+      "id": "a2-u01-q19",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "past-simple",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "She ___ (stop) the car and got out.",
+      "options": [
+        "stoped",
+        "stopped",
+        "stops"
+      ],
+      "answer": 1,
+      "explanation": "Satu suku kata konsonan-vokal-konsonan → gandakan: stopped.",
+      "part": 2
+    },
+    {
+      "id": "a2-u01-q20",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "past-simple",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "They ___ at the party last night.",
+      "options": [
+        "was",
+        "were",
+        "are"
+      ],
+      "answer": 1,
+      "explanation": "They → were.",
+      "part": 2
+    },
+    {
+      "id": "a2-u01-q21",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "past-simple",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "I ___ (write) a letter yesterday.",
+      "answer": [
+        "wrote"
+      ],
+      "explanation": "write → wrote.",
+      "part": 2
+    },
+    {
+      "id": "a2-u01-q22",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "past-simple",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "We didn't ___ (go) out last weekend.",
+      "answer": [
+        "go"
+      ],
+      "explanation": "didn't + V1.",
+      "part": 2
+    },
+    {
+      "id": "a2-u01-q23",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "past-simple",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Where ___ you go on holiday?",
+      "options": [
+        "did",
+        "do you",
+        "were"
+      ],
+      "answer": 0,
+      "explanation": "Pertanyaan lampau: Where did you go…?",
+      "part": 2
+    },
+    {
+      "id": "a2-u01-q24",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "past-simple",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih yang SALAH:",
+      "options": [
+        "He bought a bike.",
+        "He buyed a bike.",
+        "He didn't buy a bike."
+      ],
+      "answer": 1,
+      "explanation": "buy → bought (irregular).",
+      "part": 2
+    },
+    {
+      "id": "a2-u01-q25",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "past-simple",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Kapan kamu tiba?\"",
+      "words": [
+        "when",
+        "did",
+        "you",
+        "arrive",
+        "arrived"
+      ],
+      "answer": "When did you arrive?",
+      "part": 2
+    },
+    {
+      "id": "a2-u01-q26",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "past-simple",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Saya bertemu teman lama dua hari yang lalu.",
+      "answer": [
+        "I met an old friend two days ago"
+      ],
+      "part": 2
     }
   ]
 }

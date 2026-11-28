@@ -353,6 +353,143 @@
       "answer": [
         "We have two daughters"
       ]
+    },
+    {
+      "id": "a1-u02-q19",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "possessives",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "This is Tom and ___ sister, Anna.",
+      "options": [
+        "he",
+        "his",
+        "him"
+      ],
+      "answer": 1,
+      "explanation": "Kepemilikan Tom → his.",
+      "part": 2
+    },
+    {
+      "id": "a1-u02-q20",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "possessives",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "The cat is eating ___ food.",
+      "options": [
+        "it",
+        "its",
+        "it's"
+      ],
+      "answer": 1,
+      "explanation": "Milik benda/hewan → its (tanpa apostrof).",
+      "part": 2
+    },
+    {
+      "id": "a1-u02-q21",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "possessives",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "We love ___ grandparents. (milik kami)",
+      "answer": [
+        "our"
+      ],
+      "explanation": "We → our.",
+      "part": 2
+    },
+    {
+      "id": "a1-u02-q22",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "possessives",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "Is that ___ car, Mr. Lee? (milikmu)",
+      "answer": [
+        "your"
+      ],
+      "explanation": "You → your.",
+      "part": 2
+    },
+    {
+      "id": "a1-u02-q23",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "possessives",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Andi and Rudi are brothers. ___ father is a pilot.",
+      "options": [
+        "His",
+        "Their",
+        "Our"
+      ],
+      "answer": 1,
+      "explanation": "Andi and Rudi = they → their.",
+      "part": 2
+    },
+    {
+      "id": "a1-u02-q24",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "possessives",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih yang benar:",
+      "options": [
+        "My sister's name is Lia.",
+        "My sister name is Lia.",
+        "My sisters name's Lia."
+      ],
+      "answer": 0,
+      "explanation": "Kepemilikan orang → 's.",
+      "part": 2
+    },
+    {
+      "id": "a1-u02-q25",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "possessives",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Rumah nenek saya besar.\"",
+      "words": [
+        "my",
+        "grandmother's",
+        "house",
+        "is",
+        "big",
+        "grandmother"
+      ],
+      "answer": "My grandmother's house is big.",
+      "part": 2
+    },
+    {
+      "id": "a1-u02-q26",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "possessives",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Nama ayahnya (perempuan) adalah Budi.",
+      "answer": [
+        "Her father's name is Budi",
+        "Her dad's name is Budi"
+      ],
+      "part": 2
     }
   ]
 }

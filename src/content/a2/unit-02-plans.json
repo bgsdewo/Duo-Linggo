@@ -357,6 +357,147 @@
         "What is your plan for tomorrow",
         "What's your plan for tomorrow"
       ]
+    },
+    {
+      "id": "a2-u02-q19",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "going-to-will",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "We ___ going to visit our cousins next week.",
+      "options": [
+        "is",
+        "am",
+        "are"
+      ],
+      "answer": 2,
+      "explanation": "We → are going to.",
+      "part": 2
+    },
+    {
+      "id": "a2-u02-q20",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "going-to-will",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"I'm cold.\" \"I ___ close the window.\"",
+      "options": [
+        "'ll",
+        "am going to",
+        "going to"
+      ],
+      "answer": 0,
+      "explanation": "Keputusan spontan → will.",
+      "part": 2
+    },
+    {
+      "id": "a2-u02-q21",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "going-to-will",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "He is ___ to start a new job in May.",
+      "answer": [
+        "going"
+      ],
+      "explanation": "be going to.",
+      "part": 2
+    },
+    {
+      "id": "a2-u02-q22",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "going-to-will",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "I think it ___ be sunny tomorrow. (prediksi)",
+      "answer": [
+        "will"
+      ],
+      "explanation": "Prediksi pendapat → will.",
+      "part": 2
+    },
+    {
+      "id": "a2-u02-q23",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "going-to-will",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "___ you help me with this bag?",
+      "options": [
+        "Will",
+        "Are",
+        "Going"
+      ],
+      "answer": 0,
+      "explanation": "Permintaan → Will you…?",
+      "part": 2
+    },
+    {
+      "id": "a2-u02-q24",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "going-to-will",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih yang benar:",
+      "options": [
+        "She won't to come.",
+        "She won't come.",
+        "She doesn't will come."
+      ],
+      "answer": 1,
+      "explanation": "won't + V1.",
+      "part": 2
+    },
+    {
+      "id": "a2-u02-q25",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "going-to-will",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Mereka tidak akan pindah tahun ini.\"",
+      "words": [
+        "they",
+        "are",
+        "not",
+        "going",
+        "to",
+        "move",
+        "this",
+        "year",
+        "will"
+      ],
+      "answer": "They are not going to move this year.",
+      "part": 2
+    },
+    {
+      "id": "a2-u02-q26",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "going-to-will",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Saya berjanji akan meneleponmu nanti malam.",
+      "answer": [
+        "I promise I will call you tonight",
+        "I promise I'll call you tonight",
+        "I promise to call you tonight"
+      ],
+      "part": 2
     }
   ]
 }

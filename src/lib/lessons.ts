@@ -39,10 +39,12 @@ export function lessonsOf(unit: Unit): Lesson[] {
     practice: [],
   };
   for (const m of MODULES) {
-    const qs = unit.questions.filter((q) => q.module === m);
+    const qs = unit.questions.filter((q) => q.module === m && !q.part);
     const chunks = Math.ceil(qs.length / MAX);
     const size = Math.ceil(qs.length / Math.max(1, chunks));
     for (let i = 0; i < qs.length; i += size) push(`${unit.id}-l${++hand}`, m, qs.slice(i, i + size));
+    // questions added later (part 2) get their own stage after the generated ones
+    extra[m].push([`${m[0]}p2`, unit.questions.filter((q) => q.module === m && q.part === 2)]);
     for (const [suffix, qs2] of extra[m]) {
       for (let i = 0, part = 0; i < qs2.length; i += MAX, part++) push(`${unit.id}-${suffix}${part ? `-${part + 1}` : ''}`, m, qs2.slice(i, i + MAX));
     }

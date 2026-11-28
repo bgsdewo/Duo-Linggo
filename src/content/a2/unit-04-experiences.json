@@ -356,6 +356,145 @@
         "I haven't eaten yet",
         "I haven't eaten"
       ]
+    },
+    {
+      "id": "a2-u04-q19",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "present-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "I ___ never seen snow.",
+      "options": [
+        "has",
+        "have",
+        "am"
+      ],
+      "answer": 1,
+      "explanation": "I → have.",
+      "part": 2
+    },
+    {
+      "id": "a2-u04-q20",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "present-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "She has ___ to Japan three times.",
+      "options": [
+        "go",
+        "gone",
+        "been"
+      ],
+      "answer": 2,
+      "explanation": "Pengalaman pergi lalu kembali → been.",
+      "part": 2
+    },
+    {
+      "id": "a2-u04-q21",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "present-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "Have you ___ (finish) your homework yet?",
+      "answer": [
+        "finished"
+      ],
+      "explanation": "have + V3.",
+      "part": 2
+    },
+    {
+      "id": "a2-u04-q22",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "present-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "He has ___ arrived. (baru saja)",
+      "answer": [
+        "just"
+      ],
+      "explanation": "just sebelum V3.",
+      "part": 2
+    },
+    {
+      "id": "a2-u04-q23",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "present-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "I have lived here ___ 2019.",
+      "options": [
+        "for",
+        "since",
+        "ago"
+      ],
+      "answer": 1,
+      "explanation": "Titik waktu → since.",
+      "part": 2
+    },
+    {
+      "id": "a2-u04-q24",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "present-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "I have lived here ___ five years.",
+      "options": [
+        "for",
+        "since",
+        "ago"
+      ],
+      "answer": 0,
+      "explanation": "Durasi → for.",
+      "part": 2
+    },
+    {
+      "id": "a2-u04-q25",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "present-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Apakah dia sudah membaca buku itu?\"",
+      "words": [
+        "has",
+        "she",
+        "read",
+        "the",
+        "book",
+        "yet",
+        "already"
+      ],
+      "answer": "Has she read the book yet?",
+      "part": 2
+    },
+    {
+      "id": "a2-u04-q26",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "present-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Kami sudah tinggal di sini selama sepuluh tahun.",
+      "answer": [
+        "We have lived here for ten years",
+        "We've lived here for ten years",
+        "We have been living here for ten years"
+      ],
+      "part": 2
     }
   ]
 }

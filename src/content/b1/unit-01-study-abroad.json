@@ -364,6 +364,147 @@
         "Unless you pay the fee, you cannot register",
         "Unless you pay the fee, you can't register"
       ]
+    },
+    {
+      "id": "b1-u01-q19",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "first-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "If she ___ hard, she will pass the IELTS.",
+      "options": [
+        "studies",
+        "will study",
+        "studied"
+      ],
+      "answer": 0,
+      "explanation": "If + present simple.",
+      "part": 2
+    },
+    {
+      "id": "b1-u01-q20",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "first-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "We'll miss the bus if we ___ now.",
+      "options": [
+        "don't leave",
+        "won't leave",
+        "didn't leave"
+      ],
+      "answer": 0,
+      "explanation": "Klausa if tidak memakai will.",
+      "part": 2
+    },
+    {
+      "id": "b1-u01-q21",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "first-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "If you heat water to 100°C, it ___ (boil). (fakta — zero conditional)",
+      "answer": [
+        "boils"
+      ],
+      "explanation": "Zero conditional: if + present, present.",
+      "part": 2
+    },
+    {
+      "id": "b1-u01-q22",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "first-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "I won't go ___ you come with me. (kecuali)",
+      "answer": [
+        "unless"
+      ],
+      "explanation": "unless = if … not.",
+      "part": 2
+    },
+    {
+      "id": "b1-u01-q23",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "first-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "If it rains tomorrow, the match ___ cancelled.",
+      "options": [
+        "is",
+        "will be",
+        "was"
+      ],
+      "answer": 1,
+      "explanation": "Akibat masa depan → will.",
+      "part": 2
+    },
+    {
+      "id": "b1-u01-q24",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "first-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih yang SALAH:",
+      "options": [
+        "If I see him, I'll tell him.",
+        "If I will see him, I tell him.",
+        "I'll tell him if I see him."
+      ],
+      "answer": 1,
+      "explanation": "Tidak ada will setelah if; akibat butuh will.",
+      "part": 2
+    },
+    {
+      "id": "b1-u01-q25",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "first-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Kalau kamu butuh bantuan, telepon aku.\"",
+      "words": [
+        "if",
+        "you",
+        "need",
+        "help",
+        "call",
+        "me",
+        "will"
+      ],
+      "answer": "If you need help, call me.",
+      "part": 2
+    },
+    {
+      "id": "b1-u01-q26",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "first-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Jika saya tidak mendapat beasiswa, saya akan bekerja dulu.",
+      "answer": [
+        "If I do not get the scholarship, I will work first",
+        "If I don't get the scholarship, I will work first",
+        "If I don't get the scholarship, I'll work first",
+        "If I do not get a scholarship, I will work first",
+        "If I don't get a scholarship, I'll work first"
+      ],
+      "part": 2
     }
   ]
 }

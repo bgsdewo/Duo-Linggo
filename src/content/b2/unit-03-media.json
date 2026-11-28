@@ -358,6 +358,147 @@
         "Is this source reliable",
         "Is this a reliable source"
       ]
+    },
+    {
+      "id": "b2-u03-q19",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "relative-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "The woman ___ lives next door is a lawyer.",
+      "options": [
+        "which",
+        "who",
+        "whose"
+      ],
+      "answer": 1,
+      "explanation": "Orang → who.",
+      "part": 2
+    },
+    {
+      "id": "b2-u03-q20",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "relative-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "This is the book ___ changed my life.",
+      "options": [
+        "who",
+        "that",
+        "where"
+      ],
+      "answer": 1,
+      "explanation": "Benda → that/which.",
+      "part": 2
+    },
+    {
+      "id": "b2-u03-q21",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "relative-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "That's the café ___ we first met. (tempat)",
+      "answer": [
+        "where"
+      ],
+      "explanation": "Tempat → where.",
+      "part": 2
+    },
+    {
+      "id": "b2-u03-q22",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "relative-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "I know a student ___ father is a journalist. (milik)",
+      "answer": [
+        "whose"
+      ],
+      "explanation": "Kepemilikan → whose.",
+      "part": 2
+    },
+    {
+      "id": "b2-u03-q23",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "relative-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "My laptop, ___ I bought last year, is already slow.",
+      "options": [
+        "that",
+        "which",
+        "what"
+      ],
+      "answer": 1,
+      "explanation": "Non-defining (pakai koma) → which.",
+      "part": 2
+    },
+    {
+      "id": "b2-u03-q24",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "relative-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih kalimat di mana \"that\" BOLEH dihilangkan:",
+      "options": [
+        "The film that I watched was great.",
+        "The film that won the award was great.",
+        "Both"
+      ],
+      "answer": 0,
+      "explanation": "Boleh dihilangkan jika menjadi objek (I watched it).",
+      "part": 2
+    },
+    {
+      "id": "b2-u03-q25",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "relative-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Wartawan yang menulis artikel itu dipecat.\"",
+      "words": [
+        "the",
+        "journalist",
+        "who",
+        "wrote",
+        "the",
+        "article",
+        "was",
+        "fired",
+        "which"
+      ],
+      "answer": "The journalist who wrote the article was fired.",
+      "part": 2
+    },
+    {
+      "id": "b2-u03-q26",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "relative-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Ini adalah kota tempat saya lahir.",
+      "answer": [
+        "This is the city where I was born",
+        "This is the town where I was born",
+        "This is the city in which I was born"
+      ],
+      "part": 2
     }
   ]
 }

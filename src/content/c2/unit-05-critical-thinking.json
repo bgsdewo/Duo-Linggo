@@ -372,6 +372,145 @@
         "What inference can we draw from these data",
         "What conclusion can we draw from these data"
       ]
+    },
+    {
+      "id": "c2-u05-q19",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "advanced-concession",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "The project was a success, ___ a costly one.",
+      "options": [
+        "albeit",
+        "despite",
+        "whereas"
+      ],
+      "answer": 0,
+      "explanation": "albeit + frasa.",
+      "part": 2
+    },
+    {
+      "id": "c2-u05-q20",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "advanced-concession",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "___ the evidence, the committee rejected the proposal.",
+      "options": [
+        "Albeit",
+        "Notwithstanding",
+        "Much as"
+      ],
+      "answer": 1,
+      "explanation": "Notwithstanding + kata benda.",
+      "part": 2
+    },
+    {
+      "id": "c2-u05-q21",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "advanced-concession",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "Much ___ I agree with the goal, I doubt the method.",
+      "answer": [
+        "as"
+      ],
+      "explanation": "Much as + klausa.",
+      "part": 2
+    },
+    {
+      "id": "c2-u05-q22",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "advanced-concession",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "Strange ___ it may seem, the results were positive. (as/though)",
+      "answer": [
+        "as",
+        "though"
+      ],
+      "explanation": "Adj + as/though + S + V.",
+      "part": 2
+    },
+    {
+      "id": "c2-u05-q23",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "advanced-concession",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Correlation does not imply ___.",
+      "options": [
+        "causation",
+        "causing",
+        "cause it"
+      ],
+      "answer": 0,
+      "part": 2
+    },
+    {
+      "id": "c2-u05-q24",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "advanced-concession",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"Be that as it may\" paling dekat artinya:",
+      "options": [
+        "Even so",
+        "Because of that",
+        "For example"
+      ],
+      "answer": 0,
+      "part": 2
+    },
+    {
+      "id": "c2-u05-q25",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "advanced-concession",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Meskipun saya menghormatinya, saya tidak setuju.\"",
+      "words": [
+        "much",
+        "as",
+        "I",
+        "respect",
+        "him",
+        "I",
+        "disagree",
+        "although"
+      ],
+      "answer": "Much as I respect him, I disagree.",
+      "part": 2
+    },
+    {
+      "id": "c2-u05-q26",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "advanced-concession",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Teori itu berguna sejauh menjelaskan data.",
+      "answer": [
+        "The theory is useful insofar as it explains the data",
+        "The theory is useful in so far as it explains the data",
+        "That theory is useful insofar as it explains the data"
+      ],
+      "part": 2
     }
   ]
 }

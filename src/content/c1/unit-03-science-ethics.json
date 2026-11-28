@@ -359,6 +359,144 @@
         "Governments need to regulate AI",
         "The government needs to regulate AI"
       ]
+    },
+    {
+      "id": "c1-u03-q19",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "cleft-sentences",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "___ I find surprising is the lack of public debate.",
+      "options": [
+        "That",
+        "What",
+        "It"
+      ],
+      "answer": 1,
+      "explanation": "What-cleft.",
+      "part": 2
+    },
+    {
+      "id": "c1-u03-q20",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "cleft-sentences",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "It was the nurse ___ noticed the error.",
+      "options": [
+        "what",
+        "who",
+        "which"
+      ],
+      "answer": 1,
+      "explanation": "It-cleft untuk orang → who/that.",
+      "part": 2
+    },
+    {
+      "id": "c1-u03-q21",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "cleft-sentences",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "___ was only after the scandal that the law changed. (It-cleft)",
+      "answer": [
+        "It"
+      ],
+      "explanation": "It was … that…",
+      "part": 2
+    },
+    {
+      "id": "c1-u03-q22",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "cleft-sentences",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "All we ___ is more transparency. (need, present)",
+      "answer": [
+        "need"
+      ],
+      "explanation": "All + S + V + is…",
+      "part": 2
+    },
+    {
+      "id": "c1-u03-q23",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "cleft-sentences",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Ubah dengan cleft: \"The cost worries me.\"",
+      "options": [
+        "What worries me is the cost.",
+        "It worries me what the cost.",
+        "The cost is what it worries me."
+      ],
+      "answer": 0,
+      "part": 2
+    },
+    {
+      "id": "c1-u03-q24",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "cleft-sentences",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "The reason ___ I object is privacy.",
+      "options": [
+        "why",
+        "what",
+        "who"
+      ],
+      "answer": 0,
+      "explanation": "The reason why …",
+      "part": 2
+    },
+    {
+      "id": "c1-u03-q25",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "cleft-sentences",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Yang kami butuhkan adalah aturan yang lebih jelas.\"",
+      "words": [
+        "what",
+        "we",
+        "need",
+        "is",
+        "clearer",
+        "rules",
+        "which"
+      ],
+      "answer": "What we need is clearer rules.",
+      "part": 2
+    },
+    {
+      "id": "c1-u03-q26",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "cleft-sentences",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Baru pada tahun 2010 teknologi itu disetujui.",
+      "answer": [
+        "It was not until 2010 that the technology was approved",
+        "It wasn't until 2010 that the technology was approved",
+        "It was only in 2010 that the technology was approved"
+      ],
+      "part": 2
     }
   ]
 }

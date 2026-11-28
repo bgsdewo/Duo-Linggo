@@ -363,6 +363,149 @@
         "There has been a significant increase in sales",
         "There is a significant increase in sales"
       ]
+    },
+    {
+      "id": "b2-u05-q19",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "linking-words",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "___ being tired, she finished the essay.",
+      "options": [
+        "Although",
+        "Despite",
+        "However"
+      ],
+      "answer": 1,
+      "explanation": "Despite + -ing.",
+      "part": 2
+    },
+    {
+      "id": "b2-u05-q20",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "linking-words",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "The data are limited. ___, the results are useful.",
+      "options": [
+        "Although",
+        "Nevertheless",
+        "Despite"
+      ],
+      "answer": 1,
+      "explanation": "Nevertheless di awal kalimat + koma.",
+      "part": 2
+    },
+    {
+      "id": "b2-u05-q21",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "linking-words",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "___ the cost was high, many students enrolled. (meskipun)",
+      "answer": [
+        "Although",
+        "Even though",
+        "Though"
+      ],
+      "explanation": "Although + kalimat.",
+      "part": 2
+    },
+    {
+      "id": "b2-u05-q22",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "linking-words",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "The event was cancelled ___ of the storm. (karena)",
+      "answer": [
+        "because"
+      ],
+      "explanation": "because of + kata benda.",
+      "part": 2
+    },
+    {
+      "id": "b2-u05-q23",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "linking-words",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Prices rose. ___, sales fell.",
+      "options": [
+        "As a result",
+        "Whereas",
+        "Although"
+      ],
+      "answer": 0,
+      "explanation": "Akibat → As a result.",
+      "part": 2
+    },
+    {
+      "id": "b2-u05-q24",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "linking-words",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih yang SALAH:",
+      "options": [
+        "In spite of the rain, we went out.",
+        "Despite of the rain, we went out.",
+        "Despite the rain, we went out."
+      ],
+      "answer": 1,
+      "explanation": "Despite tanpa of.",
+      "part": 2
+    },
+    {
+      "id": "b2-u05-q25",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "linking-words",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Selain itu, biayanya terlalu tinggi.\"",
+      "words": [
+        "furthermore",
+        "the",
+        "cost",
+        "is",
+        "too",
+        "high",
+        "however"
+      ],
+      "answer": "Furthermore, the cost is too high.",
+      "part": 2
+    },
+    {
+      "id": "b2-u05-q26",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "linking-words",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Beberapa mahasiswa suka ujian, sedangkan yang lain suka esai.",
+      "answer": [
+        "Some students like exams, whereas others like essays",
+        "Some students like exams while others like essays",
+        "Some students like exams, while others like essays",
+        "Some students prefer exams, whereas others prefer essays",
+        "Some students prefer exams while others prefer essays"
+      ],
+      "part": 2
     }
   ]
 }

@@ -356,6 +356,144 @@
       "answer": [
         "He complained about the noise"
       ]
+    },
+    {
+      "id": "b1-u05-q19",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "reported-speech",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"I can swim.\" → He said he ___ swim.",
+      "options": [
+        "can",
+        "could",
+        "will"
+      ],
+      "answer": 1,
+      "explanation": "can → could.",
+      "part": 2
+    },
+    {
+      "id": "b1-u05-q20",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "reported-speech",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"I saw the film.\" → She said she ___ the film.",
+      "options": [
+        "saw",
+        "had seen",
+        "has seen"
+      ],
+      "answer": 1,
+      "explanation": "Past simple → past perfect.",
+      "part": 2
+    },
+    {
+      "id": "b1-u05-q21",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "reported-speech",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "\"I am working.\" → He said he ___ working.",
+      "answer": [
+        "was"
+      ],
+      "explanation": "am → was.",
+      "part": 2
+    },
+    {
+      "id": "b1-u05-q22",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "reported-speech",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "She asked me ___ I liked coffee. (apakah)",
+      "answer": [
+        "if",
+        "whether"
+      ],
+      "explanation": "Pertanyaan ya/tidak → if/whether.",
+      "part": 2
+    },
+    {
+      "id": "b1-u05-q23",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "reported-speech",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"Close the door,\" the teacher said. → The teacher told us ___ the door.",
+      "options": [
+        "close",
+        "to close",
+        "closing"
+      ],
+      "answer": 1,
+      "explanation": "Perintah → told + orang + to V1.",
+      "part": 2
+    },
+    {
+      "id": "b1-u05-q24",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "reported-speech",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"I'll call you tomorrow.\" → He said he would call me ___.",
+      "options": [
+        "tomorrow",
+        "the next day",
+        "yesterday"
+      ],
+      "answer": 1,
+      "explanation": "tomorrow → the next day.",
+      "part": 2
+    },
+    {
+      "id": "b1-u05-q25",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "reported-speech",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Dia bertanya di mana saya bekerja.\"",
+      "words": [
+        "she",
+        "asked",
+        "where",
+        "I",
+        "worked",
+        "do"
+      ],
+      "answer": "She asked where I worked.",
+      "part": 2
+    },
+    {
+      "id": "b1-u05-q26",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "reported-speech",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Dia (laki-laki) bilang dia sedang sibuk.",
+      "answer": [
+        "He said he was busy",
+        "He said that he was busy"
+      ],
+      "part": 2
     }
   ]
 }

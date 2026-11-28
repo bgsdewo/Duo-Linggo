@@ -364,6 +364,145 @@
         "She delivered an eloquent speech",
         "He delivered an eloquent speech"
       ]
+    },
+    {
+      "id": "c2-u04-q19",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "ellipsis-substitution",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"Did you enjoy the course?\" \"Yes, I ___.\"",
+      "options": [
+        "did",
+        "enjoyed",
+        "did it"
+      ],
+      "answer": 0,
+      "explanation": "Ellipsis setelah auxiliary.",
+      "part": 2
+    },
+    {
+      "id": "c2-u04-q20",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "ellipsis-substitution",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "These shoes are too small. Do you have bigger ___?",
+      "options": [
+        "one",
+        "ones",
+        "it"
+      ],
+      "answer": 1,
+      "explanation": "Jamak → ones.",
+      "part": 2
+    },
+    {
+      "id": "c2-u04-q21",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "ellipsis-substitution",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "\"Is the library open on Sunday?\" \"I don't think ___.\"",
+      "answer": [
+        "so"
+      ],
+      "explanation": "I don't think so.",
+      "part": 2
+    },
+    {
+      "id": "c2-u04-q22",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "ellipsis-substitution",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "He said he would finish the essay, and he did ___. (substitusi)",
+      "answer": [
+        "so"
+      ],
+      "explanation": "did so.",
+      "part": 2
+    },
+    {
+      "id": "c2-u04-q23",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "ellipsis-substitution",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"Will it be expensive?\" \"I'm afraid ___.\"",
+      "options": [
+        "so",
+        "it",
+        "yes"
+      ],
+      "answer": 0,
+      "explanation": "I'm afraid so = sayangnya iya.",
+      "part": 2
+    },
+    {
+      "id": "c2-u04-q24",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "ellipsis-substitution",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih yang paling alami:",
+      "options": [
+        "She wanted to leave but she couldn't leave.",
+        "She wanted to leave but she couldn't.",
+        "She wanted to leave but she couldn't it."
+      ],
+      "answer": 1,
+      "part": 2
+    },
+    {
+      "id": "c2-u04-q25",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "ellipsis-substitution",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Sebagian memilih teh, yang lain kopi.\"",
+      "words": [
+        "some",
+        "chose",
+        "tea",
+        "others",
+        "coffee",
+        "chosen"
+      ],
+      "answer": "Some chose tea, others coffee.",
+      "part": 2
+    },
+    {
+      "id": "c2-u04-q26",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "ellipsis-substitution",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Kalau tidak, kita harus mulai dari awal.",
+      "answer": [
+        "If not, we have to start again",
+        "If not, we will have to start again",
+        "If not, we'll have to start again",
+        "If not, we must start again",
+        "If not, we have to start from the beginning"
+      ],
+      "part": 2
     }
   ]
 }

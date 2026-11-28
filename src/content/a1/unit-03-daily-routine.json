@@ -353,6 +353,148 @@
       "answer": [
         "Do you work every day"
       ]
+    },
+    {
+      "id": "a1-u03-q19",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "present-simple",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "My father ___ the newspaper every morning.",
+      "options": [
+        "read",
+        "reads",
+        "reading"
+      ],
+      "answer": 1,
+      "explanation": "He → reads.",
+      "part": 2
+    },
+    {
+      "id": "a1-u03-q20",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "present-simple",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "She ___ (study) English on Mondays.",
+      "options": [
+        "studys",
+        "studies",
+        "study"
+      ],
+      "answer": 1,
+      "explanation": "Konsonan + y → -ies.",
+      "part": 2
+    },
+    {
+      "id": "a1-u03-q21",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "present-simple",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "We ___ (not / like) spicy food.",
+      "answer": [
+        "do not like",
+        "don't like"
+      ],
+      "explanation": "We → don't + V1.",
+      "part": 2
+    },
+    {
+      "id": "a1-u03-q22",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "present-simple",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "___ he play football after school? (Apakah)",
+      "answer": [
+        "Does"
+      ],
+      "explanation": "He → Does.",
+      "part": 2
+    },
+    {
+      "id": "a1-u03-q23",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "present-simple",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "They ___ to the gym on Saturdays.",
+      "options": [
+        "goes",
+        "go",
+        "going"
+      ],
+      "answer": 1,
+      "explanation": "They → V1.",
+      "part": 2
+    },
+    {
+      "id": "a1-u03-q24",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "present-simple",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Posisi kata \"never\" yang benar:",
+      "options": [
+        "I never drink coffee.",
+        "I drink never coffee.",
+        "Never I drink coffee."
+      ],
+      "answer": 0,
+      "explanation": "Kata frekuensi sebelum kata kerja utama.",
+      "part": 2
+    },
+    {
+      "id": "a1-u03-q25",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "present-simple",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Dia (perempuan) biasanya bangun jam lima.\"",
+      "words": [
+        "she",
+        "usually",
+        "wakes",
+        "up",
+        "at",
+        "five",
+        "wake"
+      ],
+      "answer": "She usually wakes up at five.",
+      "part": 2
+    },
+    {
+      "id": "a1-u03-q26",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "present-simple",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Ayah saya tidak bekerja pada hari Minggu.",
+      "answer": [
+        "My father does not work on Sundays",
+        "My father doesn't work on Sundays",
+        "My father does not work on Sunday",
+        "My father doesn't work on Sunday",
+        "My dad doesn't work on Sundays"
+      ],
+      "part": 2
     }
   ]
 }

@@ -360,6 +360,150 @@
         "What were you doing when she came",
         "What were you doing when he came"
       ]
+    },
+    {
+      "id": "b1-u02-q19",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "past-continuous",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "At 7 p.m. yesterday, we ___ dinner.",
+      "options": [
+        "had",
+        "were having",
+        "have"
+      ],
+      "answer": 1,
+      "explanation": "Sedang berlangsung pada jam tertentu → past continuous.",
+      "part": 2
+    },
+    {
+      "id": "b1-u02-q20",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "past-continuous",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "While I ___ to work, I saw an accident.",
+      "options": [
+        "drove",
+        "was driving",
+        "am driving"
+      ],
+      "answer": 1,
+      "explanation": "While + past continuous.",
+      "part": 2
+    },
+    {
+      "id": "b1-u02-q21",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "past-continuous",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "She ___ (type) an email when the power went off.",
+      "answer": [
+        "was typing"
+      ],
+      "explanation": "She → was + V-ing.",
+      "part": 2
+    },
+    {
+      "id": "b1-u02-q22",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "past-continuous",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "The phone ___ (ring) while I was taking a shower.",
+      "answer": [
+        "rang"
+      ],
+      "explanation": "Kejadian singkat yang menyela → past simple.",
+      "part": 2
+    },
+    {
+      "id": "b1-u02-q23",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "past-continuous",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "What ___ when the manager arrived?",
+      "options": [
+        "did you do",
+        "were you doing",
+        "you were doing"
+      ],
+      "answer": 1,
+      "explanation": "Kegiatan berlangsung saat kejadian lain.",
+      "part": 2
+    },
+    {
+      "id": "b1-u02-q24",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "past-continuous",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih yang benar:",
+      "options": [
+        "I was knowing the answer.",
+        "I knew the answer.",
+        "I was know the answer."
+      ],
+      "answer": 1,
+      "explanation": "know = kata kerja keadaan → past simple.",
+      "part": 2
+    },
+    {
+      "id": "b1-u02-q25",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "past-continuous",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Mereka sedang rapat ketika alarm berbunyi.\"",
+      "words": [
+        "they",
+        "were",
+        "having",
+        "a",
+        "meeting",
+        "when",
+        "the",
+        "alarm",
+        "went",
+        "off",
+        "go"
+      ],
+      "answer": "They were having a meeting when the alarm went off.",
+      "part": 2
+    },
+    {
+      "id": "b1-u02-q26",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "past-continuous",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Apa yang sedang kamu kerjakan jam sembilan tadi malam?",
+      "answer": [
+        "What were you doing at nine last night",
+        "What were you doing at 9 last night",
+        "What were you doing at nine o'clock last night",
+        "What were you doing at 9 p.m. last night"
+      ],
+      "part": 2
     }
   ]
 }

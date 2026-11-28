@@ -355,6 +355,146 @@
         "Online security is very important",
         "Online security is really important"
       ]
+    },
+    {
+      "id": "b1-u03-q19",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "passive",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Rice ___ in many Asian countries.",
+      "options": [
+        "grows",
+        "is grown",
+        "grown"
+      ],
+      "answer": 1,
+      "explanation": "Pasif present: is + V3.",
+      "part": 2
+    },
+    {
+      "id": "b1-u03-q20",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "passive",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "The museum ___ in 1950.",
+      "options": [
+        "opened was",
+        "was opened",
+        "is opening"
+      ],
+      "answer": 1,
+      "explanation": "Pasif past: was + V3.",
+      "part": 2
+    },
+    {
+      "id": "b1-u03-q21",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "passive",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "These phones are ___ (make) in Korea.",
+      "answer": [
+        "made"
+      ],
+      "explanation": "make → made.",
+      "part": 2
+    },
+    {
+      "id": "b1-u03-q22",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "passive",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "The letters ___ (deliver) yesterday. (pasif)",
+      "answer": [
+        "were delivered"
+      ],
+      "explanation": "Jamak lampau → were + V3.",
+      "part": 2
+    },
+    {
+      "id": "b1-u03-q23",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "passive",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "The new app will ___ next month.",
+      "options": [
+        "launch",
+        "be launched",
+        "launched"
+      ],
+      "answer": 1,
+      "explanation": "Pasif masa depan: will be + V3.",
+      "part": 2
+    },
+    {
+      "id": "b1-u03-q24",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "passive",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Ubah ke pasif: \"Someone stole my bike.\"",
+      "options": [
+        "My bike stole.",
+        "My bike was stolen.",
+        "My bike is stolen by someone."
+      ],
+      "answer": 1,
+      "explanation": "Past simple pasif: was stolen.",
+      "part": 2
+    },
+    {
+      "id": "b1-u03-q25",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "passive",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Laporan itu ditulis oleh dua mahasiswa.\"",
+      "words": [
+        "the",
+        "report",
+        "was",
+        "written",
+        "by",
+        "two",
+        "students",
+        "wrote"
+      ],
+      "answer": "The report was written by two students.",
+      "part": 2
+    },
+    {
+      "id": "b1-u03-q26",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "passive",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Kopi ini diproduksi di Aceh.",
+      "answer": [
+        "This coffee is produced in Aceh",
+        "This coffee is made in Aceh",
+        "This coffee is grown in Aceh"
+      ],
+      "part": 2
     }
   ]
 }

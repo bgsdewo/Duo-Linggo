@@ -366,6 +366,148 @@
         "Maths is compulsory until age 16",
         "Math is compulsory until age 16"
       ]
+    },
+    {
+      "id": "b2-u01-q19",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "second-third-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "If I ___ more money, I would buy a house.",
+      "options": [
+        "have",
+        "had",
+        "would have"
+      ],
+      "answer": 1,
+      "explanation": "Second conditional: if + past.",
+      "part": 2
+    },
+    {
+      "id": "b2-u01-q20",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "second-third-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "If they had left earlier, they ___ the train.",
+      "options": [
+        "would catch",
+        "would have caught",
+        "caught"
+      ],
+      "answer": 1,
+      "explanation": "Third conditional: would have + V3.",
+      "part": 2
+    },
+    {
+      "id": "b2-u01-q21",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "second-third-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "If I ___ (know) her number, I would call her. (sekarang tidak tahu)",
+      "answer": [
+        "knew"
+      ],
+      "explanation": "Second conditional: knew.",
+      "part": 2
+    },
+    {
+      "id": "b2-u01-q22",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "second-third-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "We would have won if we ___ (play) better.",
+      "answer": [
+        "had played"
+      ],
+      "explanation": "Third conditional: had + V3.",
+      "part": 2
+    },
+    {
+      "id": "b2-u01-q23",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "second-third-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "If I had studied medicine, I ___ a doctor now.",
+      "options": [
+        "would be",
+        "would have been",
+        "am"
+      ],
+      "answer": 0,
+      "explanation": "Mixed: masa lalu → akibat sekarang.",
+      "part": 2
+    },
+    {
+      "id": "b2-u01-q24",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "second-third-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih yang SALAH:",
+      "options": [
+        "If I were you, I'd apply.",
+        "If I would be you, I'd apply.",
+        "I'd apply if I were you."
+      ],
+      "answer": 1,
+      "explanation": "Tidak ada would di klausa if.",
+      "part": 2
+    },
+    {
+      "id": "b2-u01-q25",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "second-third-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Seandainya aku tahu, aku pasti sudah membantumu.\"",
+      "words": [
+        "if",
+        "I",
+        "had",
+        "known",
+        "I",
+        "would",
+        "have",
+        "helped",
+        "you",
+        "know"
+      ],
+      "answer": "If I had known, I would have helped you.",
+      "part": 2
+    },
+    {
+      "id": "b2-u01-q26",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "second-third-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Jika saya jadi kamu, saya akan belajar setiap hari.",
+      "answer": [
+        "If I were you, I would study every day",
+        "If I were you, I'd study every day",
+        "If I was you, I would study every day"
+      ],
+      "part": 2
     }
   ]
 }

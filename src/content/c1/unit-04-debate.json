@@ -366,6 +366,148 @@
         "She made a compelling argument for reform",
         "He made a compelling argument for reform"
       ]
+    },
+    {
+      "id": "c1-u04-q19",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "hedging",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih klaim paling akademik:",
+      "options": [
+        "Exercise cures depression.",
+        "Regular exercise may help reduce symptoms of depression.",
+        "Exercise is totally the best cure."
+      ],
+      "answer": 1,
+      "part": 2
+    },
+    {
+      "id": "c1-u04-q20",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "hedging",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "It ___ that the policy has had unintended effects.",
+      "options": [
+        "appears",
+        "is appearing",
+        "appear"
+      ],
+      "answer": 0,
+      "explanation": "It appears that… (hedging).",
+      "part": 2
+    },
+    {
+      "id": "c1-u04-q21",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "hedging",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "Older people ___ to be more cautious with money. (cenderung)",
+      "answer": [
+        "tend"
+      ],
+      "explanation": "tend to = cenderung.",
+      "part": 2
+    },
+    {
+      "id": "c1-u04-q22",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "hedging",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "The results ___ that sleep improves memory. (menunjukkan, hedging, kata kerja)",
+      "answer": [
+        "suggest",
+        "indicate"
+      ],
+      "explanation": "suggest/indicate lebih hati-hati daripada prove.",
+      "part": 2
+    },
+    {
+      "id": "c1-u04-q23",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "hedging",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "This is, to some ___, a matter of personal choice.",
+      "options": [
+        "extent",
+        "degree level",
+        "way"
+      ],
+      "answer": 0,
+      "explanation": "to some extent = sampai batas tertentu.",
+      "part": 2
+    },
+    {
+      "id": "c1-u04-q24",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "hedging",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Mana yang paling TIDAK hedged?",
+      "options": [
+        "This proves that…",
+        "This suggests that…",
+        "This may indicate that…"
+      ],
+      "answer": 0,
+      "part": 2
+    },
+    {
+      "id": "c1-u04-q25",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "hedging",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Bisa dikatakan bahwa rencana itu terlalu ambisius.\"",
+      "words": [
+        "it",
+        "could",
+        "be",
+        "argued",
+        "that",
+        "the",
+        "plan",
+        "is",
+        "too",
+        "ambitious",
+        "argue"
+      ],
+      "answer": "It could be argued that the plan is too ambitious.",
+      "part": 2
+    },
+    {
+      "id": "c1-u04-q26",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "hedging",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Kebijakan ini kemungkinan besar akan gagal.",
+      "answer": [
+        "This policy is likely to fail",
+        "It is likely that this policy will fail",
+        "This policy will probably fail"
+      ],
+      "part": 2
     }
   ]
 }

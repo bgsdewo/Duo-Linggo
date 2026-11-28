@@ -357,6 +357,147 @@
         "Exercise can prevent a lot of diseases",
         "Sport can prevent many diseases"
       ]
+    },
+    {
+      "id": "b2-u02-q19",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "past-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "By the time we arrived, the shop ___.",
+      "options": [
+        "closed",
+        "had closed",
+        "has closed"
+      ],
+      "answer": 1,
+      "explanation": "Lebih dulu → past perfect.",
+      "part": 2
+    },
+    {
+      "id": "b2-u02-q20",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "past-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "She was tired because she ___ all day.",
+      "options": [
+        "worked",
+        "had been working",
+        "has worked"
+      ],
+      "answer": 1,
+      "explanation": "Durasi sebelum titik lampau → past perfect continuous.",
+      "part": 2
+    },
+    {
+      "id": "b2-u02-q21",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "past-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "I had never ___ (try) sushi before I went to Japan.",
+      "answer": [
+        "tried"
+      ],
+      "explanation": "had + never + V3 (try → tried).",
+      "part": 2
+    },
+    {
+      "id": "b2-u02-q22",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "past-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "After they ___ (finish) dinner, they watched a film.",
+      "answer": [
+        "had finished"
+      ],
+      "explanation": "Selesai lebih dulu → had + V3.",
+      "part": 2
+    },
+    {
+      "id": "b2-u02-q23",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "past-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "When I got to the station, the train ___ left.",
+      "options": [
+        "has already",
+        "had already",
+        "already"
+      ],
+      "answer": 1,
+      "explanation": "had already + V3.",
+      "part": 2
+    },
+    {
+      "id": "b2-u02-q24",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "past-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih yang benar:",
+      "options": [
+        "He told me he had lost his keys.",
+        "He told me he has lost his keys yesterday.",
+        "He told me he had lose his keys."
+      ],
+      "answer": 0,
+      "explanation": "had + V3 (lost).",
+      "part": 2
+    },
+    {
+      "id": "b2-u02-q25",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "past-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Pasien sudah pulih sebelum dokter datang.\"",
+      "words": [
+        "the",
+        "patient",
+        "had",
+        "recovered",
+        "before",
+        "the",
+        "doctor",
+        "came",
+        "has"
+      ],
+      "answer": "The patient had recovered before the doctor came.",
+      "part": 2
+    },
+    {
+      "id": "b2-u02-q26",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "past-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Saya belum pernah naik pesawat sebelum tahun 2020.",
+      "answer": [
+        "I had never flown before 2020",
+        "I had never been on a plane before 2020",
+        "I had never taken a plane before 2020"
+      ],
+      "part": 2
     }
   ]
 }

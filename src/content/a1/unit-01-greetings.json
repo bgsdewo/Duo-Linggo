@@ -354,6 +354,143 @@
         "We're not teachers"
       ],
       "explanation": "Negatif: are + not."
+    },
+    {
+      "id": "a1-u01-q19",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "to-be",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "My parents ___ teachers.",
+      "options": [
+        "is",
+        "am",
+        "are"
+      ],
+      "answer": 2,
+      "explanation": "My parents = they → are.",
+      "part": 2
+    },
+    {
+      "id": "a1-u01-q20",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "to-be",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "___ your brother at home?",
+      "options": [
+        "Am",
+        "Is",
+        "Are"
+      ],
+      "answer": 1,
+      "explanation": "Your brother = he → Is.",
+      "part": 2
+    },
+    {
+      "id": "a1-u01-q21",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "to-be",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "I ___ not hungry. (to be)",
+      "answer": [
+        "am"
+      ],
+      "explanation": "I → am.",
+      "part": 2
+    },
+    {
+      "id": "a1-u01-q22",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "to-be",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "Rina and I ___ classmates.",
+      "answer": [
+        "are"
+      ],
+      "explanation": "Rina and I = we → are.",
+      "part": 2
+    },
+    {
+      "id": "a1-u01-q23",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "to-be",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih yang SALAH:",
+      "options": [
+        "She is a nurse.",
+        "They are happy.",
+        "He are my friend."
+      ],
+      "answer": 2,
+      "explanation": "He → is, bukan are.",
+      "part": 2
+    },
+    {
+      "id": "a1-u01-q24",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "to-be",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"Are you from Bandung?\" — \"No, I ___.\"",
+      "options": [
+        "am not",
+        "is not",
+        "not am"
+      ],
+      "answer": 0,
+      "explanation": "Jawaban pendek negatif: No, I am not / I'm not.",
+      "part": 2
+    },
+    {
+      "id": "a1-u01-q25",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "to-be",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Apakah mereka gurumu?\"",
+      "words": [
+        "are",
+        "they",
+        "your",
+        "teachers",
+        "is"
+      ],
+      "answer": "Are they your teachers?",
+      "part": 2
+    },
+    {
+      "id": "a1-u01-q26",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "to-be",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Dia (laki-laki) tidak sibuk hari ini.",
+      "answer": [
+        "He is not busy today",
+        "He isn't busy today",
+        "He's not busy today"
+      ],
+      "part": 2
     }
   ]
 }

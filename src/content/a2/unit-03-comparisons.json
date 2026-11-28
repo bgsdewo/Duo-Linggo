@@ -355,6 +355,146 @@
       "answer": [
         "This is the most comfortable chair"
       ]
+    },
+    {
+      "id": "a2-u03-q19",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "comparatives",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Bali is ___ than Lombok. (popular)",
+      "options": [
+        "popularer",
+        "more popular",
+        "most popular"
+      ],
+      "answer": 1,
+      "explanation": "Kata panjang → more.",
+      "part": 2
+    },
+    {
+      "id": "a2-u03-q20",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "comparatives",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Today is ___ than yesterday. (hot)",
+      "options": [
+        "hoter",
+        "hotter",
+        "more hot"
+      ],
+      "answer": 1,
+      "explanation": "hot → hotter (t digandakan).",
+      "part": 2
+    },
+    {
+      "id": "a2-u03-q21",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "comparatives",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "This is the ___ (good) film I have ever seen.",
+      "answer": [
+        "best"
+      ],
+      "explanation": "good → better → best.",
+      "part": 2
+    },
+    {
+      "id": "a2-u03-q22",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "comparatives",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "My exam was ___ (bad) than yours.",
+      "answer": [
+        "worse"
+      ],
+      "explanation": "bad → worse.",
+      "part": 2
+    },
+    {
+      "id": "a2-u03-q23",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "comparatives",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "She is as tall ___ her mother.",
+      "options": [
+        "than",
+        "as",
+        "like"
+      ],
+      "answer": 1,
+      "explanation": "as … as = sama …-nya.",
+      "part": 2
+    },
+    {
+      "id": "a2-u03-q24",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "comparatives",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih yang SALAH:",
+      "options": [
+        "He is the youngest.",
+        "It is the most cheap.",
+        "It is the cheapest."
+      ],
+      "answer": 1,
+      "explanation": "cheap (pendek) → the cheapest.",
+      "part": 2
+    },
+    {
+      "id": "a2-u03-q25",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "comparatives",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Ini hari terpanas tahun ini.\"",
+      "words": [
+        "it",
+        "is",
+        "the",
+        "hottest",
+        "day",
+        "of",
+        "the",
+        "year",
+        "hotter"
+      ],
+      "answer": "It is the hottest day of the year.",
+      "part": 2
+    },
+    {
+      "id": "a2-u03-q26",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "comparatives",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Kereta lebih cepat daripada bus.",
+      "answer": [
+        "The train is faster than the bus",
+        "Trains are faster than buses"
+      ],
+      "part": 2
     }
   ]
 }

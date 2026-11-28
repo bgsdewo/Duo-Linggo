@@ -357,6 +357,148 @@
         "You can't smoke here",
         "You cannot smoke here"
       ]
+    },
+    {
+      "id": "a2-u05-q19",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "should-must",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "You ___ eat more vegetables. (saran)",
+      "options": [
+        "should",
+        "mustn't",
+        "don't have to"
+      ],
+      "answer": 0,
+      "explanation": "Saran → should.",
+      "part": 2
+    },
+    {
+      "id": "a2-u05-q20",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "should-must",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Students ___ use phones during the exam. (dilarang)",
+      "options": [
+        "must not",
+        "don't have to",
+        "should"
+      ],
+      "answer": 0,
+      "explanation": "Larangan → must not.",
+      "part": 2
+    },
+    {
+      "id": "a2-u05-q21",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "should-must",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "Tomorrow is a holiday, so I don't ___ to work.",
+      "answer": [
+        "have"
+      ],
+      "explanation": "don't have to = tidak perlu.",
+      "part": 2
+    },
+    {
+      "id": "a2-u05-q22",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "should-must",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "He ___ to wear glasses for reading. (harus, he)",
+      "answer": [
+        "has"
+      ],
+      "explanation": "He → has to.",
+      "part": 2
+    },
+    {
+      "id": "a2-u05-q23",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "should-must",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "___ I take this medicine before meals?",
+      "options": [
+        "Should",
+        "Must to",
+        "Have"
+      ],
+      "answer": 0,
+      "explanation": "Meminta saran → Should I…?",
+      "part": 2
+    },
+    {
+      "id": "a2-u05-q24",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "should-must",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih yang benar:",
+      "options": [
+        "She shoulds rest.",
+        "She should rests.",
+        "She should rest."
+      ],
+      "answer": 2,
+      "explanation": "should + V1 tanpa -s.",
+      "part": 2
+    },
+    {
+      "id": "a2-u05-q25",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "should-must",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Kamu tidak perlu membawa apa-apa.\"",
+      "words": [
+        "you",
+        "don't",
+        "have",
+        "to",
+        "bring",
+        "anything",
+        "must"
+      ],
+      "answer": "You don't have to bring anything.",
+      "part": 2
+    },
+    {
+      "id": "a2-u05-q26",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "should-must",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Kamu sebaiknya tidak tidur terlalu larut.",
+      "answer": [
+        "You should not sleep too late",
+        "You shouldn't sleep too late",
+        "You should not go to bed too late",
+        "You shouldn't go to bed too late",
+        "You shouldn't stay up too late",
+        "You should not stay up too late"
+      ],
+      "part": 2
     }
   ]
 }

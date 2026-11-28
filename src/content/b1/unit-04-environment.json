@@ -356,6 +356,144 @@
         "The flood destroyed a lot of houses",
         "The floods destroyed many houses"
       ]
+    },
+    {
+      "id": "b1-u04-q19",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "gerund-infinitive",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "I've finished ___ the report.",
+      "options": [
+        "to write",
+        "writing",
+        "write"
+      ],
+      "answer": 1,
+      "explanation": "finish + -ing.",
+      "part": 2
+    },
+    {
+      "id": "b1-u04-q20",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "gerund-infinitive",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "She hopes ___ a scholarship.",
+      "options": [
+        "getting",
+        "to get",
+        "get"
+      ],
+      "answer": 1,
+      "explanation": "hope + to.",
+      "part": 2
+    },
+    {
+      "id": "b1-u04-q21",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "gerund-infinitive",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "Would you mind ___ (open) the window?",
+      "answer": [
+        "opening"
+      ],
+      "explanation": "mind + -ing.",
+      "part": 2
+    },
+    {
+      "id": "b1-u04-q22",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "gerund-infinitive",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "They agreed ___ (reduce) plastic waste. (pakai to)",
+      "answer": [
+        "to reduce"
+      ],
+      "explanation": "agree + to.",
+      "part": 2
+    },
+    {
+      "id": "b1-u04-q23",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "gerund-infinitive",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "He is good at ___ problems.",
+      "options": [
+        "solve",
+        "to solve",
+        "solving"
+      ],
+      "answer": 2,
+      "explanation": "Setelah preposisi → -ing.",
+      "part": 2
+    },
+    {
+      "id": "b1-u04-q24",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "gerund-infinitive",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"I stopped to buy water\" artinya…",
+      "options": [
+        "Saya berhenti membeli air.",
+        "Saya berhenti (sejenak) untuk membeli air.",
+        "Saya tidak suka air."
+      ],
+      "answer": 1,
+      "explanation": "stop to + V1 = berhenti untuk melakukan sesuatu.",
+      "part": 2
+    },
+    {
+      "id": "b1-u04-q25",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "gerund-infinitive",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Kami memutuskan untuk menanam lebih banyak pohon.\"",
+      "words": [
+        "we",
+        "decided",
+        "to",
+        "plant",
+        "more",
+        "trees",
+        "planting"
+      ],
+      "answer": "We decided to plant more trees.",
+      "part": 2
+    },
+    {
+      "id": "b1-u04-q26",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "gerund-infinitive",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Saya menghindari menggunakan kantong plastik.",
+      "answer": [
+        "I avoid using plastic bags",
+        "I try to avoid using plastic bags"
+      ],
+      "part": 2
     }
   ]
 }

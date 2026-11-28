@@ -359,6 +359,146 @@
         "There isn't a school on this street",
         "There is not a school on this street"
       ]
+    },
+    {
+      "id": "a1-u05-q19",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "there-is-are",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "There ___ a lot of people in the park.",
+      "options": [
+        "is",
+        "are",
+        "be"
+      ],
+      "answer": 1,
+      "explanation": "A lot of people (jamak) → are.",
+      "part": 2
+    },
+    {
+      "id": "a1-u05-q20",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "there-is-are",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "___ there a pharmacy near here?",
+      "options": [
+        "Are",
+        "Is",
+        "Do"
+      ],
+      "answer": 1,
+      "explanation": "Tunggal → Is there.",
+      "part": 2
+    },
+    {
+      "id": "a1-u05-q21",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "there-is-are",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "There ___ two cafés on my street.",
+      "answer": [
+        "are"
+      ],
+      "explanation": "Jamak → are.",
+      "part": 2
+    },
+    {
+      "id": "a1-u05-q22",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "there-is-are",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "The bank is ___ the school and the hospital. (di antara)",
+      "answer": [
+        "between"
+      ],
+      "explanation": "between = di antara.",
+      "part": 2
+    },
+    {
+      "id": "a1-u05-q23",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "there-is-are",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "The post office is ___ the bank. (di seberang)",
+      "options": [
+        "opposite",
+        "between",
+        "in"
+      ],
+      "answer": 0,
+      "explanation": "opposite = di seberang.",
+      "part": 2
+    },
+    {
+      "id": "a1-u05-q24",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "there-is-are",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih yang benar:",
+      "options": [
+        "There is any shops here.",
+        "There aren't any shops here.",
+        "There isn't any shops here."
+      ],
+      "answer": 1,
+      "explanation": "Jamak negatif → aren't any.",
+      "part": 2
+    },
+    {
+      "id": "a1-u05-q25",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "there-is-are",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Ada sebuah kafe di sebelah stasiun.\"",
+      "words": [
+        "there",
+        "is",
+        "a",
+        "café",
+        "next",
+        "to",
+        "the",
+        "station",
+        "are"
+      ],
+      "answer": "There is a café next to the station.",
+      "part": 2
+    },
+    {
+      "id": "a1-u05-q26",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "there-is-are",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Apakah ada taman di dekat rumahmu?",
+      "answer": [
+        "Is there a park near your house",
+        "Is there a park near your home"
+      ],
+      "part": 2
     }
   ]
 }

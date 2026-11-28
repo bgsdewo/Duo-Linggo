@@ -13,6 +13,8 @@ const base = {
   skill: z.enum(['listening', 'reading', 'writing', 'speaking']).nullable().default(null),
   prompt: z.string().min(1),
   explanation: z.string().optional(),
+  /** 2 = added later as its own stage (e.g. "Tata bahasa 3") so existing lesson ids never shift */
+  part: z.literal(2).optional(),
 };
 
 const acceptedAnswers = z.array(z.string().min(1)).min(1);

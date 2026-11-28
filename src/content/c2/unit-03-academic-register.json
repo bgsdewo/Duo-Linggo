@@ -356,6 +356,146 @@
         "The discovery caused a paradigm shift in physics",
         "The discovery resulted in a paradigm shift in physics"
       ]
+    },
+    {
+      "id": "c2-u03-q19",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "nominalisation",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"The government failed to act.\" → The government's ___ to act…",
+      "options": [
+        "failing",
+        "failure",
+        "fail"
+      ],
+      "answer": 1,
+      "explanation": "fail → failure.",
+      "part": 2
+    },
+    {
+      "id": "c2-u03-q20",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "nominalisation",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"Prices are unstable.\" → The ___ of prices…",
+      "options": [
+        "instability",
+        "unstable",
+        "unstably"
+      ],
+      "answer": 0,
+      "explanation": "unstable → instability.",
+      "part": 2
+    },
+    {
+      "id": "c2-u03-q21",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "nominalisation",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "\"They developed rapidly.\" → Their rapid ___ … (kata benda)",
+      "answer": [
+        "development"
+      ],
+      "explanation": "develop → development.",
+      "part": 2
+    },
+    {
+      "id": "c2-u03-q22",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "nominalisation",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "\"We rely heavily on imports.\" → Our heavy ___ on imports … (kata benda)",
+      "answer": [
+        "reliance"
+      ],
+      "explanation": "rely → reliance.",
+      "part": 2
+    },
+    {
+      "id": "c2-u03-q23",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "nominalisation",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Kalimat mana yang paling ringkas & akademik?",
+      "options": [
+        "Because people are more aware, they recycle more.",
+        "Increased awareness has led to higher recycling rates.",
+        "People are aware so more of them recycle now."
+      ],
+      "answer": 1,
+      "part": 2
+    },
+    {
+      "id": "c2-u03-q24",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "nominalisation",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Nominalisasi dari \"approve\":",
+      "options": [
+        "approvement",
+        "approval",
+        "approving"
+      ],
+      "answer": 1,
+      "part": 2
+    },
+    {
+      "id": "c2-u03-q25",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "nominalisation",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Pengenalan pajak baru memicu protes.\"",
+      "words": [
+        "the",
+        "introduction",
+        "of",
+        "a",
+        "new",
+        "tax",
+        "triggered",
+        "protests",
+        "introduce"
+      ],
+      "answer": "The introduction of a new tax triggered protests.",
+      "part": 2
+    },
+    {
+      "id": "c2-u03-q26",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "nominalisation",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Penurunan harga minyak memengaruhi ekonomi.",
+      "answer": [
+        "The fall in oil prices affected the economy",
+        "The decline in oil prices affected the economy",
+        "The drop in oil prices affected the economy",
+        "The decrease in oil prices affected the economy"
+      ],
+      "part": 2
     }
   ]
 }

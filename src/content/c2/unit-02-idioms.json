@@ -366,6 +366,144 @@
         "Let's start with a quick introduction",
         "Let's start with a short introduction"
       ]
+    },
+    {
+      "id": "c2-u02-q19",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "idioms",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "I don't want to ___ the boat, but I think we should change the plan.",
+      "options": [
+        "rock",
+        "sink",
+        "row"
+      ],
+      "answer": 0,
+      "explanation": "rock the boat = mengganggu keadaan yang tenang.",
+      "part": 2
+    },
+    {
+      "id": "c2-u02-q20",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "idioms",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "The new policy is still up in the ___.",
+      "options": [
+        "sky",
+        "air",
+        "cloud"
+      ],
+      "answer": 1,
+      "explanation": "up in the air = belum pasti.",
+      "part": 2
+    },
+    {
+      "id": "c2-u02-q21",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "idioms",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "We need to think outside the ___. (kreatif)",
+      "answer": [
+        "box"
+      ],
+      "explanation": "think outside the box.",
+      "part": 2
+    },
+    {
+      "id": "c2-u02-q22",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "idioms",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "Learning a language doesn't happen overnight; Rome wasn't built in a ___.",
+      "answer": [
+        "day"
+      ],
+      "explanation": "Rome wasn't built in a day.",
+      "part": 2
+    },
+    {
+      "id": "c2-u02-q23",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "idioms",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"She's on cloud nine\" artinya dia…",
+      "options": [
+        "sangat bahagia",
+        "sedang bingung",
+        "sedang terbang"
+      ],
+      "answer": 0,
+      "part": 2
+    },
+    {
+      "id": "c2-u02-q24",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "idioms",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih penggunaan idiom yang tepat:",
+      "options": [
+        "Let's call it a day — we've done enough.",
+        "Let's call it a day — the meeting starts now.",
+        "Let's call a day it."
+      ],
+      "answer": 0,
+      "explanation": "call it a day = berhenti untuk hari ini.",
+      "part": 2
+    },
+    {
+      "id": "c2-u02-q25",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "idioms",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Ayo kita cukupkan untuk hari ini.\"",
+      "words": [
+        "let's",
+        "call",
+        "it",
+        "a",
+        "day",
+        "days"
+      ],
+      "answer": "Let's call it a day.",
+      "part": 2
+    },
+    {
+      "id": "c2-u02-q26",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "idioms",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Jangan berbelit-belit; katakan saja yang sebenarnya.",
+      "answer": [
+        "Don't beat around the bush; just tell the truth",
+        "Do not beat around the bush; just tell the truth",
+        "Don't beat around the bush, just tell the truth",
+        "Stop beating around the bush and tell the truth"
+      ],
+      "part": 2
     }
   ]
 }

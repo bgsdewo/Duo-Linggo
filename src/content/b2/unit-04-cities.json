@@ -359,6 +359,148 @@
         "People move to the city for work",
         "People migrate to the city for work"
       ]
+    },
+    {
+      "id": "b2-u04-q19",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "modals-deduction",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "She's not answering. She ___ be asleep.",
+      "options": [
+        "must",
+        "can't",
+        "should"
+      ],
+      "answer": 0,
+      "explanation": "Hampir pasti → must.",
+      "part": 2
+    },
+    {
+      "id": "b2-u04-q20",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "modals-deduction",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "He ___ be at work — it's Sunday and the office is closed.",
+      "options": [
+        "must",
+        "can't",
+        "might"
+      ],
+      "answer": 1,
+      "explanation": "Mustahil → can't.",
+      "part": 2
+    },
+    {
+      "id": "b2-u04-q21",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "modals-deduction",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "They're late. They ___ have missed the bus. (mungkin)",
+      "answer": [
+        "might",
+        "may",
+        "could"
+      ],
+      "explanation": "Kemungkinan masa lalu → might/may/could have.",
+      "part": 2
+    },
+    {
+      "id": "b2-u04-q22",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "modals-deduction",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "The ground is wet. It must ___ rained.",
+      "answer": [
+        "have"
+      ],
+      "explanation": "must have + V3.",
+      "part": 2
+    },
+    {
+      "id": "b2-u04-q23",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "modals-deduction",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "You ___ have seen me; I was in Bali then.",
+      "options": [
+        "must",
+        "can't",
+        "should"
+      ],
+      "answer": 1,
+      "explanation": "Mustahil di masa lalu → can't have.",
+      "part": 2
+    },
+    {
+      "id": "b2-u04-q24",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "modals-deduction",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih yang benar:",
+      "options": [
+        "She might has left.",
+        "She might have left.",
+        "She might left."
+      ],
+      "answer": 1,
+      "explanation": "might have + V3.",
+      "part": 2
+    },
+    {
+      "id": "b2-u04-q25",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "modals-deduction",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Dia pasti sudah lupa rapatnya.\"",
+      "words": [
+        "he",
+        "must",
+        "have",
+        "forgotten",
+        "the",
+        "meeting",
+        "forget"
+      ],
+      "answer": "He must have forgotten the meeting.",
+      "part": 2
+    },
+    {
+      "id": "b2-u04-q26",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "modals-deduction",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Mereka mungkin terjebak macet.",
+      "answer": [
+        "They might be stuck in traffic",
+        "They may be stuck in traffic",
+        "They could be stuck in traffic",
+        "They might have got stuck in traffic"
+      ],
+      "part": 2
     }
   ]
 }

@@ -361,6 +361,149 @@
         "The data did not support our initial hypothesis",
         "The data didn't support our initial hypothesis"
       ]
+    },
+    {
+      "id": "c1-u01-q19",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "inversion",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Never ___ such a clear example of bias.",
+      "options": [
+        "I have seen",
+        "have I seen",
+        "I saw"
+      ],
+      "answer": 1,
+      "explanation": "Never di awal → inversi.",
+      "part": 2
+    },
+    {
+      "id": "c1-u01-q20",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "inversion",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Only when the data were re-analysed ___ the mistake.",
+      "options": [
+        "we noticed",
+        "did we notice",
+        "noticed we"
+      ],
+      "answer": 1,
+      "explanation": "Only when … → inversi di klausa utama.",
+      "part": 2
+    },
+    {
+      "id": "c1-u01-q21",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "inversion",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "Hardly ___ the lecture begun when the fire alarm went off. (auxiliary)",
+      "answer": [
+        "had"
+      ],
+      "explanation": "Hardly had … when.",
+      "part": 2
+    },
+    {
+      "id": "c1-u01-q22",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "inversion",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "Little ___ they know that the results would be famous. (auxiliary)",
+      "answer": [
+        "did"
+      ],
+      "explanation": "Little did they know…",
+      "part": 2
+    },
+    {
+      "id": "c1-u01-q23",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "inversion",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Not until the final chapter ___ the author reveal the answer.",
+      "options": [
+        "does",
+        "did the",
+        "is"
+      ],
+      "answer": 0,
+      "explanation": "Not until … → inversi: does the author reveal.",
+      "part": 2
+    },
+    {
+      "id": "c1-u01-q24",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "inversion",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih yang SALAH:",
+      "options": [
+        "Rarely do students complain.",
+        "Rarely students complain.",
+        "Seldom have I been so surprised."
+      ],
+      "answer": 1,
+      "explanation": "Rarely di awal butuh inversi.",
+      "part": 2
+    },
+    {
+      "id": "c1-u01-q25",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "inversion",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Tidak hanya mahal, tetapi juga lambat.\"",
+      "words": [
+        "not",
+        "only",
+        "is",
+        "it",
+        "expensive",
+        "but",
+        "it",
+        "is",
+        "also",
+        "slow",
+        "it's"
+      ],
+      "answer": "Not only is it expensive, but it is also slow.",
+      "part": 2
+    },
+    {
+      "id": "c1-u01-q26",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "inversion",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Tidak pernah saya membaca laporan sebagus ini.",
+      "answer": [
+        "Never have I read such a good report",
+        "Never have I read a report this good",
+        "Never have I read such a well-written report"
+      ],
+      "part": 2
     }
   ]
 }

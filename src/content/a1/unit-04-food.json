@@ -355,6 +355,143 @@
       "answer": [
         "Vegetables are good for you"
       ]
+    },
+    {
+      "id": "a1-u04-q19",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "articles-some-any",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "I'd like ___ orange, please.",
+      "options": [
+        "a",
+        "an",
+        "some"
+      ],
+      "answer": 1,
+      "explanation": "Orange diawali bunyi vokal → an.",
+      "part": 2
+    },
+    {
+      "id": "a1-u04-q20",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "articles-some-any",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "There is ___ milk in the fridge.",
+      "options": [
+        "a",
+        "an",
+        "some"
+      ],
+      "answer": 2,
+      "explanation": "Milk tak terhitung, positif → some.",
+      "part": 2
+    },
+    {
+      "id": "a1-u04-q21",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "articles-some-any",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "Do we have ___ bread? (pertanyaan)",
+      "answer": [
+        "any"
+      ],
+      "explanation": "Pertanyaan → any.",
+      "part": 2
+    },
+    {
+      "id": "a1-u04-q22",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "articles-some-any",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "She wants ___ sandwich. (satu)",
+      "answer": [
+        "a"
+      ],
+      "explanation": "Sandwich diawali konsonan → a.",
+      "part": 2
+    },
+    {
+      "id": "a1-u04-q23",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "articles-some-any",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "It takes ___ hour to cook.",
+      "options": [
+        "a",
+        "an",
+        "any"
+      ],
+      "answer": 1,
+      "explanation": "Hour: h tidak dibaca, bunyi vokal → an.",
+      "part": 2
+    },
+    {
+      "id": "a1-u04-q24",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "articles-some-any",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih yang SALAH:",
+      "options": [
+        "I need some eggs.",
+        "I don't have some rice.",
+        "Is there any juice?"
+      ],
+      "answer": 1,
+      "explanation": "Negatif → any, bukan some.",
+      "part": 2
+    },
+    {
+      "id": "a1-u04-q25",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "articles-some-any",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Apakah ada gula?\"",
+      "words": [
+        "is",
+        "there",
+        "any",
+        "sugar",
+        "some"
+      ],
+      "answer": "Is there any sugar?",
+      "part": 2
+    },
+    {
+      "id": "a1-u04-q26",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "articles-some-any",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Saya ingin sebuah apel dan beberapa pisang.",
+      "answer": [
+        "I want an apple and some bananas",
+        "I would like an apple and some bananas",
+        "I'd like an apple and some bananas"
+      ],
+      "part": 2
     }
   ]
 }
