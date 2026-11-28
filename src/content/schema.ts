@@ -68,7 +68,7 @@ export const questionSchema = z
     }
     if (q.type === 'arrange') {
       const pool = q.words.map((w) => w.toLowerCase());
-      for (const w of q.answer.replace(/[.?!,]/g, '').toLowerCase().split(/\s+/)) {
+      for (const w of q.answer.replace(/[.,!?;:"“”()—]/g, ' ').toLowerCase().split(/\s+/).filter(Boolean)) {
         const i = pool.indexOf(w);
         if (i === -1) ctx.addIssue({ code: 'custom', message: `kata "${w}" tidak ada di words` });
         else pool.splice(i, 1);

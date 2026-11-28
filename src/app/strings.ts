@@ -20,7 +20,7 @@ export const t = {
   home: {
     level: 'Level',
     unit: 'Unit',
-    lessonModule: { vocab: 'Kosakata', grammar: 'Tata bahasa', practice: 'Latihan' },
+    lessonModule: { vocab: 'Kosakata', grammar: 'Tata bahasa', practice: 'Latihan', review: 'Ulasan unit' },
     levelExam: 'Ujian Naik Level',
     levelExamDesc: (pct: number) => `Lulus ≥${pct}% untuk membuka level berikutnya. Boleh dicoba kapan saja.`,
     examPassed: (pct: number) => `Lulus · skor terbaik ${pct}%`,

@@ -13,6 +13,7 @@ import {
   type Rubric,
   type Unit,
 } from '../content/schema';
+import { allQuestions } from './generate';
 
 const unitFiles = import.meta.glob('../content/{a1,a2,b1,b2,c1,c2}/*.json', { eager: true, import: 'default' });
 const placementFile = import.meta.glob('../content/placement/placement.json', { eager: true, import: 'default' });
@@ -59,7 +60,7 @@ export function getUnit(id: string): Unit | undefined {
 }
 
 const questionIndex = new Map<string, Question>();
-for (const u of units) for (const q of u.questions) questionIndex.set(q.id, q);
+for (const u of units) for (const q of allQuestions(u)) questionIndex.set(q.id, q);
 export function getQuestion(id: string): Question | undefined {
   return questionIndex.get(id);
 }

@@ -26,17 +26,26 @@ export function isUnitComplete(p: P, unit: Unit): boolean {
   return lessonsOf(unit).every((l) => p.completedLessons[l.id]);
 }
 
+/** Any lesson of this unit already completed (also covers progress made before new stages were added). */
+function hasProgress(p: P, unit: Unit): boolean {
+  return lessonsOf(unit).some((l) => p.completedLessons[l.id]);
+}
+
 export function isUnitUnlocked(p: P, unit: Unit, levelUnits: Unit[]): boolean {
   if (!isLevelUnlocked(p, unit.level)) return false;
   if (levelFullyOpen(p, unit.level)) return true;
   const i = levelUnits.findIndex((u) => u.id === unit.id);
-  return i <= 0 || isUnitComplete(p, levelUnits[i - 1]);
+  if (i <= 0) return true;
+  // a unit stays open once started, or when any later unit was started (old progress before new stages existed)
+  return isUnitComplete(p, levelUnits[i - 1]) || levelUnits.slice(i).some((u) => hasProgress(p, u));
 }
 
 export function isLessonUnlocked(p: P, unit: Unit, lessonIndex: number, levelUnits: Unit[]): boolean {
   if (!isUnitUnlocked(p, unit, levelUnits)) return false;
   if (levelFullyOpen(p, unit.level) || lessonIndex === 0) return true;
-  return !!p.completedLessons[lessonsOf(unit)[lessonIndex - 1].id];
+  const ls = lessonsOf(unit);
+  // open if the previous stage is done, or if a later stage was already completed (stages added after that progress)
+  return !!p.completedLessons[ls[lessonIndex - 1].id] || ls.slice(lessonIndex).some((l) => p.completedLessons[l.id]);
 }
 
 /** The next lesson to do on a level (first unlocked, not completed). */

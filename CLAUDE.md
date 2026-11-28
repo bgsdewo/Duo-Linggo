@@ -93,7 +93,18 @@ Level (A1–C2)
 
 Menu terpisah: **Kamus** (tab Kamus A–Z, V1 V2 V3, Rumus Grammar, Cari online, Vocab Bank, Grammar Book), **Ujian Naik Level**, **Exam Prep** (IELTS/TOEFL, terbuka mulai B1), **Placement Test** di awal.
 
-Lesson tidak ditulis manual: dibentuk otomatis dari `questions` unit, dikelompokkan per `module` (vocab → grammar → practice), maks. 10 soal per lesson (`src/lib/lessons.ts`). Id lesson = `<unitId>-l<n>`.
+Lesson (tahap) tidak ditulis manual (`src/lib/lessons.ts`). Tiap unit punya 8 tahap, berurutan:
+1. Kosakata 1 → soal `module: vocab` dari JSON (id `<unitId>-l1`)
+2. Kosakata 2 → arti kata (choice) + match, dibuat otomatis dari `vocab` (`-v2`)
+3. Kosakata 3 → arti → kata Inggris + dengar & pilih kata (`-v3`)
+4. Kosakata 4 → lengkapi `example` (cloze) + ucapkan contoh (`-v4`)
+5. Tata bahasa 1 → soal `module: grammar` dari JSON (`-l2`)
+6. Tata bahasa 2 → susun kalimat + dikte dari `grammar.examples` (`-g2`)
+7. Latihan → soal `module: practice` dari JSON (`-l3`)
+8. Ulasan unit → 10 soal acak dari semua soal unit (`-rev`)
+
+Soal otomatis dibuat di `src/lib/generate.ts` dari data unit (bukan hardcode), id-nya stabil (`<unitId>-gv-mean-<kata>`, `-gg-arr-<n>`, …) dan ikut masuk menu Ulang. Jadi: tulis `example` vocab yang memuat kata itu persis (agar bisa jadi cloze), dan `grammar.examples` berupa kalimat lengkap.
+Id lesson lama (`-l1`..`-l3`) tidak boleh berubah. Unit/tahap yang sudah punya progres tetap terbuka walau tahap baru ditambahkan.
 
 ### Format file unit
 

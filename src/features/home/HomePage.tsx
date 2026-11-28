@@ -1,4 +1,4 @@
-import { BookA, BookOpenText, Check, Dumbbell, Flame, GraduationCap, Lock, Star, Zap } from 'lucide-react';
+import { BookA, BookOpenText, Check, Dumbbell, Flame, GraduationCap, Lock, Star, Trophy, Zap } from 'lucide-react';
 import { useEffect, useMemo } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import { t } from '../../app/strings';
@@ -13,7 +13,7 @@ import { examPassed, isLessonUnlocked, isLevelUnlocked, isUnitComplete, nextLess
 import { currentStreak, dayKey, LEVEL_EXAM_PASS } from '../../lib/scoring';
 
 const UNIT_COLORS = ['#2F9E44', '#1C7ED6', '#F08C00', '#AE3EC9', '#0C8599', '#E8590C'];
-const MODULE_ICON = { vocab: BookA, grammar: BookOpenText, practice: Dumbbell } as const;
+const MODULE_ICON = { vocab: BookA, grammar: BookOpenText, practice: Dumbbell, review: Trophy } as const;
 const OFFSETS = [0, 44, 64, 44, 0, -44, -64, -44];
 
 /** darker shade of a hex color for the 3D shadow */
@@ -27,6 +27,8 @@ function UnitSection({ unit, color, units, nextId, justCompleted }: { unit: Unit
   const p = useProgress();
   const nav = useNavigate();
   const lessons = lessonsOf(unit);
+  const counts = lessons.reduce<Record<string, number>>((m, l) => ({ ...m, [l.module]: (m[l.module] ?? 0) + 1 }), {});
+  const label = (l: (typeof lessons)[number]) => `${t.home.lessonModule[l.module]}${counts[l.module] > 1 ? ` ${l.num}` : ''}`;
   return (
     <section className="mb-8">
       <div className="mb-6 flex items-center justify-between rounded-2xl p-4 text-white" style={{ background: color, boxShadow: `0 4px 0 ${shade(color)}` }}>
@@ -62,7 +64,7 @@ function UnitSection({ unit, color, units, nextId, justCompleted }: { unit: Unit
               )}
               <button
                 disabled={!open}
-                aria-label={`${t.home.lessonModule[l.module]} ${i + 1}${open ? '' : ` (${t.common.locked})`}`}
+                aria-label={`${label(l)}${open ? '' : ` (${t.common.locked})`}`}
                 onClick={() => nav(`/lesson/${l.id}`)}
                 style={{ background: bg, '--shadow': shadow, '--ring': `${color}88` } as React.CSSProperties}
                 className={`btn3d relative flex h-[76px] w-[76px] items-center justify-center rounded-full text-white ${isNext ? 'node-pulse' : ''} ${
@@ -79,7 +81,7 @@ function UnitSection({ unit, color, units, nextId, justCompleted }: { unit: Unit
                   </>
                 )}
               </button>
-              <div className="mt-1.5 text-center text-xs font-extrabold text-muted">{t.home.lessonModule[l.module]}</div>
+              <div className="mt-1.5 text-center text-xs font-extrabold text-muted">{label(l)}</div>
             </div>
           );
         })}

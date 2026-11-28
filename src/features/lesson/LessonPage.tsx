@@ -13,7 +13,7 @@ export function LessonPage() {
   const { lessonId = '' } = useParams();
   const nav = useNavigate();
   const found = useMemo(() => findLesson(units, lessonId), [lessonId]);
-  const questions = useMemo(() => (found ? shuffle(found.lesson.questions) : []), [found]);
+  const questions = useMemo(() => (found ? shuffle(found.lesson.questions).slice(0, found.lesson.sample ?? Infinity) : []), [found]);
   const recordAnswer = useProgress((s) => s.recordAnswer);
   const correctIds = useRef(new Set<string>());
   const attempted = useRef(new Set<string>());
