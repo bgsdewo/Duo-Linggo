@@ -1,0 +1,85 @@
+{
+  "kind": "practice",
+  "id": "toefl-speaking-01",
+  "exam": "toefl",
+  "skill": "speaking",
+  "level": "B1",
+  "order": 1,
+  "title": "Listen and Repeat: Campus Tour",
+  "titleId": "Dengar & Ulangi: Tur Kampus",
+  "intro": "Mengikuti tipe \"Listen and Repeat\": dengarkan kalimat (teksnya disembunyikan), lalu ucapkan ulang sepersis mungkin. Kalimat makin panjang. Bisa diputar ulang untuk latihan, tapi di ujian asli hanya sekali.",
+  "questions": [
+    {
+      "id": "toefl-speaking-01-q01",
+      "level": "B1",
+      "module": "exam",
+      "topic": "toefl-speaking",
+      "exam": "toefl",
+      "skill": "speaking",
+      "type": "speak",
+      "prompt": "Dengarkan, lalu ulangi kalimatnya persis",
+      "target": "Welcome to the campus tour.",
+      "hideTarget": true
+    },
+    {
+      "id": "toefl-speaking-01-q02",
+      "level": "B1",
+      "module": "exam",
+      "topic": "toefl-speaking",
+      "exam": "toefl",
+      "skill": "speaking",
+      "type": "speak",
+      "prompt": "Dengarkan, lalu ulangi kalimatnya persis",
+      "target": "The library is open until ten tonight.",
+      "hideTarget": true
+    },
+    {
+      "id": "toefl-speaking-01-q03",
+      "level": "B1",
+      "module": "exam",
+      "topic": "toefl-speaking",
+      "exam": "toefl",
+      "skill": "speaking",
+      "type": "speak",
+      "prompt": "Dengarkan, lalu ulangi kalimatnya persis",
+      "target": "Please return your books to the front desk.",
+      "hideTarget": true
+    },
+    {
+      "id": "toefl-speaking-01-q04",
+      "level": "B1",
+      "module": "exam",
+      "topic": "toefl-speaking",
+      "exam": "toefl",
+      "skill": "speaking",
+      "type": "speak",
+      "prompt": "Dengarkan, lalu ulangi kalimatnya persis",
+      "target": "The science building is on your left.",
+      "hideTarget": true
+    },
+    {
+      "id": "toefl-speaking-01-q05",
+      "level": "B1",
+      "module": "exam",
+      "topic": "toefl-speaking",
+      "exam": "toefl",
+      "skill": "speaking",
+      "type": "speak",
+      "prompt": "Dengarkan, lalu ulangi kalimatnya persis",
+      "target": "Students can buy lunch at the café near the main entrance.",
+      "hideTarget": true
+    },
+    {
+      "id": "toefl-speaking-01-q06",
+      "level": "B1",
+      "module": "exam",
+      "topic": "toefl-speaking",
+      "exam": "toefl",
+      "skill": "speaking",
+      "type": "speak",
+      "prompt": "Dengarkan, lalu ulangi kalimatnya persis",
+      "target": "If you have any questions, ask a member of staff.",
+      "hideTarget": true
+    }
+  ]
+}

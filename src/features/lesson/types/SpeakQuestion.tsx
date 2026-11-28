@@ -1,10 +1,10 @@
 import { Mic } from 'lucide-react';
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { t } from '../../../app/strings';
 import { useProgress } from '../../../app/store';
 import { Button } from '../../../components/Button';
 import { similarity } from '../../../lib/answer';
-import { listenOnce, sttSupported } from '../../../lib/speech';
+import { listenOnce, speak, sttSupported } from '../../../lib/speech';
 import { SpeakerButtons } from './ListenQuestion';
 import type { QProps } from './common';
 
@@ -13,6 +13,13 @@ export function SpeakQuestion({ question, locked, onResponse }: QProps) {
   const [state, setState] = useState<'idle' | 'listening' | 'heard' | 'error'>('idle');
   const [heard, setHeard] = useState('');
   const stopRef = useRef<() => void>(() => {});
+  const target = question.type === 'speak' ? question.target : '';
+  const hidden = question.type === 'speak' && !!question.hideTarget;
+  useEffect(() => {
+    if (!hidden) return;
+    const id = setTimeout(() => speak(target, { lang: accent }), 300);
+    return () => clearTimeout(id);
+  }, [hidden, target, accent]);
   if (question.type !== 'speak') return null;
   const supported = sttSupported();
 
@@ -36,6 +43,7 @@ export function SpeakQuestion({ question, locked, onResponse }: QProps) {
   return (
     <div className="flex flex-col items-center gap-5">
       <SpeakerButtons text={question.target} />
+      {hidden && locked && <p className="rounded-2xl bg-white p-3 text-center text-lg font-black">{question.target}</p>}
       {supported ? (
         <>
           <button

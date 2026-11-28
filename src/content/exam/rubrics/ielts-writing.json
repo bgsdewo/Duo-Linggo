@@ -1,0 +1,132 @@
+{
+  "id": "ielts-writing",
+  "exam": "ielts",
+  "skill": "writing",
+  "overall": "ielts-mean",
+  "criteria": [
+    {
+      "key": "tr",
+      "name": "Task Achievement / Response",
+      "nameId": "Menjawab tugas",
+      "levels": [
+        {
+          "score": 4,
+          "desc": "Hanya sebagian menjawab soal; posisi/ide utama tidak jelas; banyak ide tidak relevan."
+        },
+        {
+          "score": 5,
+          "desc": "Menjawab soal sebagian; posisi ada tapi kadang tidak jelas; ide utama kurang dikembangkan, kesimpulan lemah. Task 1: detail dicatat tanpa ringkasan (overview)."
+        },
+        {
+          "score": 6,
+          "desc": "Semua bagian soal dijawab walau tidak merata; posisi relevan; ide utama ada tapi sebagian kurang dikembangkan. Task 1: ada overview, data utama disebut."
+        },
+        {
+          "score": 7,
+          "desc": "Semua bagian dijawab; posisi jelas di seluruh esai; ide utama dikembangkan dan didukung, kadang terlalu umum. Task 1: overview jelas, fitur utama disorot."
+        },
+        {
+          "score": 8,
+          "desc": "Menjawab soal sepenuhnya; ide dikembangkan dengan baik dan relevan, didukung contoh/alasan yang tepat. Task 1: semua fitur kunci disajikan dan diilustrasikan dengan baik."
+        },
+        {
+          "score": 9,
+          "desc": "Menjawab soal secara penuh dan mendalam; posisi sangat jelas; ide berkembang lengkap dan sangat relevan."
+        }
+      ]
+    },
+    {
+      "key": "cc",
+      "name": "Coherence & Cohesion",
+      "nameId": "Keruntutan & kohesi",
+      "levels": [
+        {
+          "score": 4,
+          "desc": "Ide tidak tersusun rapi; kata penghubung sedikit atau salah; paragraf tidak jelas."
+        },
+        {
+          "score": 5,
+          "desc": "Ada susunan tapi kurang runtut; kata penghubung terbatas, berulang atau keliru; paragraf kadang tidak tepat."
+        },
+        {
+          "score": 6,
+          "desc": "Susunan cukup runtut, ada perkembangan alur; kata penghubung efektif tapi kadang mekanis/berlebihan; paragraf ada."
+        },
+        {
+          "score": 7,
+          "desc": "Informasi tersusun logis dengan alur jelas; beragam kata penghubung dipakai tepat (sesekali kurang/berlebih); tiap paragraf punya ide utama yang jelas."
+        },
+        {
+          "score": 8,
+          "desc": "Alur sangat logis; kohesi diatur dengan baik; paragraf dipakai secara memadai dan tepat."
+        },
+        {
+          "score": 9,
+          "desc": "Kohesi tidak menarik perhatian (terasa alami); paragraf dikelola sempurna."
+        }
+      ]
+    },
+    {
+      "key": "lr",
+      "name": "Lexical Resource",
+      "nameId": "Kosakata",
+      "levels": [
+        {
+          "score": 4,
+          "desc": "Kosakata dasar dan berulang; banyak kesalahan ejaan/pembentukan kata yang mengganggu makna."
+        },
+        {
+          "score": 5,
+          "desc": "Kosakata terbatas tapi cukup untuk tugas; kesalahan ejaan cukup banyak dan kadang menyulitkan pembaca."
+        },
+        {
+          "score": 6,
+          "desc": "Kosakata cukup memadai; mencoba kata yang kurang umum walau kadang kurang tepat; ada kesalahan ejaan yang tidak menghalangi makna."
+        },
+        {
+          "score": 7,
+          "desc": "Kosakata cukup luas dan fleksibel; memakai kata kurang umum, kolokasi, dan gaya yang sesuai; sesekali salah pilih kata/ejaan."
+        },
+        {
+          "score": 8,
+          "desc": "Kosakata luas, dipakai lancar dan tepat; kata langka dipakai dengan terampil; kesalahan sangat jarang."
+        },
+        {
+          "score": 9,
+          "desc": "Kosakata sangat luas dan alami; kesalahan hanya \"slip\" kecil."
+        }
+      ]
+    },
+    {
+      "key": "gra",
+      "name": "Grammatical Range & Accuracy",
+      "nameId": "Ragam & ketepatan tata bahasa",
+      "levels": [
+        {
+          "score": 4,
+          "desc": "Struktur sangat terbatas; kesalahan sering dan mengganggu."
+        },
+        {
+          "score": 5,
+          "desc": "Struktur terbatas; mencoba kalimat kompleks tapi kurang tepat; kesalahan sering dan kadang menyulitkan pembaca."
+        },
+        {
+          "score": 6,
+          "desc": "Campuran kalimat sederhana dan kompleks; ada kesalahan tapi jarang mengganggu komunikasi."
+        },
+        {
+          "score": 7,
+          "desc": "Beragam struktur kompleks; banyak kalimat tanpa kesalahan; tanda baca dan tata bahasa terkendali baik."
+        },
+        {
+          "score": 8,
+          "desc": "Struktur sangat beragam; mayoritas kalimat bebas kesalahan; hanya kesalahan kecil sesekali."
+        },
+        {
+          "score": 9,
+          "desc": "Struktur luas, dipakai alami dan akurat; kesalahan hampir tidak ada."
+        }
+      ]
+    }
+  ]
+}

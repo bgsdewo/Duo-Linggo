@@ -1,0 +1,35 @@
+{
+  "id": "toefl-writing",
+  "exam": "toefl",
+  "skill": "writing",
+  "overall": "toefl-holistic",
+  "criteria": [
+    {
+      "key": "overall",
+      "name": "Overall response",
+      "nameId": "Penilaian keseluruhan (0–5)",
+      "levels": [
+        {
+          "score": 1,
+          "desc": "Sangat sedikit menjawab tugas; bahasa sangat terbatas sehingga ide sulit dipahami."
+        },
+        {
+          "score": 2,
+          "desc": "Sebagian tugas dijawab; ide kurang berkembang; banyak kesalahan yang mengganggu."
+        },
+        {
+          "score": 3,
+          "desc": "Tugas dijawab dengan ide yang cukup relevan tapi pengembangannya terbatas; kesalahan terlihat tapi makna umumnya jelas."
+        },
+        {
+          "score": 4,
+          "desc": "Tugas dijawab dengan baik; ide relevan dan cukup dikembangkan; bahasa cukup beragam dengan sedikit kesalahan. Email: nada/kesopanan sesuai."
+        },
+        {
+          "score": 5,
+          "desc": "Sangat efektif: ide jelas, relevan, berkembang baik; kosakata & tata bahasa beragam dan tepat; kesalahan hampir tidak ada. Email: semua poin dijawab dengan nada yang tepat."
+        }
+      ]
+    }
+  ]
+}

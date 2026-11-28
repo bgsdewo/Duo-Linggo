@@ -1,0 +1,40 @@
+{
+  "kind": "speaking",
+  "id": "ielts-speaking-03",
+  "exam": "ielts",
+  "skill": "speaking",
+  "level": "B2",
+  "order": 3,
+  "title": "Part 3: Learning & Skills",
+  "titleId": "Part 3: Belajar & Keterampilan",
+  "task": "Part 3 (Discussion)",
+  "intro": "Diskusi lebih abstrak (4–5 menit) terkait topik Part 2. Beri pendapat, alasan, contoh, dan bila perlu bandingkan sudut pandang. Target 3–5 kalimat per jawaban.",
+  "questions": [
+    "Why do some adults find it hard to learn new skills?",
+    "Should schools teach practical skills such as cooking or managing money?",
+    "How has technology changed the way people learn?",
+    "Do you think traditional classrooms will disappear in the future?"
+  ],
+  "prepSeconds": 0,
+  "answerSeconds": 60,
+  "rubric": "ielts-speaking",
+  "tips": [
+    "Pola: pendapat → alasan → contoh → (sudut pandang lain) → kesimpulan singkat.",
+    "Bicara tentang \"orang pada umumnya\", bukan hanya pengalaman pribadi.",
+    "Gunakan ungkapan spekulasi: It's likely that…, I suspect…, In the long run…"
+  ],
+  "samples": [
+    {
+      "score": 6,
+      "question": "Why do some adults find it hard to learn new skills?",
+      "text": "I think adults are very busy. They have to work and take care of their family, so they don't have much time to learn. Also, maybe they are afraid to make mistakes because they feel shy. Children are different, they are not shy so they learn faster.",
+      "comment": "Dua alasan relevan dan ada perbandingan dengan anak-anak. Bahasa cukup akurat tapi sederhana; ide kurang dikembangkan dengan contoh."
+    },
+    {
+      "score": 8,
+      "question": "Why do some adults find it hard to learn new skills?",
+      "text": "I'd say it's partly practical and partly psychological. On a practical level, most adults are juggling work and family commitments, so finding even an hour of uninterrupted practice can be a challenge. But I suspect the bigger obstacle is fear of looking foolish. Children are used to being beginners at everything, whereas adults have spent years building an image of being competent, so struggling in front of others can feel quite threatening. That's probably why adult learners often do better in small, supportive groups.",
+      "comment": "Jawaban terstruktur (practical vs psychological), alasan mendalam, dan kontras jelas dengan whereas. Kosakata presisi (juggling commitments, obstacle, competent). Diakhiri implikasi yang logis — ciri khas Part 3 band tinggi."
+    }
+  ]
+}

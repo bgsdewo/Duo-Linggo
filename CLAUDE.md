@@ -143,13 +143,17 @@ Aturan per `type`:
 - `match` → `pairs` (array `[en, id]`).
 - Soal ujian memakai `exam: "ielts" | "toefl"` dan `skill: "listening" | "reading" | "writing" | "speaking"`.
 
-### Format set Exam Prep
+### Format Exam Prep
 
-File di `src/content/exam/<ielts|toefl>/<id>.json`, id `ielts-listening-01` / `ielts-reading-01`:
-`{ id, exam, skill: "listening" | "reading", level, order, title, titleId, intro, text, questions }`.
-- `text` = teks bacaan (reading; baris pertama = judul, paragraf dipisah baris kosong) atau skrip audio (listening; format `Pembicara: kalimat` per baris, dibacakan TTS dengan suara berbeda per pembicara).
-- Soal memakai `module: "exam"`, `exam` dan `skill` sama dengan set. TRUE/FALSE/NOT GIVEN ditulis sebagai `choice`.
-- Skor dikonversi ke perkiraan band IELTS (`src/lib/ielts.ts`). Soal ujian tidak masuk menu Ulang (butuh konteks teks).
+File di `src/content/exam/<ielts|toefl>/<id>.json` (id `ielts-reading-01`, `toefl-writing-02`, …). Field `kind` menentukan jenisnya:
+- `kind: "practice"` → latihan dinilai otomatis: `{ id, exam, skill, level, order, title, titleId, intro, text?, questions }`.
+  - `text` = teks bacaan (baris pertama = judul, paragraf dipisah baris kosong) atau skrip listening (`Pembicara: kalimat` per baris, dibacakan TTS dengan suara berbeda). Boleh kosong jika tiap soal punya audio sendiri (mis. TOEFL Listen and Choose a Response).
+  - Soal memakai `module: "exam"`, `exam`/`skill` sama dengan set. TRUE/FALSE/NOT GIVEN = `choice`. TOEFL Build a Sentence = `arrange`. TOEFL Listen and Repeat = `speak` dengan `hideTarget: true`.
+- `kind: "writing"` → `{ …, task, prompt, context?, chart?, minWords, minutes, rubric, tips, samples }`. `chart` = data grafik (bar/line) untuk IELTS Task 1.
+- `kind: "speaking"` → `{ …, task, cueCard?, questions, prepSeconds, answerSeconds, rubric, tips, samples }`. Jawaban direkam (MediaRecorder) dan disimpan hanya di perangkat.
+- `samples` = contoh jawaban `{ score, question?, text, comment }`; contoh untuk band ≥6 harus memenuhi `minWords`.
+- Rubrik penilaian mandiri di `src/content/exam/rubrics/<exam>-<skill>.json`. IELTS: rata-rata 4 kriteria dibulatkan ke 0.5. TOEFL: skor holistik 0–5 → perkiraan skala 1–6.
+- Skor latihan → perkiraan band IELTS / skor TOEFL 1–6 (`src/lib/examScore.ts`, `src/lib/ielts.ts`). Soal Exam Prep tidak masuk menu Ulang.
 
 `id` harus unik dan stabil. Jangan mengganti `id` soal yang sudah ada, karena progres SRS tersimpan berdasarkan `id`.
 
@@ -182,7 +186,7 @@ Mockup ada di canvas Claude Design "Aplikasi Belajar Bahasa Inggris – UI/UX": 
 5. [x] Menu Ulang (SRS), Vocab Bank, Grammar Book
 6. [x] Placement test + Ujian Naik Level
 7. [x] Konten B1–B2 + Exam Prep IELTS Listening & Reading
-8. [ ] IELTS Writing/Speaking, TOEFL
+8. [x] IELTS Writing/Speaking, TOEFL
 9. [ ] Konten C1–C2
 
 ## Konvensi kerja

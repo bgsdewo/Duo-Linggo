@@ -1,7 +1,7 @@
 /* Validate all content JSON against the zod schema + check that ids are unique. */
 import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
-import { examSetSchema, placementSchema, unitSchema } from '../src/content/schema';
+import { examSetSchema, placementSchema, rubricSchema, speakingTaskSchema, unitSchema, writingTaskSchema } from '../src/content/schema';
 
 const root = join(import.meta.dirname, '..', 'src', 'content');
 const files: string[] = [];
@@ -27,23 +27,31 @@ for (const file of files) {
     errors++;
     continue;
   }
-  const schema = rel.startsWith('placement') ? placementSchema : rel.startsWith('exam') ? examSetSchema : unitSchema;
+  const kind = (raw as { kind?: string }).kind;
+  const schema = rel.startsWith('placement')
+    ? placementSchema
+    : rel.startsWith('exam/rubrics')
+      ? rubricSchema
+      : rel.startsWith('exam')
+        ? kind === 'writing' ? writingTaskSchema : kind === 'speaking' ? speakingTaskSchema : examSetSchema
+        : unitSchema;
   const res = schema.safeParse(raw);
   if (!res.success) {
     for (const issue of res.error.issues) console.error(`✗ ${rel} [${issue.path.join('.')}]: ${issue.message}`);
     errors += res.error.issues.length;
     continue;
   }
-  const data = res.data as { id: string; questions: { id: string }[] };
-  for (const id of [data.id, ...data.questions.map((q) => q.id)]) {
+  const data = res.data as { id: string; questions?: unknown[] };
+  const qIds = (data.questions ?? []).flatMap((q) => (typeof q === 'object' && q && 'id' in q ? [(q as { id: string }).id] : []));
+  for (const id of [data.id, ...qIds]) {
     if (ids.has(id)) {
       console.error(`✗ ${rel}: id duplikat "${id}" (juga di ${ids.get(id)})`);
       errors++;
     }
     ids.set(id, rel);
   }
-  qCount += data.questions.length;
-  console.log(`✓ ${rel} (${data.questions.length} soal)`);
+  qCount += qIds.length;
+  console.log(`✓ ${rel}${qIds.length ? ` (${qIds.length} soal)` : ''}`);
 }
 if (errors) {
   console.error(`\n${errors} error.`);

@@ -1,0 +1,146 @@
+{
+  "kind": "practice",
+  "id": "toefl-writing-01",
+  "exam": "toefl",
+  "skill": "writing",
+  "level": "B1",
+  "order": 1,
+  "title": "Build a Sentence",
+  "titleId": "Susun Kalimat",
+  "intro": "Mengikuti tipe \"Build a Sentence\": susun kata menjadi kalimat yang benar dan menjawab percakapan. Ada satu kata pengecoh yang tidak dipakai. Perhatikan urutan kata di pertanyaan tidak langsung (… when the library closes).",
+  "questions": [
+    {
+      "id": "toefl-writing-01-q01",
+      "level": "B1",
+      "module": "exam",
+      "topic": "toefl-writing",
+      "exam": "toefl",
+      "skill": "writing",
+      "type": "arrange",
+      "prompt": "A: Where did you leave the keys? B: ___",
+      "words": [
+        "I",
+        "think",
+        "I",
+        "left",
+        "them",
+        "on",
+        "the",
+        "kitchen",
+        "table",
+        "leave"
+      ],
+      "answer": "I think I left them on the kitchen table."
+    },
+    {
+      "id": "toefl-writing-01-q02",
+      "level": "B1",
+      "module": "exam",
+      "topic": "toefl-writing",
+      "exam": "toefl",
+      "skill": "writing",
+      "type": "arrange",
+      "prompt": "A: Why weren't you in class? B: ___",
+      "words": [
+        "I",
+        "had",
+        "a",
+        "doctor's",
+        "appointment",
+        "this",
+        "morning",
+        "have"
+      ],
+      "answer": "I had a doctor's appointment this morning."
+    },
+    {
+      "id": "toefl-writing-01-q03",
+      "level": "B1",
+      "module": "exam",
+      "topic": "toefl-writing",
+      "exam": "toefl",
+      "skill": "writing",
+      "type": "arrange",
+      "prompt": "A: Can you tell me ___?",
+      "words": [
+        "can",
+        "you",
+        "tell",
+        "me",
+        "when",
+        "the",
+        "library",
+        "closes",
+        "does"
+      ],
+      "answer": "Can you tell me when the library closes?"
+    },
+    {
+      "id": "toefl-writing-01-q04",
+      "level": "B1",
+      "module": "exam",
+      "topic": "toefl-writing",
+      "exam": "toefl",
+      "skill": "writing",
+      "type": "arrange",
+      "prompt": "A: The essay is due on Friday. B: ___",
+      "words": [
+        "do",
+        "you",
+        "know",
+        "how",
+        "many",
+        "words",
+        "it",
+        "should",
+        "be",
+        "is"
+      ],
+      "answer": "Do you know how many words it should be?"
+    },
+    {
+      "id": "toefl-writing-01-q05",
+      "level": "B1",
+      "module": "exam",
+      "topic": "toefl-writing",
+      "exam": "toefl",
+      "skill": "writing",
+      "type": "arrange",
+      "prompt": "A: What did the professor say? B: ___",
+      "words": [
+        "she",
+        "said",
+        "the",
+        "exam",
+        "had",
+        "been",
+        "moved",
+        "to",
+        "Monday",
+        "has"
+      ],
+      "answer": "She said the exam had been moved to Monday."
+    },
+    {
+      "id": "toefl-writing-01-q06",
+      "level": "B1",
+      "module": "exam",
+      "topic": "toefl-writing",
+      "exam": "toefl",
+      "skill": "writing",
+      "type": "arrange",
+      "prompt": "A: Is this seat taken? B: ___",
+      "words": [
+        "no",
+        "you",
+        "are",
+        "welcome",
+        "to",
+        "sit",
+        "here",
+        "sitting"
+      ],
+      "answer": "No, you are welcome to sit here."
+    }
+  ]
+}

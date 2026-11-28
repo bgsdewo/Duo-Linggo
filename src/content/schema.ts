@@ -43,7 +43,8 @@ const listenQ = z.object({
   answer: z.union([z.number().int().nonnegative(), acceptedAnswers]),
 });
 
-const speakQ = z.object({ ...base, type: z.literal('speak'), target: z.string().min(1) });
+/** speak: hideTarget = listen-and-repeat (sentence only heard, shown after checking) */
+const speakQ = z.object({ ...base, type: z.literal('speak'), target: z.string().min(1), hideTarget: z.boolean().optional() });
 
 const matchQ = z.object({
   ...base,
@@ -120,20 +121,25 @@ export const placementSchema = z.object({
 });
 export type Placement = z.infer<typeof placementSchema>;
 
-/** IELTS / TOEFL practice set: a reading passage or listening script + questions. */
+const examBase = {
+  id: z.string().regex(/^(ielts|toefl)-[a-z]+-\d{2}$/),
+  exam: z.enum(['ielts', 'toefl']),
+  level: levelSchema,
+  order: z.number().int().positive(),
+  title: z.string().min(1),
+  titleId: z.string().min(1),
+  /** instruction in Indonesian, e.g. which part of the exam this mimics */
+  intro: z.string().min(1),
+};
+
+/** Objective practice set (auto-scored): passage/script + questions. */
 export const examSetSchema = z
   .object({
-    id: z.string().regex(/^(ielts|toefl)-[a-z]+-\d{2}$/),
-    exam: z.enum(['ielts', 'toefl']),
-    skill: z.enum(['listening', 'reading']),
-    level: levelSchema,
-    order: z.number().int().positive(),
-    title: z.string().min(1),
-    titleId: z.string().min(1),
-    /** short instruction in Indonesian, e.g. which IELTS part this mimics */
-    intro: z.string().min(1),
-    /** reading: passage text; listening: script read aloud by TTS */
-    text: z.string().min(1),
+    ...examBase,
+    kind: z.literal('practice'),
+    skill: z.enum(['listening', 'reading', 'writing', 'speaking']),
+    /** reading: passage; listening: script read by TTS. Optional when each question carries its own audio/prompt. */
+    text: z.string().min(1).optional(),
     questions: z.array(questionSchema).min(4),
   })
   .superRefine((s, ctx) => {
@@ -144,3 +150,88 @@ export const examSetSchema = z
     });
   });
 export type ExamSet = z.infer<typeof examSetSchema>;
+
+const sampleSchema = z.object({
+  /** band (IELTS) or rubric score (TOEFL 0–5) */
+  score: z.number(),
+  /** which question the sample answers (speaking) */
+  question: z.string().optional(),
+  text: z.string().min(1),
+  /** why it gets this score, in Indonesian */
+  comment: z.string().min(1),
+});
+
+const chartSchema = z
+  .object({
+    type: z.enum(['bar', 'line']),
+    title: z.string().min(1),
+    unit: z.string(),
+    labels: z.array(z.string().min(1)).min(2),
+    series: z.array(z.object({ name: z.string().min(1), values: z.array(z.number()) })).min(1).max(4),
+  })
+  .superRefine((c, ctx) => {
+    c.series.forEach((sr, i) => {
+      if (sr.values.length !== c.labels.length) ctx.addIssue({ code: 'custom', path: ['series', i], message: 'jumlah values harus sama dengan labels' });
+    });
+  });
+export type Chart = z.infer<typeof chartSchema>;
+
+/** Writing task: write, then self-assess with a rubric and compare with sample answers. */
+export const writingTaskSchema = z.object({
+  ...examBase,
+  kind: z.literal('writing'),
+  skill: z.literal('writing'),
+  /** e.g. "Task 2", "Write an Email" */
+  task: z.string().min(1),
+  /** the task as shown in the exam (English) */
+  prompt: z.string().min(1),
+  /** extra material: email situation, discussion posts… (English) */
+  context: z.string().optional(),
+  chart: chartSchema.optional(),
+  minWords: z.number().int().positive(),
+  minutes: z.number().int().positive(),
+  rubric: z.string().min(1),
+  tips: z.array(z.string()).default([]),
+  samples: z.array(sampleSchema).min(1),
+});
+export type WritingTask = z.infer<typeof writingTaskSchema>;
+
+/** Speaking task: questions read aloud, user records answers, then self-assesses. */
+export const speakingTaskSchema = z.object({
+  ...examBase,
+  kind: z.literal('speaking'),
+  skill: z.literal('speaking'),
+  /** e.g. "Part 2", "Take an Interview" */
+  task: z.string().min(1),
+  cueCard: z.object({ topic: z.string().min(1), points: z.array(z.string().min(1)).min(1) }).optional(),
+  questions: z.array(z.string().min(1)).min(1),
+  prepSeconds: z.number().int().nonnegative().default(0),
+  answerSeconds: z.number().int().positive(),
+  rubric: z.string().min(1),
+  tips: z.array(z.string()).default([]),
+  samples: z.array(sampleSchema).min(1),
+});
+export type SpeakingTask = z.infer<typeof speakingTaskSchema>;
+
+export const examItemSchema = z.union([examSetSchema, writingTaskSchema, speakingTaskSchema]);
+export type ExamItem = ExamSet | WritingTask | SpeakingTask;
+
+/** Self-assessment rubric (descriptors in Indonesian). */
+export const rubricSchema = z.object({
+  id: z.string().regex(/^(ielts|toefl)-(writing|speaking)$/),
+  exam: z.enum(['ielts', 'toefl']),
+  skill: z.enum(['writing', 'speaking']),
+  /** ielts: overall = mean of criteria rounded to .5; toefl: one holistic 0–5 score → 1–6 scale */
+  overall: z.enum(['ielts-mean', 'toefl-holistic']),
+  criteria: z
+    .array(
+      z.object({
+        key: z.string().min(1),
+        name: z.string().min(1),
+        nameId: z.string().min(1),
+        levels: z.array(z.object({ score: z.number(), desc: z.string().min(1) })).min(2),
+      }),
+    )
+    .min(1),
+});
+export type Rubric = z.infer<typeof rubricSchema>;

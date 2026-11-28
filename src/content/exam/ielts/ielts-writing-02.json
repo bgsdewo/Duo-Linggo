@@ -1,0 +1,39 @@
+{
+  "kind": "writing",
+  "id": "ielts-writing-02",
+  "exam": "ielts",
+  "skill": "writing",
+  "level": "B2",
+  "order": 2,
+  "title": "Task 2: Should University Be Free?",
+  "titleId": "Task 2: Haruskah Kuliah Gratis?",
+  "task": "Task 2",
+  "intro": "Tulis esai minimal 250 kata (±40 menit). Bahas KEDUA pandangan lalu beri pendapatmu sendiri. Struktur aman: pendahuluan + 2 paragraf isi + kesimpulan.",
+  "prompt": "Some people believe that university education should be free for all students. Others think that students should pay for their own studies.\n\nDiscuss both these views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+  "minWords": 250,
+  "minutes": 40,
+  "rubric": "ielts-writing",
+  "tips": [
+    "Pendahuluan: parafrase topik + nyatakan pendapatmu dengan jelas (thesis).",
+    "Tiap paragraf isi: satu ide utama → jelaskan → beri contoh.",
+    "Gunakan penghubung bervariasi: On the one hand, Furthermore, Nevertheless, Consequently.",
+    "Kesimpulan: ulangi posisi tanpa ide baru."
+  ],
+  "samples": [
+    {
+      "score": 5,
+      "text": "Nowadays education is very important for everyone. Some people think university must be free but other people think student must pay. In this essay I will discuss both view.\n\nFirst, university free is good because many people is poor and they cannot pay. If university is free, more people can study and get good job. For example in my country many student cannot continue study because no money.\n\nSecond, some people think student must pay because government don't have money. Government must pay for hospital and road also. And if student pay, they will study more serious.\n\nIn my opinion, I agree university must be free because education is important for the future of country. Government must help the student.",
+      "comment": "Kedua pandangan disebut dan ada opini, tapi ide kurang dikembangkan dan contoh sangat umum. Kesalahan grammar sering (many people is, student must pay, government don't). Kosakata terbatas dan berulang (must, pay, student). Jumlah kata di bawah 250 — ini langsung menurunkan nilai Task Response."
+    },
+    {
+      "score": 6.5,
+      "text": "Whether university education should be paid for by the state or by students themselves is a controversial issue. While there are good arguments on both sides, I believe that higher education should be free, at least for students from low-income families.\n\nOn the one hand, some people argue that students should pay for their degrees. They believe that university graduates usually earn higher salaries, so it is fair that they pay for the benefits they receive. Moreover, governments have limited budgets and need to spend money on other important areas such as healthcare and infrastructure. If universities were free, taxes might have to increase, and many people who never went to university would be paying for other people's education. Some also say that students who pay for their course are more motivated to finish it.\n\nOn the other hand, free university education gives everyone the same opportunity. Talented students from poor families often cannot afford tuition fees, which means their abilities are wasted. For example, in countries like Germany, where public universities charge almost no fees, many students from different backgrounds are able to study. In addition, a more educated population can help the economy grow in the long term, because companies need skilled workers such as engineers, doctors and teachers.\n\nIn conclusion, although paying for university may seem fair because graduates benefit personally, I think free education is better for society as a whole. Governments should therefore provide free or heavily subsidised university places, especially for students who cannot afford them.",
+      "comment": "Menjawab semua bagian soal dengan posisi jelas. Struktur paragraf rapi dan penghubung tepat, walau agak \"template\" (On the one hand / On the other hand). Ada contoh nyata (Germany). Grammar baik dengan beberapa struktur kompleks. Untuk 7+: kembangkan ide lebih dalam dan pakai kosakata yang lebih presisi."
+    },
+    {
+      "score": 8,
+      "text": "The question of who should bear the cost of higher education has become increasingly pressing as tuition fees rise in many countries. Although there is some logic in asking students to contribute, I would argue that university education should largely be funded by the state, since its benefits extend far beyond the individual graduate.\n\nThose who favour charging students point out that graduates tend to enjoy significantly higher lifetime earnings. From this perspective, it seems only fair that the people who gain most from a degree should pay for it, rather than taxpayers who may never have attended university themselves. Supporters of fees also contend that paying for a course encourages students to choose their subjects carefully and to take their studies more seriously.\n\nHowever, this view overlooks the wider social value of an educated population. Doctors, teachers and engineers trained at public expense go on to serve entire communities, and a highly skilled workforce attracts investment and drives innovation. Moreover, high fees inevitably deter capable students from disadvantaged backgrounds, who are often reluctant to take on large debts. Countries such as Norway and Germany, which offer tuition-free public universities, demonstrate that it is possible to widen access without sacrificing academic quality.\n\nIn conclusion, while the argument that graduates should pay for their own education has a certain appeal, it underestimates both the collective benefits of higher education and the barriers that fees create. For these reasons, I believe governments should continue to fund university places, perhaps recovering part of the cost through a fair, progressive tax system.",
+      "comment": "Posisi jelas dan konsisten; kedua pandangan dibahas mendalam dengan alasan yang meyakinkan. Kohesi alami (From this perspective, However, this view overlooks…). Kosakata presisi dan akademik (bear the cost, deter, widen access, progressive tax). Struktur kompleks beragam dengan sangat sedikit kesalahan."
+    }
+  ]
+}

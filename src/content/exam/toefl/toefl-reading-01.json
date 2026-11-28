@@ -1,0 +1,134 @@
+{
+  "kind": "practice",
+  "id": "toefl-reading-01",
+  "exam": "toefl",
+  "skill": "reading",
+  "level": "B1",
+  "order": 1,
+  "title": "Complete the Words: Learning by Teaching",
+  "titleId": "Lengkapi Kata: Belajar dengan Mengajar",
+  "intro": "Mengikuti tipe \"Complete the Words\" (TOEFL iBT 2026): sebagian huruf di akhir kata dihilangkan. Baca paragraf, lalu ketik kata lengkapnya (atau huruf yang hilang saja).",
+  "text": "Learning by Teaching\n\nMany university (1) stu____ prefer to study (2) a___, but research suggests that group study can be more useful. When we teach a topic to someone else, we usually (3) rem_____ it better. This is because we have to organise the (4) inform____ clearly before we can (5) exp____ it. Teaching (6) ot____ also shows us which parts we do not fully (7) und______. For this reason, explaining ideas aloud is one of the most (8) ef_______ ways to prepare for an exam.",
+  "questions": [
+    {
+      "id": "toefl-reading-01-q01",
+      "level": "B1",
+      "module": "exam",
+      "topic": "toefl-reading",
+      "exam": "toefl",
+      "skill": "reading",
+      "type": "fill",
+      "prompt": "(1) stu___ → lengkapi kata",
+      "answer": [
+        "students",
+        "dents"
+      ],
+      "explanation": "Kata lengkap: students."
+    },
+    {
+      "id": "toefl-reading-01-q02",
+      "level": "B1",
+      "module": "exam",
+      "topic": "toefl-reading",
+      "exam": "toefl",
+      "skill": "reading",
+      "type": "fill",
+      "prompt": "(2) a___ → lengkapi kata",
+      "answer": [
+        "alone",
+        "lone"
+      ],
+      "explanation": "Kata lengkap: alone."
+    },
+    {
+      "id": "toefl-reading-01-q03",
+      "level": "B1",
+      "module": "exam",
+      "topic": "toefl-reading",
+      "exam": "toefl",
+      "skill": "reading",
+      "type": "fill",
+      "prompt": "(3) rem___ → lengkapi kata",
+      "answer": [
+        "remember",
+        "ember"
+      ],
+      "explanation": "Kata lengkap: remember."
+    },
+    {
+      "id": "toefl-reading-01-q04",
+      "level": "B1",
+      "module": "exam",
+      "topic": "toefl-reading",
+      "exam": "toefl",
+      "skill": "reading",
+      "type": "fill",
+      "prompt": "(4) inform___ → lengkapi kata",
+      "answer": [
+        "information",
+        "ation"
+      ],
+      "explanation": "Kata lengkap: information."
+    },
+    {
+      "id": "toefl-reading-01-q05",
+      "level": "B1",
+      "module": "exam",
+      "topic": "toefl-reading",
+      "exam": "toefl",
+      "skill": "reading",
+      "type": "fill",
+      "prompt": "(5) exp___ → lengkapi kata",
+      "answer": [
+        "explain",
+        "lain"
+      ],
+      "explanation": "Kata lengkap: explain."
+    },
+    {
+      "id": "toefl-reading-01-q06",
+      "level": "B1",
+      "module": "exam",
+      "topic": "toefl-reading",
+      "exam": "toefl",
+      "skill": "reading",
+      "type": "fill",
+      "prompt": "(6) ot___ → lengkapi kata",
+      "answer": [
+        "others",
+        "hers"
+      ],
+      "explanation": "Kata lengkap: others."
+    },
+    {
+      "id": "toefl-reading-01-q07",
+      "level": "B1",
+      "module": "exam",
+      "topic": "toefl-reading",
+      "exam": "toefl",
+      "skill": "reading",
+      "type": "fill",
+      "prompt": "(7) und___ → lengkapi kata",
+      "answer": [
+        "understand",
+        "erstand"
+      ],
+      "explanation": "Kata lengkap: understand."
+    },
+    {
+      "id": "toefl-reading-01-q08",
+      "level": "B1",
+      "module": "exam",
+      "topic": "toefl-reading",
+      "exam": "toefl",
+      "skill": "reading",
+      "type": "fill",
+      "prompt": "(8) ef___ → lengkapi kata",
+      "answer": [
+        "effective",
+        "fective"
+      ],
+      "explanation": "Kata lengkap: effective."
+    }
+  ]
+}

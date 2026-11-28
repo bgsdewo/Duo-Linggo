@@ -1,0 +1,132 @@
+{
+  "id": "ielts-speaking",
+  "exam": "ielts",
+  "skill": "speaking",
+  "overall": "ielts-mean",
+  "criteria": [
+    {
+      "key": "fc",
+      "name": "Fluency & Coherence",
+      "nameId": "Kelancaran & keruntutan",
+      "levels": [
+        {
+          "score": 4,
+          "desc": "Banyak jeda panjang, sering mengulang dan mengoreksi diri; kalimat sederhana dengan penghubung dasar."
+        },
+        {
+          "score": 5,
+          "desc": "Bisa terus bicara tapi mengandalkan pengulangan, koreksi diri, atau bicara lambat; penghubung terbatas dan berulang."
+        },
+        {
+          "score": 6,
+          "desc": "Mau bicara panjang, kadang kehilangan kelancaran karena mengulang atau ragu; memakai beragam penghubung walau tidak selalu tepat."
+        },
+        {
+          "score": 7,
+          "desc": "Bicara panjang tanpa usaha berlebih; sesekali ragu karena mencari kata/tata bahasa; penghubung dan penanda wacana dipakai fleksibel."
+        },
+        {
+          "score": 8,
+          "desc": "Lancar, jarang ragu (biasanya karena mencari ide, bukan bahasa); topik dikembangkan runtut dan tepat."
+        },
+        {
+          "score": 9,
+          "desc": "Sangat lancar, hampir tanpa ragu; topik dikembangkan penuh dan runtut."
+        }
+      ]
+    },
+    {
+      "key": "lr",
+      "name": "Lexical Resource",
+      "nameId": "Kosakata",
+      "levels": [
+        {
+          "score": 4,
+          "desc": "Hanya bisa bicara tentang topik yang sangat familier; sering salah pilih kata."
+        },
+        {
+          "score": 5,
+          "desc": "Bisa membahas topik familier dan kurang familier tapi kosakata terbatas; jarang memparafrase."
+        },
+        {
+          "score": 6,
+          "desc": "Kosakata cukup luas untuk membahas topik secara panjang; makna jelas walau kata kurang tepat; umumnya bisa memparafrase."
+        },
+        {
+          "score": 7,
+          "desc": "Kosakata fleksibel untuk berbagai topik; memakai kata kurang umum dan idiom, sadar gaya dan kolokasi; parafrase efektif."
+        },
+        {
+          "score": 8,
+          "desc": "Kosakata luas dan mudah dipakai untuk makna yang tepat; idiom dan kata langka dipakai terampil; parafrase efektif."
+        },
+        {
+          "score": 9,
+          "desc": "Kosakata penuh fleksibel dan tepat di semua topik; idiom alami dan akurat."
+        }
+      ]
+    },
+    {
+      "key": "gra",
+      "name": "Grammatical Range & Accuracy",
+      "nameId": "Ragam & ketepatan tata bahasa",
+      "levels": [
+        {
+          "score": 4,
+          "desc": "Kalimat dasar; struktur kompleks jarang; kesalahan sering."
+        },
+        {
+          "score": 5,
+          "desc": "Kalimat dasar cukup akurat; struktur kompleks terbatas dan biasanya ada kesalahan."
+        },
+        {
+          "score": 6,
+          "desc": "Campuran struktur sederhana dan kompleks tapi kurang fleksibel; kesalahan sering pada struktur kompleks tapi jarang mengganggu makna."
+        },
+        {
+          "score": 7,
+          "desc": "Beragam struktur kompleks dipakai cukup fleksibel; banyak kalimat tanpa kesalahan walau ada beberapa kesalahan."
+        },
+        {
+          "score": 8,
+          "desc": "Struktur beragam dan fleksibel; mayoritas kalimat bebas kesalahan; kesalahan kecil sesekali."
+        },
+        {
+          "score": 9,
+          "desc": "Struktur penuh dipakai alami dan tepat; kesalahan hanya slip kecil."
+        }
+      ]
+    },
+    {
+      "key": "p",
+      "name": "Pronunciation",
+      "nameId": "Pelafalan",
+      "levels": [
+        {
+          "score": 4,
+          "desc": "Ciri pelafalan terbatas; sering salah ucap sehingga sulit dipahami."
+        },
+        {
+          "score": 5,
+          "desc": "Sebagian ciri band 6 ada; kadang salah ucap kata sehingga pendengar perlu usaha."
+        },
+        {
+          "score": 6,
+          "desc": "Ciri pelafalan cukup beragam walau kendali bervariasi; bisa dipahami walau beberapa kata/bunyi salah ucap."
+        },
+        {
+          "score": 7,
+          "desc": "Semua ciri positif band 6 dan sebagian band 8; mudah dipahami."
+        },
+        {
+          "score": 8,
+          "desc": "Beragam ciri pelafalan (intonasi, tekanan kata) dipakai tepat; mudah dipahami; aksen ibu hanya sedikit berpengaruh."
+        },
+        {
+          "score": 9,
+          "desc": "Pelafalan penuh, tepat, dan halus; mudah dipahami sepanjang waktu."
+        }
+      ]
+    }
+  ]
+}

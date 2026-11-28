@@ -1,0 +1,34 @@
+{
+  "kind": "writing",
+  "id": "toefl-writing-02",
+  "exam": "toefl",
+  "skill": "writing",
+  "level": "B1",
+  "order": 2,
+  "title": "Write an Email: Group Project Problem",
+  "titleId": "Tulis Email: Masalah Tugas Kelompok",
+  "task": "Write an Email",
+  "intro": "Mengikuti tipe \"Write an Email\": tulis email untuk situasi tertentu (±7 menit, sekitar 100+ kata). Jawab SEMUA poin yang diminta dengan nada yang sopan dan sesuai penerima.",
+  "prompt": "You are working on a group project for your economics class. One member of your group has not contributed for two weeks, and the deadline is next Friday.\n\nWrite an email to your professor, Dr. Morgan. In your email:\n• explain the situation\n• describe what your group has already tried\n• ask for advice or a possible solution",
+  "minWords": 100,
+  "minutes": 7,
+  "rubric": "toefl-writing",
+  "tips": [
+    "Salam pembuka formal: \"Dear Dr. Morgan,\".",
+    "Satu paragraf pendek untuk tiap poin.",
+    "Tutup dengan terima kasih dan nama: \"Best regards, …\".",
+    "Hindari menyalahkan secara kasar — tetap netral dan sopan."
+  ],
+  "samples": [
+    {
+      "score": 3,
+      "text": "Dear Dr. Morgan,\n\nI am writing about our group project. One member in our group don't do anything for two weeks. We are worry because deadline is next Friday.\n\nWe already send him message many times but he don't answer. So we do his part also.\n\nWhat we should do? Can you help us?\n\nThank you,\nRina",
+      "comment": "Ketiga poin disebut tapi sangat singkat dan kurang detail. Banyak kesalahan grammar (don't do, are worry, What we should do?). Nada cukup sopan."
+    },
+    {
+      "score": 5,
+      "text": "Dear Dr. Morgan,\n\nI hope you are well. I am writing on behalf of my group for the economics project, as we have run into a problem that I would appreciate your advice on.\n\nOne of our four members has not contributed to the project for the past two weeks. He has missed both of our planned meetings and has not completed the section on market data that he agreed to write. With the deadline next Friday, we are concerned that this will affect the quality of our work.\n\nSo far, we have messaged him several times in our group chat and sent him a polite email offering to help with his section, but we have not received a reply. To keep the project on track, the rest of us have started dividing his tasks between us.\n\nCould you advise us on how best to handle this? For example, would it be acceptable to note each member's contribution in our final report?\n\nThank you very much for your time.\n\nBest regards,\nRina Putri",
+      "comment": "Semua poin dijawab lengkap dengan detail yang relevan dan urutan logis. Nada formal dan tidak menyalahkan. Kosakata dan tata bahasa beragam serta akurat (on behalf of, run into a problem, keep the project on track)."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "kind": "speaking",
+  "id": "ielts-speaking-01",
+  "exam": "ielts",
+  "skill": "speaking",
+  "level": "B1",
+  "order": 1,
+  "title": "Part 1: Studies & Hometown",
+  "titleId": "Part 1: Studi & Kota Asal",
+  "task": "Part 1",
+  "intro": "Penguji menanyakan hal sehari-hari (4–5 menit). Jawab 2–4 kalimat: jawaban langsung + alasan/contoh. Jangan terlalu pendek (\"Yes, I do.\") dan jangan menghafal.",
+  "questions": [
+    "Do you work or are you a student?",
+    "What do you like most about your studies or your job?",
+    "Where is your hometown?",
+    "What do people usually do there at the weekend?",
+    "Do you prefer studying in the morning or in the evening? Why?"
+  ],
+  "prepSeconds": 0,
+  "answerSeconds": 30,
+  "rubric": "ielts-speaking",
+  "tips": [
+    "Pola cepat: jawab → alasan → contoh singkat.",
+    "Pakai pembuka alami: \"Well, actually…\", \"To be honest…\".",
+    "Kalau tidak tahu kata, jelaskan dengan kata lain (parafrase) daripada diam."
+  ],
+  "samples": [
+    {
+      "score": 6,
+      "question": "What do you like most about your studies or your job?",
+      "text": "I like my study because I can learn many new things. My major is accounting, so I learn about money and business. It is sometimes difficult but I like it because in the future I can get a good job.",
+      "comment": "Menjawab dengan alasan, cukup lancar. Ada kesalahan kecil (\"my study\" → \"my studies\") dan kosakata umum (many new things, good job). Ide berkembang sedikit."
+    },
+    {
+      "score": 8,
+      "question": "What do you like most about your studies or your job?",
+      "text": "Well, I'm studying accounting, and to be honest, what I enjoy most is the problem-solving side of it. People assume it's just about numbers, but a lot of it is figuring out why a company's figures don't add up. It's a bit like detective work, which keeps it interesting.",
+      "comment": "Lancar dan alami (Well, to be honest). Kosakata idiomatis (don't add up, the problem-solving side). Ada perbandingan menarik (like detective work) yang mengembangkan jawaban tanpa terasa dihafal."
+    }
+  ]
+}

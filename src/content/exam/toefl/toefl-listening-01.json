@@ -1,0 +1,115 @@
+{
+  "kind": "practice",
+  "id": "toefl-listening-01",
+  "exam": "toefl",
+  "skill": "listening",
+  "level": "B1",
+  "order": 1,
+  "title": "Listen and Choose a Response",
+  "titleId": "Dengar & Pilih Tanggapan",
+  "intro": "Mengikuti tipe \"Listen and Choose a Response\": dengarkan satu kalimat dari situasi kampus, lalu pilih jawaban yang paling wajar. Hati-hati dengan pilihan yang memakai kata sama tapi tidak menjawab.",
+  "questions": [
+    {
+      "id": "toefl-listening-01-q01",
+      "level": "B1",
+      "module": "exam",
+      "topic": "toefl-listening",
+      "exam": "toefl",
+      "skill": "listening",
+      "type": "listen",
+      "prompt": "Pilih tanggapan terbaik",
+      "audio": "Excuse me, do you know where the biology lab is?",
+      "options": [
+        "It's on the second floor, next to the elevators.",
+        "Yes, I like biology very much.",
+        "The lab report is due tomorrow."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "toefl-listening-01-q02",
+      "level": "B1",
+      "module": "exam",
+      "topic": "toefl-listening",
+      "exam": "toefl",
+      "skill": "listening",
+      "type": "listen",
+      "prompt": "Pilih tanggapan terbaik",
+      "audio": "Would you like to join our study group on Thursday?",
+      "options": [
+        "I studied on Thursday.",
+        "Sure, what time are you meeting?",
+        "The group is very large."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "toefl-listening-01-q03",
+      "level": "B1",
+      "module": "exam",
+      "topic": "toefl-listening",
+      "exam": "toefl",
+      "skill": "listening",
+      "type": "listen",
+      "prompt": "Pilih tanggapan terbaik",
+      "audio": "I missed the lecture yesterday. Could I borrow your notes?",
+      "options": [
+        "Of course, I'll email them to you tonight.",
+        "The lecture was in Room 3.",
+        "I didn't borrow any notes."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "toefl-listening-01-q04",
+      "level": "B1",
+      "module": "exam",
+      "topic": "toefl-listening",
+      "exam": "toefl",
+      "skill": "listening",
+      "type": "listen",
+      "prompt": "Pilih tanggapan terbaik",
+      "audio": "Have you finished the reading for Professor Lee's class?",
+      "options": [
+        "Professor Lee is very kind.",
+        "Not yet, I'm about halfway through.",
+        "I'll read the class tomorrow."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "toefl-listening-01-q05",
+      "level": "B1",
+      "module": "exam",
+      "topic": "toefl-listening",
+      "exam": "toefl",
+      "skill": "listening",
+      "type": "listen",
+      "prompt": "Pilih tanggapan terbaik",
+      "audio": "The printer in the library isn't working again.",
+      "options": [
+        "You could try the one in the computer lab.",
+        "I printed it yesterday.",
+        "The library opens at eight."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "toefl-listening-01-q06",
+      "level": "B1",
+      "module": "exam",
+      "topic": "toefl-listening",
+      "exam": "toefl",
+      "skill": "listening",
+      "type": "listen",
+      "prompt": "Pilih tanggapan terbaik",
+      "audio": "How long did it take you to write your essay?",
+      "options": [
+        "About three pages.",
+        "It took me most of the weekend.",
+        "I wrote it in English."
+      ],
+      "answer": 1
+    }
+  ]
+}

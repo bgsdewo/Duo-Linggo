@@ -1,0 +1,94 @@
+{
+  "kind": "practice",
+  "id": "toefl-listening-02",
+  "exam": "toefl",
+  "skill": "listening",
+  "level": "B2",
+  "order": 2,
+  "title": "Listen to an Announcement: Career Fair",
+  "titleId": "Dengar Pengumuman: Bursa Kerja",
+  "intro": "Mengikuti tipe pengumuman kampus. Fokus pada tujuan, perubahan, alasan, dan saran dari pembicara.",
+  "text": "Announcer: Good morning, everyone, and welcome to the first week of the semester. I'd like to share some important information about the Career Fair.\nAnnouncer: This year, the fair will take place on Wednesday the twentieth, in the Sports Hall rather than the Student Centre, because we're expecting more than eighty employers.\nAnnouncer: Doors open at ten a.m. and the fair finishes at four p.m. If you're a final-year student, you can enter at nine thirty, half an hour before everyone else.\nAnnouncer: We strongly recommend bringing several printed copies of your CV. If you'd like feedback on your CV before the fair, the Careers Office is offering free fifteen-minute review sessions all next week. You can book these through the student portal.\nAnnouncer: Finally, please remember that business casual clothing is recommended, as many employers will be conducting short interviews on the day. Good luck, everyone!",
+  "questions": [
+    {
+      "id": "toefl-listening-02-q01",
+      "level": "B2",
+      "module": "exam",
+      "topic": "toefl-listening",
+      "exam": "toefl",
+      "skill": "listening",
+      "type": "choice",
+      "prompt": "What is the announcement mainly about?",
+      "options": [
+        "A new sports competition",
+        "Details of an upcoming career fair",
+        "Changes to the student portal"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "toefl-listening-02-q02",
+      "level": "B2",
+      "module": "exam",
+      "topic": "toefl-listening",
+      "exam": "toefl",
+      "skill": "listening",
+      "type": "choice",
+      "prompt": "Why was the location changed?",
+      "options": [
+        "The Student Centre is being repaired.",
+        "More employers are expected this year.",
+        "The Sports Hall is closer to the station."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "toefl-listening-02-q03",
+      "level": "B2",
+      "module": "exam",
+      "topic": "toefl-listening",
+      "exam": "toefl",
+      "skill": "listening",
+      "type": "choice",
+      "prompt": "What advantage do final-year students have?",
+      "options": [
+        "They can enter 30 minutes early.",
+        "They get free printing.",
+        "They can skip the interviews."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "toefl-listening-02-q04",
+      "level": "B2",
+      "module": "exam",
+      "topic": "toefl-listening",
+      "exam": "toefl",
+      "skill": "listening",
+      "type": "choice",
+      "prompt": "How can students get feedback on their CV?",
+      "options": [
+        "By emailing an employer",
+        "By booking a session through the student portal",
+        "By visiting the Sports Hall at 9:30"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "toefl-listening-02-q05",
+      "level": "B2",
+      "module": "exam",
+      "topic": "toefl-listening",
+      "exam": "toefl",
+      "skill": "listening",
+      "type": "choice",
+      "prompt": "Why does the speaker recommend business casual clothing?",
+      "options": [
+        "It is a university rule.",
+        "Photos will be taken.",
+        "Some employers will hold short interviews."
+      ],
+      "answer": 2
+    }
+  ]
+}

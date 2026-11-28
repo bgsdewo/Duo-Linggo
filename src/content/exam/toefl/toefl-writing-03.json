@@ -1,0 +1,34 @@
+{
+  "kind": "writing",
+  "id": "toefl-writing-03",
+  "exam": "toefl",
+  "skill": "writing",
+  "level": "B2",
+  "order": 3,
+  "title": "Academic Discussion: Should Homework Be Banned?",
+  "titleId": "Diskusi Akademik: Haruskah PR Dihapus?",
+  "task": "Write for an Academic Discussion",
+  "intro": "Mengikuti tipe \"Write for an Academic Discussion\" (±10 menit, minimal 100 kata). Baca pertanyaan dosen dan dua tanggapan mahasiswa, lalu tulis kontribusimu sendiri: nyatakan pendapat, beri alasan/contoh, dan tambahkan ide baru — jangan hanya mengulang.",
+  "prompt": "Your professor is teaching a class on education. Write a post responding to the professor's question.\n\nIn your response, you should:\n• express and support your opinion\n• make a contribution to the discussion in your own words",
+  "context": "Professor Alvarez: Some schools have recently decided to stop giving homework to students under the age of 12. Supporters say children need more time to play and rest, while critics say homework builds discipline. Do you think primary schools should stop giving homework? Why or why not?\n\nKenji: I think homework should be stopped for young children. They already spend six or seven hours a day at school, and they need time for sports, hobbies and family.\n\nMaria: I disagree. A small amount of homework teaches children to manage their time and take responsibility. These are skills they will need later in life.",
+  "minWords": 100,
+  "minutes": 10,
+  "rubric": "toefl-writing",
+  "tips": [
+    "Kalimat pertama: posisi yang jelas.",
+    "Boleh merujuk teman: \"Although Maria makes a good point about…\".",
+    "Tambahkan ide baru (mis. jenis PR, peran orang tua) agar kontribusimu berbeda."
+  ],
+  "samples": [
+    {
+      "score": 3,
+      "text": "I agree with Kenji. Children are very tired after school and they need to play. Homework is very boring for children and they don't like it. If there is no homework, children will be more happy and they can play with friends. So primary school should stop homework.",
+      "comment": "Posisi jelas, tapi alasan hanya mengulang Kenji tanpa ide baru. Kosakata sederhana, ada kesalahan (more happy). Kurang dari 100 kata."
+    },
+    {
+      "score": 5,
+      "text": "While I understand Maria's point that homework can build responsibility, I believe that primary schools should replace traditional homework rather than simply giving more of it or banning it completely.\n\nThe problem with most homework for young children is not the idea itself but the type of task. Worksheets that repeat what was done in class often lead to frustration and arguments at home, especially when parents are too busy to help. However, short, creative activities, such as reading a book of their choice for twenty minutes or interviewing a grandparent about the past, can develop the same sense of responsibility that Maria mentions without taking away the free time that Kenji rightly values.\n\nIn my view, this kind of flexible, enjoyable task would keep children curious about learning while still giving them plenty of time to rest and play.",
+      "comment": "Posisi jelas dan menanggapi kedua mahasiswa, lalu menambahkan ide baru (mengganti jenis PR). Alasan dan contoh spesifik. Bahasa beragam dan akurat (rightly values, not the idea itself but…)."
+    }
+  ]
+}

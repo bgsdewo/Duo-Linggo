@@ -1,0 +1,70 @@
+{
+  "kind": "writing",
+  "id": "ielts-writing-01",
+  "exam": "ielts",
+  "skill": "writing",
+  "level": "B2",
+  "order": 1,
+  "title": "Task 1: Study Methods at a University",
+  "titleId": "Task 1: Metode Belajar Mahasiswa",
+  "task": "Task 1 (Academic)",
+  "intro": "Deskripsikan grafik dalam minimal 150 kata (±20 menit). Wajib ada overview (gambaran umum tren utama), bandingkan data penting, dan jangan memberi opini.",
+  "prompt": "The bar chart below shows the percentage of students at one university who regularly used four different study methods in 2015 and 2025.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+  "chart": {
+    "type": "bar",
+    "title": "Students regularly using each study method",
+    "unit": "%",
+    "labels": [
+      "Printed textbooks",
+      "Online videos",
+      "Library study groups",
+      "Mobile apps"
+    ],
+    "series": [
+      {
+        "name": "2015",
+        "values": [
+          72,
+          35,
+          40,
+          8
+        ]
+      },
+      {
+        "name": "2025",
+        "values": [
+          41,
+          78,
+          22,
+          55
+        ]
+      }
+    ]
+  },
+  "minWords": 150,
+  "minutes": 20,
+  "rubric": "ielts-writing",
+  "tips": [
+    "Paragraf 1: parafrase soal (jangan menyalin).",
+    "Paragraf 2: overview — dua tren terbesar tanpa angka detail.",
+    "Paragraf 3–4: kelompokkan data (yang naik vs yang turun) dengan angka.",
+    "Pakai variasi: rose / climbed / more than doubled; fell / declined / dropped by almost half."
+  ],
+  "samples": [
+    {
+      "score": 5,
+      "text": "The chart show the percentage of students who use four study methods in 2015 and 2025.\n\nIn 2015, 72% students used printed textbooks. Online videos was 35%. Library study groups was 40% and mobile apps was only 8%. In 2025 printed textbooks was 41%, online videos was 78%, library study groups was 22% and mobile apps was 55%.\n\nPrinted textbooks and library study groups is decrease. Online videos and mobile apps is increase very much. Mobile apps increase from 8% to 55% it is very big.\n\nIn conclusion, students today like technology more than books because technology is more easy and fast.",
+      "comment": "Hanya mendaftar angka satu per satu tanpa overview yang jelas. Kesalahan grammar sering (the chart show, videos was, is decrease). Kosakata berulang (was, increase). Kesimpulan berisi opini/alasan yang tidak ada di grafik — hal ini harus dihindari di Task 1. Jumlah kata juga kurang dari 150."
+    },
+    {
+      "score": 6.5,
+      "text": "The bar chart compares the proportion of students at a university who regularly used four study methods in 2015 and 2025.\n\nOverall, digital methods became much more popular over the period, while traditional methods such as textbooks and study groups became less common.\n\nIn 2015, printed textbooks were the most popular method, used by 72% of students. However, this figure fell to 41% in 2025. Similarly, the percentage of students who studied in library groups decreased from 40% to 22%.\n\nOn the other hand, online videos saw a big increase. In 2015 only 35% of students used them, but by 2025 this had risen to 78%, making them the most common method of all. Mobile apps showed the most dramatic change, growing from just 8% to 55%, which means that more than half of the students were using apps to study by the end of the period.\n\nIn summary, students in 2025 relied much more on technology for studying than students ten years earlier.",
+      "comment": "Ada overview yang jelas dan data dikelompokkan dengan logis (turun vs naik). Grammar cukup akurat dengan beberapa struktur kompleks (had risen, making them…). Kosakata memadai tapi agak umum (\"big increase\"). Untuk naik ke 7+: perbanyak variasi kata dan perbandingan yang lebih tajam antar kategori."
+    },
+    {
+      "score": 8,
+      "text": "The bar chart illustrates how frequently students at a particular university relied on four study methods in 2015 and a decade later, in 2025.\n\nOverall, there was a marked shift from traditional to digital forms of study. While printed textbooks and library study groups both lost popularity, online videos and mobile apps gained ground considerably, with videos overtaking textbooks as the most widely used method.\n\nIn 2015, printed textbooks were by far the dominant resource, used regularly by almost three quarters of students (72%). Library study groups and online videos were considerably less common, at 40% and 35% respectively, whereas mobile apps were used by a mere 8%.\n\nBy 2025, the picture had changed substantially. The share of students using online videos had more than doubled to 78%, and the figure for mobile apps had risen almost sevenfold to 55%. In contrast, textbook use had dropped to 41%, and the proportion attending library study groups had nearly halved, falling to 22%, the lowest figure of the four methods in that year.",
+      "comment": "Overview kuat dan menyorot perubahan peringkat. Perbandingan presisi dan bervariasi (more than doubled, almost sevenfold, nearly halved). Struktur kompleks dipakai alami dan akurat. Tidak ada opini — sesuai tuntutan Task 1."
+    }
+  ]
+}

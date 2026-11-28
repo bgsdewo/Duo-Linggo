@@ -1,0 +1,44 @@
+{
+  "kind": "speaking",
+  "id": "ielts-speaking-02",
+  "exam": "ielts",
+  "skill": "speaking",
+  "level": "B2",
+  "order": 2,
+  "title": "Part 2: A Skill You Learned",
+  "titleId": "Part 2: Keterampilan yang Kamu Pelajari",
+  "task": "Part 2 (Cue card)",
+  "intro": "Kamu punya 1 menit untuk menyiapkan catatan, lalu bicara 1–2 menit tanpa berhenti. Usahakan membahas semua poin di kartu.",
+  "cueCard": {
+    "topic": "Describe a skill you learned that was difficult at first.",
+    "points": [
+      "what the skill is",
+      "when and how you learned it",
+      "why it was difficult",
+      "and explain how you feel about this skill now"
+    ]
+  },
+  "questions": [
+    "Describe a skill you learned that was difficult at first. You should say what the skill is, when and how you learned it, why it was difficult, and explain how you feel about this skill now."
+  ],
+  "prepSeconds": 60,
+  "answerSeconds": 120,
+  "rubric": "ielts-speaking",
+  "tips": [
+    "Saat persiapan, tulis 3–4 kata kunci per poin, bukan kalimat lengkap.",
+    "Gunakan past tense untuk cerita, present untuk perasaan sekarang.",
+    "Kalau waktu masih ada, tambahkan detail: perasaan, orang yang membantu, momen berhasil."
+  ],
+  "samples": [
+    {
+      "score": 6,
+      "text": "I want to talk about swimming. I learned swimming when I was twelve years old. My father taught me in a swimming pool near my house every Sunday. It was difficult because I was afraid of the water. When I put my face in the water, I can't breathe and I feel panic. Also my legs were not strong, so I always sink. But my father was patient and he said practice, practice. After about three months I can swim across the pool. Now I feel very happy and proud because swimming is a useful skill. Sometimes I go swimming with my friends on the weekend and it is good for my health. I think everyone should learn swimming because it can save your life.",
+      "comment": "Semua poin kartu dijawab dan cerita runtut. Kesalahan tense sering (I can't breathe, I always sink, I can swim — seharusnya past). Kosakata sederhana. Kelancaran cukup untuk 6."
+    },
+    {
+      "score": 8,
+      "text": "I'd like to talk about learning to drive a car with a manual gearbox, which I did about two years ago, just after I turned eighteen. My uncle, who's incredibly patient, offered to teach me, so every Saturday morning we'd head to an empty car park on the edge of town.\n\nThe tricky part was coordinating everything at once. You have to ease off the clutch while pressing the accelerator, and if you get the timing wrong, the engine just stalls. I must have stalled that car a hundred times in the first week, and every time a queue of cars built up behind me at a traffic light, I wanted the ground to swallow me up.\n\nWhat eventually made it click was my uncle's advice to stop thinking about my feet and listen to the engine instead. Once I started doing that, it gradually became second nature.\n\nThese days I barely think about it, and I'm actually quite proud of it, because it taught me that feeling clumsy at the beginning is just part of learning anything new.",
+      "comment": "Bercerita dengan lancar dan runtut; semua poin dijawab dengan detail hidup. Ragam tata bahasa (we'd head, I must have stalled, What eventually made it click was…). Idiom tepat (wanted the ground to swallow me up, second nature). Refleksi di akhir memperkuat poin terakhir."
+    }
+  ]
+}

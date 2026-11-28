@@ -1,0 +1,95 @@
+{
+  "kind": "practice",
+  "id": "toefl-reading-02",
+  "exam": "toefl",
+  "skill": "reading",
+  "level": "B1",
+  "order": 2,
+  "title": "Read in Daily Life: Library Notice",
+  "titleId": "Bacaan Sehari-hari: Pengumuman Perpustakaan",
+  "intro": "Mengikuti tipe \"Read in Daily Life\": teks pendek kehidupan kampus (pengumuman, email, jadwal). Cari informasi spesifik dengan cepat.",
+  "text": "Library Notice: Changes to Opening Hours\n\nFrom Monday, 3 March, the Main Library will open at 7:30 a.m. instead of 8:00 a.m. on weekdays to give students more time to study before classes. Closing time will remain 10:00 p.m.\n\nPlease note that the Silent Study Room on the third floor will be closed for repairs from 3 to 14 March. During this period, students may use Rooms 204 and 205, which can be booked online for up to two hours per day.\n\nWeekend hours (9:00 a.m. – 6:00 p.m.) are not changing. If you have questions, please speak to staff at the Information Desk on the ground floor.",
+  "questions": [
+    {
+      "id": "toefl-reading-02-q01",
+      "level": "B1",
+      "module": "exam",
+      "topic": "toefl-reading",
+      "exam": "toefl",
+      "skill": "reading",
+      "type": "choice",
+      "prompt": "What is the main purpose of the notice?",
+      "options": [
+        "To announce new library rules for borrowing books",
+        "To inform students about changes to library hours and rooms",
+        "To advertise a new study room"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "toefl-reading-02-q02",
+      "level": "B1",
+      "module": "exam",
+      "topic": "toefl-reading",
+      "exam": "toefl",
+      "skill": "reading",
+      "type": "choice",
+      "prompt": "What time will the library open on weekdays from 3 March?",
+      "options": [
+        "7:30 a.m.",
+        "8:00 a.m.",
+        "9:00 a.m."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "toefl-reading-02-q03",
+      "level": "B1",
+      "module": "exam",
+      "topic": "toefl-reading",
+      "exam": "toefl",
+      "skill": "reading",
+      "type": "choice",
+      "prompt": "Why is the Silent Study Room closing?",
+      "options": [
+        "It is too crowded.",
+        "It needs repairs.",
+        "It is being moved to the ground floor."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "toefl-reading-02-q04",
+      "level": "B1",
+      "module": "exam",
+      "topic": "toefl-reading",
+      "exam": "toefl",
+      "skill": "reading",
+      "type": "choice",
+      "prompt": "What can students do while the room is closed?",
+      "options": [
+        "Study at the Information Desk",
+        "Book Rooms 204 or 205 online",
+        "Use the library on weekends only"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "toefl-reading-02-q05",
+      "level": "B1",
+      "module": "exam",
+      "topic": "toefl-reading",
+      "exam": "toefl",
+      "skill": "reading",
+      "type": "choice",
+      "prompt": "What is true about weekend hours?",
+      "options": [
+        "They will be longer.",
+        "They will stay the same.",
+        "The library will be closed."
+      ],
+      "answer": 1,
+      "explanation": "\"Weekend hours… are not changing.\""
+    }
+  ]
+}

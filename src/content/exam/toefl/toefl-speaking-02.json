@@ -1,0 +1,40 @@
+{
+  "kind": "speaking",
+  "id": "toefl-speaking-02",
+  "exam": "toefl",
+  "skill": "speaking",
+  "level": "B1",
+  "order": 2,
+  "title": "Take an Interview: Study Habits",
+  "titleId": "Wawancara: Kebiasaan Belajar",
+  "task": "Take an Interview",
+  "intro": "Mengikuti tipe \"Take an Interview\": pewawancara menanyakan beberapa pertanyaan tentang satu topik. Jawab tiap pertanyaan langsung (±45 detik) dengan alasan dan contoh pribadi.",
+  "questions": [
+    "Thank you for joining this study about student life. First, can you tell me where you usually study and why?",
+    "Some students prefer to study with music, while others need complete silence. Which do you prefer, and why?",
+    "Tell me about a time when you had to study for an important test. How did you prepare?",
+    "Many universities now offer courses completely online. Would you prefer an online course or a traditional one? Explain your answer."
+  ],
+  "prepSeconds": 0,
+  "answerSeconds": 45,
+  "rubric": "toefl-speaking",
+  "tips": [
+    "Langsung jawab di kalimat pertama, baru beri alasan.",
+    "Satu contoh pribadi yang spesifik lebih kuat daripada banyak alasan umum.",
+    "Jika waktu habis di tengah kalimat, tidak apa-apa — selesaikan dengan singkat."
+  ],
+  "samples": [
+    {
+      "score": 3,
+      "question": "Some students prefer to study with music, while others need complete silence. Which do you prefer, and why?",
+      "text": "I prefer silence. Because when there is music, I cannot focus. I listen the song and I forget what I read. So I study in my room, it is quiet.",
+      "comment": "Menjawab langsung dengan satu alasan, tapi singkat dan ada kesalahan (listen the song). Kurang contoh yang berkembang."
+    },
+    {
+      "score": 5,
+      "question": "Some students prefer to study with music, while others need complete silence. Which do you prefer, and why?",
+      "text": "It actually depends on what I'm studying. When I'm reading something difficult, like a journal article, I need complete silence, because even quiet music pulls my attention away from the text. But for more routine tasks, like making flashcards or organising my notes, I like having instrumental music in the background. It keeps me relaxed and stops me from checking my phone. So I'd say silence for thinking, music for repetitive work.",
+      "comment": "Jawaban bernuansa dengan dua situasi yang dibandingkan dan contoh spesifik. Lancar, kosakata tepat (pulls my attention away, routine tasks), dan diakhiri ringkasan yang rapi."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "toefl-speaking",
+  "exam": "toefl",
+  "skill": "speaking",
+  "overall": "toefl-holistic",
+  "criteria": [
+    {
+      "key": "overall",
+      "name": "Overall response",
+      "nameId": "Penilaian keseluruhan (0–5)",
+      "levels": [
+        {
+          "score": 1,
+          "desc": "Jawaban sangat singkat atau tidak relevan; sulit dipahami."
+        },
+        {
+          "score": 2,
+          "desc": "Menjawab sebagian; banyak jeda; pelafalan dan tata bahasa sering mengganggu."
+        },
+        {
+          "score": 3,
+          "desc": "Menjawab pertanyaan dengan cukup jelas; pengembangan terbatas; ada jeda dan kesalahan yang terlihat."
+        },
+        {
+          "score": 4,
+          "desc": "Jawaban relevan dan cukup berkembang; umumnya lancar; kesalahan kecil tidak mengganggu."
+        },
+        {
+          "score": 5,
+          "desc": "Jawaban lengkap, runtut, dan lancar; contoh/alasan jelas; pelafalan dan tata bahasa terkendali sangat baik."
+        }
+      ]
+    }
+  ]
+}

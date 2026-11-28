@@ -7,8 +7,10 @@ import { Button } from '../../components/Button';
 import { TopBar } from '../../components/TopBar';
 import type { ExamSet } from '../../content/schema';
 import { correctAnswerText } from '../../lib/answer';
-import { getExamSet } from '../../lib/content';
-import { estimateBand, formatBand } from '../../lib/ielts';
+import { getExamItem } from '../../lib/content';
+import { estimateScore, formatScore } from '../../lib/examScore';
+import { SpeakingTaskPage } from './SpeakingTaskPage';
+import { WritingTaskPage } from './WritingTaskPage';
 import { speakScript, stopSpeaking, ttsSupported } from '../../lib/speech';
 import { Confetti } from '../../components/Confetti';
 import { sfx } from '../../lib/sound';
@@ -64,17 +66,17 @@ function AudioPlayer({ script }: { script: string }) {
 
 function ResultView({ set, result, onAgain }: { set: ExamSet; result: QuizResult; onAgain: () => void }) {
   const nav = useNavigate();
-  const band = estimateBand(set.skill, result.firstTryCorrect, result.total);
+  const band = estimateScore(set.exam, set.skill, result.firstTryCorrect, result.total);
   const [showText, setShowText] = useState(false);
   const ok = new Map(result.outcomes.map((o) => [o.id, o.correct]));
   return (
     <div className="mx-auto max-w-md">
       <TopBar title={t.examPrep.resultTitle} />
       <main className="px-4 pb-10 pt-6">
-        {band >= 6.5 && <Confetti />}
+        {(set.exam === 'ielts' ? band >= 6.5 : band >= 4.5) && <Confetti />}
         <div className="animate-bounce-in mb-5 rounded-2xl border-2 border-audio/40 bg-[#E7F5FF] p-5 text-center">
-          <div className="text-sm font-black uppercase text-audio">{t.examPrep.band}</div>
-          <div className="text-5xl font-black text-[#1561A8]">{formatBand(band)}</div>
+          <div className="text-sm font-black uppercase text-audio">{t.examPrep.scoreLabel[set.exam]}</div>
+          <div className="text-5xl font-black text-[#1561A8]">{formatScore(set.exam, band)}</div>
           <div className="mt-1 font-bold text-muted">{t.examPrep.correct(result.firstTryCorrect, result.total)}</div>
         </div>
         <h2 className="mb-2 font-black">{t.examPrep.review}</h2>
@@ -90,10 +92,12 @@ function ResultView({ set, result, onAgain }: { set: ExamSet; result: QuizResult
             </li>
           ))}
         </ol>
-        <Button variant="outline" block className="mb-3 flex items-center justify-center gap-2" onClick={() => setShowText(!showText)}>
-          {set.skill === 'listening' ? <Headphones size={20} /> : null}
-          {set.skill === 'listening' ? t.examPrep.transcript : t.examPrep.passage}
-        </Button>
+        {set.text && (
+          <Button variant="outline" block className="mb-3 flex items-center justify-center gap-2" onClick={() => setShowText(!showText)}>
+            {set.skill === 'listening' ? <Headphones size={20} /> : null}
+            {set.skill === 'listening' ? t.examPrep.transcript : t.examPrep.passage}
+          </Button>
+        )}
         {showText && <div className="mb-5 whitespace-pre-line rounded-2xl border-2 border-line bg-white p-4 text-[15px] font-semibold leading-relaxed">{set.text}</div>}
         <div className="flex flex-col gap-3">
           <Button block onClick={() => nav('/exam-prep', { replace: true })}>{t.examPrep.back}</Button>
@@ -104,16 +108,22 @@ function ResultView({ set, result, onAgain }: { set: ExamSet; result: QuizResult
   );
 }
 
-export function ExamSetPage() {
+/** Route /exam-prep/:setId → practice set, writing task or speaking task. */
+export function ExamItemPage() {
   const { setId = '' } = useParams();
+  const item = getExamItem(setId);
+  if (!item) return <Navigate to="/exam-prep" replace />;
+  if (item.kind === 'writing') return <WritingTaskPage key={item.id} task={item} />;
+  if (item.kind === 'speaking') return <SpeakingTaskPage key={item.id} task={item} />;
+  return <ExamSetPage key={item.id} set={item} />;
+}
+
+function ExamSetPage({ set }: { set: ExamSet }) {
   const nav = useNavigate();
-  const set = getExamSet(setId);
   const recordExamPrep = useProgress((s) => s.recordExamPrep);
   const [phase, setPhase] = useState<'intro' | 'quiz' | 'result'>('intro');
   const [result, setResult] = useState<QuizResult | null>(null);
   const [attempt, setAttempt] = useState(0);
-
-  if (!set) return <Navigate to="/exam-prep" replace />;
 
   if (phase === 'quiz')
     return (
@@ -122,7 +132,7 @@ export function ExamSetPage() {
         questions={set.questions}
         requeue={false}
         header={(d, n) => `${d}/${n}`}
-        context={set.skill === 'reading' ? <Passage text={set.text} /> : <AudioPlayer script={set.text} />}
+        context={!set.text ? undefined : set.skill === 'listening' ? <AudioPlayer script={set.text} /> : <Passage text={set.text} />}
         onQuit={() => { stopSpeaking(); setPhase('intro'); }}
         onFinish={(r) => {
           stopSpeaking();
@@ -140,7 +150,7 @@ export function ExamSetPage() {
   const Icon = set.skill === 'listening' ? Headphones : null;
   return (
     <div className="mx-auto flex min-h-full max-w-md flex-col">
-      <TopBar title={`IELTS ${t.examPrep.skill[set.skill]}`} />
+      <TopBar title={`${set.exam.toUpperCase()} ${t.examPrep.skill[set.skill]}`} />
       <main className="flex flex-1 flex-col gap-4 px-5 pb-10 pt-6">
         <div className="text-sm font-black uppercase text-audio">{set.level} · {t.examPrep.questions(set.questions.length)}</div>
         <h2 className="text-2xl font-black leading-tight">{set.title}</h2>
