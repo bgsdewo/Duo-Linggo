@@ -1,0 +1,41 @@
+{
+  "kind": "speaking",
+  "id": "ielts-speaking-04",
+  "exam": "ielts",
+  "skill": "speaking",
+  "level": "B1",
+  "order": 4,
+  "title": "Part 1: Technology & Free Time",
+  "titleId": "Part 1: Teknologi & Waktu Luang",
+  "task": "Part 1",
+  "intro": "Pertanyaan sehari-hari tentang teknologi dan waktu luang. Jawab 2–4 kalimat: jawaban langsung, alasan, dan contoh singkat dari hidupmu.",
+  "questions": [
+    "How much time do you spend on your phone every day?",
+    "What apps do you use most often? Why?",
+    "What do you usually do in your free time?",
+    "Did you have more free time when you were a child?",
+    "Would you like to learn a new hobby in the future?"
+  ],
+  "prepSeconds": 0,
+  "answerSeconds": 30,
+  "rubric": "ielts-speaking",
+  "tips": [
+    "Pakai frekuensi dan perkiraan: \"probably around four hours, to be honest\".",
+    "Bandingkan masa lalu & sekarang dengan used to: \"I used to play outside a lot\".",
+    "Untuk pertanyaan masa depan: \"I'd love to…\", \"I've always wanted to…\"."
+  ],
+  "samples": [
+    {
+      "score": 6,
+      "question": "How much time do you spend on your phone every day?",
+      "text": "I think I use my phone maybe five hours every day. I use it for study and also for social media. Sometimes it is too much, so I want to reduce it.",
+      "comment": "Menjawab langsung dengan alasan. Bahasa cukup akurat tapi sederhana (use it for study, too much). Ide berkembang sedikit."
+    },
+    {
+      "score": 8,
+      "question": "How much time do you spend on your phone every day?",
+      "text": "Honestly, probably more than I'd like to admit, around five hours on a typical day. A fair amount of that is genuinely useful, like checking lecture notes or messaging my study group, but I do lose track of time scrolling through social media. I've actually started using a screen-time limit to keep it under control.",
+      "comment": "Lancar dan alami (more than I'd like to admit, lose track of time). Membedakan penggunaan berguna vs tidak, lalu menambah detail pribadi (screen-time limit). Struktur beragam dan akurat."
+    }
+  ]
+}

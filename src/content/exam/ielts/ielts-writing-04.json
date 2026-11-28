@@ -1,0 +1,39 @@
+{
+  "kind": "writing",
+  "id": "ielts-writing-04",
+  "exam": "ielts",
+  "skill": "writing",
+  "level": "B2",
+  "order": 4,
+  "title": "Task 2: Traffic Congestion (Problem–Solution)",
+  "titleId": "Task 2: Kemacetan Lalu Lintas",
+  "task": "Task 2",
+  "intro": "Tipe esai masalah–solusi: bahas PENYEBAB dan SOLUSI, keduanya wajib. Minimal 250 kata (±40 menit). Struktur aman: pendahuluan, paragraf penyebab, paragraf solusi, kesimpulan.",
+  "prompt": "In many cities around the world, traffic congestion is becoming a serious problem.\n\nWhat are the main causes of this problem, and what measures could be taken to solve it?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+  "minWords": 250,
+  "minutes": 40,
+  "rubric": "ielts-writing",
+  "tips": [
+    "Pendahuluan: parafrase masalah + sebut bahwa esai membahas penyebab dan solusi.",
+    "Hubungkan solusi dengan penyebab yang kamu sebut (koherensi kuat).",
+    "Beri contoh nyata (mis. MRT Jakarta, congestion charge London).",
+    "Hindari daftar panjang; 2 penyebab + 2 solusi yang dikembangkan lebih baik."
+  ],
+  "samples": [
+    {
+      "score": 5,
+      "text": "Traffic jam is a big problem in many city in the world, for example in Jakarta. In this essay I will explain the causes and the solutions.\n\nThe first cause is too many cars. Many people buy car because they think car is comfortable. Also motorbike is very many. The second cause is the road is small and not enough.\n\nThe solution is government must make more public transport like bus and train. Also people must use bicycle because it is healthy. Government also can make the road more big.\n\nIn conclusion, traffic jam is caused by many car and small road. The government and people must work together to solve this problem.",
+      "comment": "Penyebab dan solusi disebut, tapi ide tidak dikembangkan dan contoh minim. Kesalahan grammar dan kosakata sering (many city, motorbike is very many, more big). Kurang dari 250 kata sehingga Task Response turun."
+    },
+    {
+      "score": 6.5,
+      "text": "Traffic congestion has become a major issue in many large cities, causing long journey times and air pollution. This essay will discuss the main reasons for this problem and suggest some possible solutions.\n\nOne of the main causes of congestion is the rapid increase in private vehicles. As people's incomes rise, more families can afford cars and motorbikes, which they see as more convenient and comfortable than public transport. Another important cause is poor urban planning. In many cities, homes are far away from offices and schools, so millions of people have to travel long distances at the same time every morning and evening. As a result, the roads become overcrowded during rush hour, even if they are almost empty at other times of the day.\n\nThere are several measures that could help to solve this problem. Firstly, governments should invest in fast and reliable public transport. For example, since the MRT opened in Jakarta, many commuters have started to leave their cars at home. Secondly, authorities could make driving more expensive in city centres, for instance by introducing a congestion charge, as London has done. This would encourage people to share cars, use public transport or travel at different times of the day. Finally, companies could allow employees to work from home on some days, which would reduce the number of people travelling during rush hour.\n\nIn conclusion, traffic congestion is mainly caused by the growing number of private vehicles and by poor planning. However, better public transport, road charges and flexible working could significantly reduce the problem.",
+      "comment": "Penyebab dan solusi dibahas dengan contoh nyata (MRT Jakarta, London). Struktur jelas dan penghubung tepat, walau agak mekanis (Firstly, Secondly, Finally). Grammar baik dengan beberapa kalimat kompleks. Untuk 7+: kaitkan solusi lebih eksplisit dengan penyebab dan perdalam analisis."
+    },
+    {
+      "score": 8,
+      "text": "Gridlocked roads have become an almost permanent feature of life in many fast-growing cities, costing commuters hours each day and contributing heavily to air pollution. In my view, the problem stems largely from rising car ownership and urban sprawl, and it can only be tackled through a combination of better public transport and policies that make private driving less attractive.\n\nThe most obvious cause is the sheer number of private vehicles. As incomes rise, cars and motorbikes become affordable status symbols, and where public transport is unreliable, owning one is often the only practical option. This is compounded by urban sprawl: when housing is pushed to the edges of a city while jobs remain concentrated in the centre, millions of people are forced into the same long journeys at the same times of day.\n\nAddressing these causes requires action on several fronts. First and foremost, people will only give up their cars if the alternative is genuinely faster and more comfortable, which means sustained investment in mass rapid transit, as cities such as Singapore and, more recently, Jakarta have shown. At the same time, measures like congestion charging, which London introduced in 2003, can discourage unnecessary car journeys while raising revenue to fund public transport. In the longer term, planners should encourage mixed-use neighbourhoods in which homes, workplaces and services are located closer together, reducing the need to travel in the first place.\n\nIn conclusion, congestion is the result of both individual choices and structural factors. Only by improving the alternatives while gradually reshaping how cities are planned can authorities hope to keep traffic moving.",
+      "comment": "Posisi jelas sejak awal; setiap solusi terhubung langsung dengan penyebab (mobil → transportasi massal & charging; sprawl → mixed-use). Kohesi alami (This is compounded by, At the same time, In the longer term). Kosakata presisi (gridlocked, urban sprawl, mixed-use). Grammar beragam dan nyaris tanpa kesalahan."
+    }
+  ]
+}

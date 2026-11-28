@@ -6,12 +6,16 @@ const COLORS = ['#1C7ED6', '#F08C00', '#2F9E44', '#AE3EC9'];
 export function ChartView({ chart }: { chart: Chart }) {
   const W = 340, H = 220, padL = 34, padB = 46, padT = 10;
   const max = Math.max(...chart.series.flatMap((s) => s.values));
-  const top = Math.ceil(max / 20) * 20 || 10;
+  // "nice" axis: 4 steps of 1/2/2.5/5 × 10^n covering the max
+  const raw = max / 4;
+  const mag = Math.pow(10, Math.floor(Math.log10(raw || 1)));
+  const step = [1, 2, 2.5, 5, 10].map((m) => m * mag).find((st) => st * 4 >= max) ?? 10 * mag;
+  const top = step * 4 || 10;
   const plotW = W - padL - 8, plotH = H - padB - padT;
   const y = (v: number) => padT + plotH - (v / top) * plotH;
   const groupW = plotW / chart.labels.length;
   const barW = Math.min(22, (groupW - 10) / chart.series.length);
-  const ticks = Array.from({ length: 5 }, (_, i) => (top / 4) * i);
+  const ticks = Array.from({ length: 5 }, (_, i) => +(step * i).toFixed(2));
   return (
     <figure className="rounded-2xl border-2 border-line bg-white p-3">
       <figcaption className="mb-1 text-center text-sm font-black">{chart.title}{chart.unit ? ` (${chart.unit})` : ''}</figcaption>
@@ -49,8 +53,16 @@ export function ChartView({ chart }: { chart: Chart }) {
         })}
         {chart.type === 'line' &&
           chart.series.map((s, si) => (
-            <polyline key={s.name} fill="none" stroke={COLORS[si]} strokeWidth="3"
-              points={s.values.map((v, i) => `${padL + i * groupW + groupW / 2},${y(v)}`).join(' ')} />
+            <g key={s.name}>
+              <polyline fill="none" stroke={COLORS[si]} strokeWidth="3" strokeLinejoin="round"
+                points={s.values.map((v, i) => `${padL + i * groupW + groupW / 2},${y(v)}`).join(' ')} />
+              {s.values.map((v, i) => (
+                <circle key={i} cx={padL + i * groupW + groupW / 2} cy={y(v)} r="3.5" fill="#fff" stroke={COLORS[si]} strokeWidth="2" />
+              ))}
+              <text x={padL + (s.values.length - 1) * groupW + groupW / 2} y={y(s.values[s.values.length - 1]) - 7} fontSize="9" textAnchor="middle" fill={COLORS[si]} fontWeight="800">
+                {s.values[s.values.length - 1]}
+              </text>
+            </g>
           ))}
       </svg>
       <div className="mt-1 flex flex-wrap justify-center gap-3 text-xs font-bold">

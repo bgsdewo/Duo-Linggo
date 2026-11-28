@@ -1,0 +1,87 @@
+{
+  "kind": "writing",
+  "id": "ielts-writing-03",
+  "exam": "ielts",
+  "skill": "writing",
+  "level": "B2",
+  "order": 3,
+  "title": "Task 1: Teenagers' Time Online",
+  "titleId": "Task 1: Waktu Online Remaja",
+  "task": "Task 1 (Academic)",
+  "intro": "Grafik garis menunjukkan perubahan dari waktu ke waktu. Minimal 150 kata (±20 menit). Fokus pada tren (naik/turun/stabil), titik awal dan akhir, serta perbandingan antar negara. Jangan memberi opini.",
+  "prompt": "The line graph below shows the average number of hours per day that teenagers spent online in three countries between 2010 and 2025.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+  "chart": {
+    "type": "line",
+    "title": "Average hours online per day (teenagers)",
+    "unit": "hours",
+    "labels": [
+      "2010",
+      "2013",
+      "2016",
+      "2019",
+      "2022",
+      "2025"
+    ],
+    "series": [
+      {
+        "name": "UK",
+        "values": [
+          2.1,
+          2.8,
+          3.5,
+          4.2,
+          5.0,
+          5.3
+        ]
+      },
+      {
+        "name": "Japan",
+        "values": [
+          1.5,
+          1.9,
+          2.6,
+          3.4,
+          4.1,
+          4.4
+        ]
+      },
+      {
+        "name": "Indonesia",
+        "values": [
+          1.0,
+          1.8,
+          3.0,
+          4.5,
+          5.6,
+          6.2
+        ]
+      }
+    ]
+  },
+  "minWords": 150,
+  "minutes": 20,
+  "rubric": "ielts-writing",
+  "tips": [
+    "Overview: semua negara naik; satu negara menyalip yang lain — sebutkan tanpa angka detail.",
+    "Kosakata tren: rose steadily, climbed sharply, overtook, reached a peak of, more than sixfold.",
+    "Kelompokkan: mulai dari titik awal (2010), lalu perubahan, lalu titik akhir (2025).",
+    "Gunakan \"approximately / just over / just under\" untuk angka desimal."
+  ],
+  "samples": [
+    {
+      "score": 5,
+      "text": "The graph show how many hours teenagers spend online in UK, Japan and Indonesia from 2010 to 2025.\n\nIn 2010 UK was 2.1 hours, Japan was 1.5 and Indonesia was 1.0. After that all countries go up. In 2016 UK was 3.5, Japan 2.6 and Indonesia 3.0. In 2025 UK was 5.3, Japan 4.4 and Indonesia 6.2.\n\nIndonesia increase very fast and in the end it is the highest. Japan is always the lowest except 2010.\n\nIn conclusion, teenagers use internet more and more because smartphones are cheap now.",
+      "comment": "Hanya membacakan angka per tahun, tanpa overview yang jelas. Ada kesalahan fakta (Japan bukan \"always the lowest\" — 2010 Indonesia terendah) dan grammar (the graph show, go up untuk masa lalu). Opini tentang smartphone tidak boleh di Task 1. Kurang dari 150 kata."
+    },
+    {
+      "score": 6.5,
+      "text": "The line graph compares the average amount of time that teenagers in the UK, Japan and Indonesia spent online each day between 2010 and 2025.\n\nOverall, the time spent online increased in all three countries throughout the period. Indonesia showed the most dramatic growth and had the highest figure by the end, while Japan remained lower than the other two for most of the period.\n\nIn 2010, British teenagers spent the most time online, at 2.1 hours a day, compared with 1.5 hours in Japan and only 1 hour in Indonesia. Over the next decade, the figures for all three countries rose steadily, although the increase in Japan was slower than in the other two. However, Indonesia grew much faster, and it overtook the UK in 2019 with 4.5 hours.\n\nBy 2025, Indonesian teenagers were online for 6.2 hours a day, which is more than six times the figure in 2010. The UK reached 5.3 hours, while Japan ended the period with 4.4 hours.",
+      "comment": "Overview jelas (semua naik; Indonesia tumbuh paling cepat dan menyalip). Data dikelompokkan logis dengan perbandingan. Grammar akurat dengan beberapa struktur kompleks. Untuk 7+: variasikan kosakata tren dan perbandingan (overtook, sixfold sudah baik, tambah lagi), serta kurangi daftar angka berurutan."
+    },
+    {
+      "score": 8,
+      "text": "The line graph illustrates how many hours per day teenagers in the UK, Japan and Indonesia spent online, on average, over a fifteen-year period from 2010 to 2025.\n\nOverall, online time rose considerably in all three countries. The most striking trend was in Indonesia, which went from having the lowest figure to the highest, while Japanese teenagers consistently spent less time online than their British counterparts.\n\nAt the start of the period, the UK led with just over two hours a day, followed by Japan at 1.5 hours, whereas Indonesian teenagers were online for only an hour. The British figure then climbed steadily, reaching 4.2 hours in 2019, and Japan followed a similar but lower trajectory.\n\nIndonesia, by contrast, experienced explosive growth. Its figure tripled to three hours by 2016, overtook the UK three years later, and continued to rise to 6.2 hours in 2025, a more than sixfold increase over the period. By that point, British and Japanese teenagers were spending 5.3 and 4.4 hours online respectively, with growth in both countries having slowed in the final three years.",
+      "comment": "Overview tajam (pergantian peringkat Indonesia). Kosakata tren bervariasi dan presisi (climbed steadily, similar but lower trajectory, explosive growth, more than sixfold). Detail yang dipilih relevan, termasuk perlambatan di akhir. Struktur kompleks alami dan akurat."
+    }
+  ]
+}

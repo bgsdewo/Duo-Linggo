@@ -1,0 +1,154 @@
+{
+  "kind": "practice",
+  "id": "ielts-reading-04",
+  "exam": "ielts",
+  "skill": "reading",
+  "level": "B2",
+  "order": 4,
+  "title": "Why Sleep Matters for Learning",
+  "titleId": "Pentingnya Tidur untuk Belajar",
+  "intro": "Mirip IELTS Academic Reading. Tipe baru: YES/NO/NOT GIVEN menanyakan PENDAPAT PENULIS (bukan fakta), dan ringkasan isian (summary completion) dengan kata persis dari teks.",
+  "text": "Why Sleep Matters for Learning\n\nFor many students, sleep is the first thing to be sacrificed during exam periods. Late-night revision sessions are often seen as a sign of commitment. Yet a growing body of research suggests that this strategy may be counterproductive, because sleep plays a crucial role in turning new information into long-term memories.\n\nDuring the day, new information is stored temporarily in a part of the brain called the hippocampus. While we sleep, particularly during deep, slow-wave sleep, this information appears to be replayed and gradually transferred to the cortex, where it can be stored more permanently. This process is known as memory consolidation.\n\nIn one well-known experiment, participants learned a list of word pairs in the evening. Half of them then slept normally, while the other half stayed awake all night. When both groups were tested two days later, after the sleep-deprived group had been allowed to recover, those who had slept immediately after learning remembered significantly more. The lost night, it seems, could not simply be made up later.\n\nSleep also influences our ability to learn new things the next day. Studies show that a single night without sleep can reduce the hippocampus's capacity to take in new information by around forty percent. In other words, a tired brain is like a full inbox that cannot accept new messages.\n\nIn my view, schools and universities have been too slow to respond to this evidence. Early morning lectures and exam timetables that encourage all-night studying work against the way the brain actually learns. Students, for their part, would be wise to treat sleep not as wasted time, but as an essential part of their revision.",
+  "questions": [
+    {
+      "id": "ielts-reading-04-q01",
+      "level": "B2",
+      "module": "exam",
+      "topic": "ielts-reading",
+      "exam": "ielts",
+      "skill": "reading",
+      "type": "choice",
+      "prompt": "What is the writer's main point in the first paragraph?",
+      "options": [
+        "Students should revise more at night.",
+        "Giving up sleep to study may not be effective.",
+        "Exams cause students to sleep badly."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "ielts-reading-04-q02",
+      "level": "B2",
+      "module": "exam",
+      "topic": "ielts-reading",
+      "exam": "ielts",
+      "skill": "reading",
+      "type": "choice",
+      "prompt": "In the experiment, the group that slept after learning…",
+      "options": [
+        "remembered more words.",
+        "recovered more quickly.",
+        "learned the words faster."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ielts-reading-04-q03",
+      "level": "B2",
+      "module": "exam",
+      "topic": "ielts-reading",
+      "exam": "ielts",
+      "skill": "reading",
+      "type": "choice",
+      "prompt": "YES / NO / NOT GIVEN: A night of lost sleep can easily be made up for later.",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ],
+      "answer": 1,
+      "explanation": "\"The lost night … could not simply be made up later.\""
+    },
+    {
+      "id": "ielts-reading-04-q04",
+      "level": "B2",
+      "module": "exam",
+      "topic": "ielts-reading",
+      "exam": "ielts",
+      "skill": "reading",
+      "type": "choice",
+      "prompt": "YES / NO / NOT GIVEN: Schools and universities have reacted quickly to research on sleep.",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ],
+      "answer": 1,
+      "explanation": "Penulis: \"too slow to respond\"."
+    },
+    {
+      "id": "ielts-reading-04-q05",
+      "level": "B2",
+      "module": "exam",
+      "topic": "ielts-reading",
+      "exam": "ielts",
+      "skill": "reading",
+      "type": "choice",
+      "prompt": "YES / NO / NOT GIVEN: Students who sleep more always get higher grades.",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ],
+      "answer": 2,
+      "explanation": "Nilai/grades tidak dibahas secara langsung."
+    },
+    {
+      "id": "ielts-reading-04-q06",
+      "level": "B2",
+      "module": "exam",
+      "topic": "ielts-reading",
+      "exam": "ielts",
+      "skill": "reading",
+      "type": "fill",
+      "prompt": "Ringkasan: New information is first stored in the ___. (satu kata)",
+      "answer": [
+        "hippocampus"
+      ],
+      "explanation": "\"stored temporarily in … the hippocampus\"."
+    },
+    {
+      "id": "ielts-reading-04-q07",
+      "level": "B2",
+      "module": "exam",
+      "topic": "ielts-reading",
+      "exam": "ielts",
+      "skill": "reading",
+      "type": "fill",
+      "prompt": "Ringkasan: During deep sleep it moves to the ___, where it is kept more permanently. (satu kata)",
+      "answer": [
+        "cortex"
+      ],
+      "explanation": "\"transferred to the cortex\"."
+    },
+    {
+      "id": "ielts-reading-04-q08",
+      "level": "B2",
+      "module": "exam",
+      "topic": "ielts-reading",
+      "exam": "ielts",
+      "skill": "reading",
+      "type": "fill",
+      "prompt": "Ringkasan: This process is called memory ___. (satu kata)",
+      "answer": [
+        "consolidation"
+      ],
+      "explanation": "\"memory consolidation\"."
+    },
+    {
+      "id": "ielts-reading-04-q09",
+      "level": "B2",
+      "module": "exam",
+      "topic": "ielts-reading",
+      "exam": "ielts",
+      "skill": "reading",
+      "type": "fill",
+      "prompt": "Ringkasan: Missing one night of sleep can reduce the ability to take in new information by about ___ percent. (angka)",
+      "answer": [
+        "40",
+        "forty"
+      ],
+      "explanation": "\"by around forty percent\"."
+    }
+  ]
+}

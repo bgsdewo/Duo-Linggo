@@ -1,0 +1,44 @@
+{
+  "kind": "speaking",
+  "id": "ielts-speaking-05",
+  "exam": "ielts",
+  "skill": "speaking",
+  "level": "B2",
+  "order": 5,
+  "title": "Part 2: A Person Who Influenced You",
+  "titleId": "Part 2: Orang yang Memengaruhimu",
+  "task": "Part 2 (Cue card)",
+  "intro": "1 menit persiapan, lalu bicara 1–2 menit. Ceritakan orang yang nyata dan spesifik; detail kecil (kebiasaan, ucapan, momen) membuat jawaban hidup.",
+  "cueCard": {
+    "topic": "Describe a person who has had an important influence on you.",
+    "points": [
+      "who this person is",
+      "how you know them",
+      "what they did that influenced you",
+      "and explain why their influence was important to you"
+    ]
+  },
+  "questions": [
+    "Describe a person who has had an important influence on you. You should say who this person is, how you know them, what they did that influenced you, and explain why their influence was important to you."
+  ],
+  "prepSeconds": 60,
+  "answerSeconds": 120,
+  "rubric": "ielts-speaking",
+  "tips": [
+    "Catatan persiapan: 1 kata kunci per poin + 1 cerita/momen spesifik.",
+    "Past tense untuk cerita, present perfect untuk dampaknya sampai sekarang (\"she has taught me…\").",
+    "Akhiri dengan refleksi: \"Looking back, …\"."
+  ],
+  "samples": [
+    {
+      "score": 6,
+      "text": "I want to talk about my English teacher in high school. Her name is Mrs. Dewi. I knew her when I was in grade ten. She was very kind and patient. Before I met her, I didn't like English because it was difficult for me. But she made the class fun. She used games and songs, and she always said that making mistakes is normal. She also gave me extra lessons after school when I had problems. Because of her, I started to like English and my scores became better. Now I want to study abroad, and I think it is because of her. She is very important for me because she changed my opinion about learning. I still send her messages sometimes.",
+      "comment": "Semua poin dijawab dengan urutan jelas. Kosakata sederhana dan beberapa kesalahan kecil (important for me → to me). Kelancaran cukup; detail ada tapi kurang hidup."
+    },
+    {
+      "score": 8,
+      "text": "The person I'd like to talk about is Mrs. Dewi, who taught me English in my first year of senior high school. To be honest, before I was in her class, English was the subject I dreaded most, mainly because I was terrified of making mistakes in front of everyone.\n\nWhat made her different was that she turned mistakes into something almost positive. Whenever someone got an answer wrong, she'd say, 'Great, now we've found something to learn,' and somehow that took the pressure off. She also noticed I was struggling and offered to stay after school twice a week to go through my homework with me, without ever making me feel embarrassed about it.\n\nI think her influence mattered so much because it went far beyond grammar. She gave me the confidence to speak up, and that's spilled over into other areas of my life, like presenting in front of a class. In fact, the reason I'm now preparing to study abroad is largely that she made me believe it was possible. Looking back, I don't think she realised how much of a difference she made.",
+      "comment": "Cerita hidup dengan detail spesifik (kutipan ucapan guru, les dua kali seminggu). Ragam struktur (What made her different was…, she'd say, has spilled over). Kosakata idiomatis (dreaded, took the pressure off). Refleksi kuat di akhir."
+    }
+  ]
+}

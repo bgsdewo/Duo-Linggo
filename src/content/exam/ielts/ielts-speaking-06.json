@@ -1,0 +1,40 @@
+{
+  "kind": "speaking",
+  "id": "ielts-speaking-06",
+  "exam": "ielts",
+  "skill": "speaking",
+  "level": "B2",
+  "order": 6,
+  "title": "Part 3: Role Models & Influence",
+  "titleId": "Part 3: Panutan & Pengaruh",
+  "task": "Part 3 (Discussion)",
+  "intro": "Diskusi lanjutan dari Part 2 tentang panutan (role models). Beri pendapat, alasan, contoh umum, dan pertimbangkan sudut pandang lain. Target 3–5 kalimat.",
+  "questions": [
+    "Who do young people look up to these days?",
+    "Do you think celebrities have a responsibility to be good role models?",
+    "How have social media influencers changed the way people make decisions?",
+    "Are parents still the most important influence on children?"
+  ],
+  "prepSeconds": 0,
+  "answerSeconds": 60,
+  "rubric": "ielts-speaking",
+  "tips": [
+    "Gunakan generalisasi hati-hati: \"Many young people tend to…\", \"It depends on…\".",
+    "Tunjukkan dua sisi: \"On the one hand… but on the other…\".",
+    "Spekulasi & perbandingan zaman: \"Compared with my parents' generation…\"."
+  ],
+  "samples": [
+    {
+      "score": 6,
+      "question": "Do you think celebrities have a responsibility to be good role models?",
+      "text": "Yes, I think so. Many young people follow celebrities and copy what they do. So if a celebrity does something bad, young people can think it is okay. But celebrities are also normal people, so they can make mistakes.",
+      "comment": "Posisi jelas dan ada sisi lain. Kalimat sederhana dan berulang (do, okay); pengembangan masih terbatas."
+    },
+    {
+      "score": 8,
+      "question": "Do you think celebrities have a responsibility to be good role models?",
+      "text": "To some extent, yes. Whether they like it or not, celebrities have enormous reach, and teenagers in particular tend to imitate the way they dress, speak and even the products they buy. So I'd say they have at least some duty to think about the messages they send. That said, I don't think it's fair to expect them to be perfect. They're human, and if anything, the real responsibility lies with parents and schools to teach young people to think critically about who they admire.",
+      "comment": "Jawaban bernuansa (To some extent, That said) dengan alasan dan contoh konkret. Kosakata presisi (enormous reach, imitate, think critically). Diakhiri pergeseran tanggung jawab yang logis — ciri khas Part 3 band tinggi."
+    }
+  ]
+}

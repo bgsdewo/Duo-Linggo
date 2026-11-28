@@ -1,0 +1,141 @@
+{
+  "kind": "practice",
+  "id": "ielts-listening-04",
+  "exam": "ielts",
+  "skill": "listening",
+  "level": "B2",
+  "order": 4,
+  "title": "Part 3: Project on Food Waste",
+  "titleId": "Part 3: Proyek Sampah Makanan",
+  "intro": "Mirip IELTS Listening Part 3: diskusi akademik 2–3 orang. Fokus pada PENDAPAT dan siapa yang mengatakannya — pembicara sering tidak setuju satu sama lain.",
+  "text": "Tutor: So, Maya and Leo, how is your research project on food waste going?\nMaya: Quite well, I think. We decided to focus on student accommodation, because we noticed that a lot of food is thrown away in shared kitchens.\nTutor: Good. And how are you collecting your data?\nLeo: We started with an online questionnaire, but the response rate was disappointing, only about fifteen percent. So now we're doing short face-to-face interviews instead.\nTutor: That's a sensible change. What have you found so far?\nMaya: The most surprising thing is that students don't waste food because they buy too much. The main reason seems to be poor planning. They forget what's in the fridge, and things go off.\nLeo: I'm not completely convinced, though. I think price promotions in supermarkets also play a big role. Students buy multi-packs because they're cheaper, and then they can't finish them.\nTutor: Both points are worth discussing. Have you thought about possible solutions?\nMaya: We'd like to suggest a shared online calendar where students record what food they have and when it expires.\nLeo: And I think a \"free shelf\" in each kitchen, where people leave food they won't use, could work well too.\nTutor: I like both ideas. For your presentation, though, I'd recommend you include more statistics. At the moment it relies too heavily on individual comments.\nMaya: That's fair. We'll add a chart comparing the different accommodation blocks.\nTutor: Great. The presentation is due on the twelfth of May, so you've got about three weeks.",
+  "questions": [
+    {
+      "id": "ielts-listening-04-q01",
+      "level": "B2",
+      "module": "exam",
+      "topic": "ielts-listening",
+      "exam": "ielts",
+      "skill": "listening",
+      "type": "choice",
+      "prompt": "Why did the students choose student accommodation for their project?",
+      "options": [
+        "Because it was easy to get permission.",
+        "Because they saw a lot of food being thrown away there.",
+        "Because their tutor suggested it."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "ielts-listening-04-q02",
+      "level": "B2",
+      "module": "exam",
+      "topic": "ielts-listening",
+      "exam": "ielts",
+      "skill": "listening",
+      "type": "choice",
+      "prompt": "Why did they change their data collection method?",
+      "options": [
+        "The questionnaire was too long.",
+        "Too few people answered the questionnaire.",
+        "The interviews were cheaper."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "ielts-listening-04-q03",
+      "level": "B2",
+      "module": "exam",
+      "topic": "ielts-listening",
+      "exam": "ielts",
+      "skill": "listening",
+      "type": "fill",
+      "prompt": "The questionnaire response rate was about ___ percent. (angka)",
+      "answer": [
+        "15",
+        "fifteen"
+      ],
+      "explanation": "\"only about fifteen percent\"."
+    },
+    {
+      "id": "ielts-listening-04-q04",
+      "level": "B2",
+      "module": "exam",
+      "topic": "ielts-listening",
+      "exam": "ielts",
+      "skill": "listening",
+      "type": "choice",
+      "prompt": "According to Maya, what is the main cause of food waste?",
+      "options": [
+        "buying too much food",
+        "poor planning",
+        "supermarket promotions"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "ielts-listening-04-q05",
+      "level": "B2",
+      "module": "exam",
+      "topic": "ielts-listening",
+      "exam": "ielts",
+      "skill": "listening",
+      "type": "choice",
+      "prompt": "What is Leo's opinion?",
+      "options": [
+        "He fully agrees with Maya.",
+        "He thinks price promotions are also important.",
+        "He believes students cook too rarely."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "ielts-listening-04-q06",
+      "level": "B2",
+      "module": "exam",
+      "topic": "ielts-listening",
+      "exam": "ielts",
+      "skill": "listening",
+      "type": "fill",
+      "prompt": "Leo suggests a \"free ___\" in each kitchen. (satu kata)",
+      "answer": [
+        "shelf"
+      ],
+      "explanation": "\"a free shelf in each kitchen\"."
+    },
+    {
+      "id": "ielts-listening-04-q07",
+      "level": "B2",
+      "module": "exam",
+      "topic": "ielts-listening",
+      "exam": "ielts",
+      "skill": "listening",
+      "type": "choice",
+      "prompt": "What does the tutor recommend for the presentation?",
+      "options": [
+        "More statistics",
+        "More personal comments",
+        "A shorter introduction"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ielts-listening-04-q08",
+      "level": "B2",
+      "module": "exam",
+      "topic": "ielts-listening",
+      "exam": "ielts",
+      "skill": "listening",
+      "type": "fill",
+      "prompt": "The presentation is due on the ___ of May. (angka/urutan)",
+      "answer": [
+        "12th",
+        "12",
+        "twelfth",
+        "the 12th",
+        "the twelfth"
+      ],
+      "explanation": "\"due on the twelfth of May\"."
+    }
+  ]
+}

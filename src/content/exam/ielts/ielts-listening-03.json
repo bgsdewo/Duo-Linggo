@@ -1,0 +1,154 @@
+{
+  "kind": "practice",
+  "id": "ielts-listening-03",
+  "exam": "ielts",
+  "skill": "listening",
+  "level": "B1",
+  "order": 3,
+  "title": "Part 2: Sports Centre Tour",
+  "titleId": "Part 2: Tur Pusat Olahraga",
+  "intro": "Mirip IELTS Listening Part 2: satu pembicara memberi informasi tentang suatu tempat. Soal mengikuti urutan rekaman. Hati-hati dengan angka yang mirip (fasilitas, harga, jam).",
+  "text": "Guide: Good morning, everyone, and welcome to the Riverside Sports Centre. My name is Kate, and I'm going to tell you about our facilities and membership options.\nGuide: The centre first opened in 1998, but last year we completed a major renovation, which cost around four million pounds.\nGuide: On the ground floor you'll find the main swimming pool, which is twenty-five metres long. Next to it there's a smaller pool for children, and that one is heated to thirty degrees.\nGuide: If you go up to the first floor, you'll see our gym. It has over eighty machines, and there is always a qualified trainer on duty to help you.\nGuide: The studio on the second floor is used for group classes such as yoga and dance. Please note that yoga classes are very popular, so you need to book at least two days in advance.\nGuide: Now, membership. A standard monthly membership costs thirty-five pounds. Students with a valid card pay twenty-two pounds, and that includes all classes except private lessons.\nGuide: The centre is open from six a.m. to ten p.m. on weekdays. At weekends we open at eight and close at eight in the evening.\nGuide: Finally, parking is free for members for up to three hours. After that, the usual charge applies. Any questions? No? Then let's start the tour at the pool.",
+  "questions": [
+    {
+      "id": "ielts-listening-03-q01",
+      "level": "B1",
+      "module": "exam",
+      "topic": "ielts-listening",
+      "exam": "ielts",
+      "skill": "listening",
+      "type": "fill",
+      "prompt": "The centre first opened in ___. (tahun)",
+      "answer": [
+        "1998"
+      ],
+      "explanation": "\"first opened in 1998\"."
+    },
+    {
+      "id": "ielts-listening-03-q02",
+      "level": "B1",
+      "module": "exam",
+      "topic": "ielts-listening",
+      "exam": "ielts",
+      "skill": "listening",
+      "type": "choice",
+      "prompt": "What happened last year?",
+      "options": [
+        "The centre moved to a new building.",
+        "The centre was renovated.",
+        "A new car park was built."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "ielts-listening-03-q03",
+      "level": "B1",
+      "module": "exam",
+      "topic": "ielts-listening",
+      "exam": "ielts",
+      "skill": "listening",
+      "type": "fill",
+      "prompt": "The children's pool is heated to ___ degrees. (angka)",
+      "answer": [
+        "30",
+        "thirty"
+      ],
+      "explanation": "\"heated to thirty degrees\"."
+    },
+    {
+      "id": "ielts-listening-03-q04",
+      "level": "B1",
+      "module": "exam",
+      "topic": "ielts-listening",
+      "exam": "ielts",
+      "skill": "listening",
+      "type": "choice",
+      "prompt": "Which floor is the gym on?",
+      "options": [
+        "Ground floor",
+        "First floor",
+        "Second floor"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "ielts-listening-03-q05",
+      "level": "B1",
+      "module": "exam",
+      "topic": "ielts-listening",
+      "exam": "ielts",
+      "skill": "listening",
+      "type": "fill",
+      "prompt": "Yoga classes should be booked at least ___ days in advance. (angka)",
+      "answer": [
+        "2",
+        "two"
+      ],
+      "explanation": "\"at least two days in advance\"."
+    },
+    {
+      "id": "ielts-listening-03-q06",
+      "level": "B1",
+      "module": "exam",
+      "topic": "ielts-listening",
+      "exam": "ielts",
+      "skill": "listening",
+      "type": "fill",
+      "prompt": "Student membership costs £___ per month. (angka)",
+      "answer": [
+        "22",
+        "twenty-two",
+        "twenty two"
+      ],
+      "explanation": "\"Students with a valid card pay twenty-two pounds\"."
+    },
+    {
+      "id": "ielts-listening-03-q07",
+      "level": "B1",
+      "module": "exam",
+      "topic": "ielts-listening",
+      "exam": "ielts",
+      "skill": "listening",
+      "type": "choice",
+      "prompt": "What is NOT included in the student membership?",
+      "options": [
+        "group classes",
+        "private lessons",
+        "the gym"
+      ],
+      "answer": 1,
+      "explanation": "\"includes all classes except private lessons\"."
+    },
+    {
+      "id": "ielts-listening-03-q08",
+      "level": "B1",
+      "module": "exam",
+      "topic": "ielts-listening",
+      "exam": "ielts",
+      "skill": "listening",
+      "type": "choice",
+      "prompt": "What time does the centre close at weekends?",
+      "options": [
+        "8 p.m.",
+        "10 p.m.",
+        "6 p.m."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ielts-listening-03-q09",
+      "level": "B1",
+      "module": "exam",
+      "topic": "ielts-listening",
+      "exam": "ielts",
+      "skill": "listening",
+      "type": "fill",
+      "prompt": "Members can park for free for up to ___ hours. (angka)",
+      "answer": [
+        "3",
+        "three"
+      ],
+      "explanation": "\"free for members for up to three hours\"."
+    }
+  ]
+}

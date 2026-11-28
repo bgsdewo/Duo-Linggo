@@ -1,0 +1,166 @@
+{
+  "kind": "practice",
+  "id": "ielts-reading-03",
+  "exam": "ielts",
+  "skill": "reading",
+  "level": "B2",
+  "order": 3,
+  "title": "Bees in the City",
+  "titleId": "Lebah di Kota",
+  "intro": "Mirip IELTS Academic Reading. Tipe baru: \"Which paragraph contains…\" — cari paragraf yang memuat INFORMASI tersebut (biasanya dengan kata yang berbeda). Lalu TRUE/FALSE/NOT GIVEN dan isian maksimal satu kata dari teks.",
+  "text": "Bees in the City\n\nA. Over the past two decades, beekeeping has become surprisingly popular in large cities such as London, Paris and New York. Hives can now be found on the roofs of hotels, offices and even museums. Supporters claim that urban beekeeping helps to reverse the worrying decline in bee populations.\n\nB. Cities may seem an unlikely home for bees, but they offer several advantages. Urban parks and gardens contain a wide variety of flowering plants, and city bees are less exposed to the agricultural pesticides commonly used in the countryside. Some studies have found that honey from city hives contains a greater diversity of pollen than rural honey.\n\nC. However, a number of scientists have expressed concern. In London, the number of hives more than doubled between 2008 and 2013, and researchers now worry that there are not enough flowers to feed them all. When food is scarce, honeybees may compete with wild bees, many of which are already endangered.\n\nD. The type of bee also matters. Most urban hives contain honeybees, a domesticated species kept mainly for honey production. Conservationists point out that it is wild bees, such as bumblebees and solitary bees, that are in serious decline. Adding more honeybees, they argue, is a little like keeping more chickens to protect wild birds.\n\nE. Many experts therefore recommend a different approach: rather than installing more hives, cities should plant more bee-friendly flowers and create green spaces that support all pollinators. Several cities have already begun to convert unused land and roadside verges into wildflower meadows.",
+  "questions": [
+    {
+      "id": "ielts-reading-03-q01",
+      "level": "B2",
+      "module": "exam",
+      "topic": "ielts-reading",
+      "exam": "ielts",
+      "skill": "reading",
+      "type": "choice",
+      "prompt": "Which paragraph contains: a comparison between urban and rural honey?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 1,
+      "explanation": "Paragraf B: honey from city hives … than rural honey."
+    },
+    {
+      "id": "ielts-reading-03-q02",
+      "level": "B2",
+      "module": "exam",
+      "topic": "ielts-reading",
+      "exam": "ielts",
+      "skill": "reading",
+      "type": "choice",
+      "prompt": "Which paragraph contains: a suggestion for what cities should do instead?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 4
+    },
+    {
+      "id": "ielts-reading-03-q03",
+      "level": "B2",
+      "module": "exam",
+      "topic": "ielts-reading",
+      "exam": "ielts",
+      "skill": "reading",
+      "type": "choice",
+      "prompt": "Which paragraph contains: an analogy involving another animal?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 3,
+      "explanation": "\"like keeping more chickens to protect wild birds\"."
+    },
+    {
+      "id": "ielts-reading-03-q04",
+      "level": "B2",
+      "module": "exam",
+      "topic": "ielts-reading",
+      "exam": "ielts",
+      "skill": "reading",
+      "type": "choice",
+      "prompt": "Which paragraph contains: a figure showing a rapid increase in hives?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "ielts-reading-03-q05",
+      "level": "B2",
+      "module": "exam",
+      "topic": "ielts-reading",
+      "exam": "ielts",
+      "skill": "reading",
+      "type": "choice",
+      "prompt": "TRUE / FALSE / NOT GIVEN: City bees are exposed to more pesticides than country bees.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answer": 1,
+      "explanation": "Paragraf B: city bees are LESS exposed."
+    },
+    {
+      "id": "ielts-reading-03-q06",
+      "level": "B2",
+      "module": "exam",
+      "topic": "ielts-reading",
+      "exam": "ielts",
+      "skill": "reading",
+      "type": "choice",
+      "prompt": "TRUE / FALSE / NOT GIVEN: Honey from city hives is more expensive than rural honey.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answer": 2,
+      "explanation": "Harga madu tidak dibahas."
+    },
+    {
+      "id": "ielts-reading-03-q07",
+      "level": "B2",
+      "module": "exam",
+      "topic": "ielts-reading",
+      "exam": "ielts",
+      "skill": "reading",
+      "type": "choice",
+      "prompt": "TRUE / FALSE / NOT GIVEN: Honeybees may compete with wild bees for food.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ielts-reading-03-q08",
+      "level": "B2",
+      "module": "exam",
+      "topic": "ielts-reading",
+      "exam": "ielts",
+      "skill": "reading",
+      "type": "fill",
+      "prompt": "Conservationists say that ___ bees, not honeybees, are in serious decline. (satu kata)",
+      "answer": [
+        "wild"
+      ],
+      "explanation": "\"it is wild bees … that are in serious decline\"."
+    },
+    {
+      "id": "ielts-reading-03-q09",
+      "level": "B2",
+      "module": "exam",
+      "topic": "ielts-reading",
+      "exam": "ielts",
+      "skill": "reading",
+      "type": "fill",
+      "prompt": "Some cities are turning unused land into wildflower ___. (satu kata)",
+      "answer": [
+        "meadows"
+      ],
+      "explanation": "\"into wildflower meadows\"."
+    }
+  ]
+}
