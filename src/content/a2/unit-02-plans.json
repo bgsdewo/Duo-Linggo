@@ -498,6 +498,139 @@
         "I promise to call you tonight"
       ],
       "part": 2
+    },
+    {
+      "id": "a2-u02-q27",
+      "level": "A2",
+      "module": "practice",
+      "topic": "going-to-will",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"What are your plans for the holiday?\" Jawaban yang tepat:",
+      "options": [
+        "I'm going to visit my grandparents.",
+        "I visited my grandparents.",
+        "I visit grandparents yesterday."
+      ],
+      "answer": 0,
+      "part": 2
+    },
+    {
+      "id": "a2-u02-q28",
+      "level": "A2",
+      "module": "practice",
+      "topic": "going-to-will",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih tanggapan yang paling tepat",
+      "audio": "Shall I help you carry those boxes?",
+      "answer": 1,
+      "options": [
+        "Yes, I carried them.",
+        "Thanks, that's very kind.",
+        "No, I'm going to."
+      ],
+      "part": 2
+    },
+    {
+      "id": "a2-u02-q29",
+      "level": "A2",
+      "module": "practice",
+      "topic": "going-to-will",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Saya akan mengambil kursus bahasa Inggris bulan depan.",
+      "answer": [
+        "I am going to take an English course next month",
+        "I'm going to take an English course next month",
+        "I will take an English course next month",
+        "I'll take an English course next month"
+      ],
+      "part": 2
+    },
+    {
+      "id": "a2-u02-q30",
+      "level": "A2",
+      "module": "practice",
+      "topic": "going-to-will",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Apakah kamu akan datang ke pestaku?",
+      "answer": [
+        "Are you going to come to my party",
+        "Will you come to my party",
+        "Are you coming to my party"
+      ],
+      "part": 2
+    },
+    {
+      "id": "a2-u02-q31",
+      "level": "A2",
+      "module": "practice",
+      "topic": "going-to-will",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Kami berencana pindah ke Bandung.\"",
+      "words": [
+        "we",
+        "are",
+        "planning",
+        "to",
+        "move",
+        "to",
+        "Bandung",
+        "moving"
+      ],
+      "answer": "We are planning to move to Bandung.",
+      "part": 2
+    },
+    {
+      "id": "a2-u02-q32",
+      "level": "A2",
+      "module": "practice",
+      "topic": "going-to-will",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Dengarkan lalu tulis kalimatnya",
+      "audio": "I think it will be difficult, but I will try.",
+      "answer": [
+        "I think it will be difficult, but I will try",
+        "I think it'll be difficult, but I'll try",
+        "I think it will be difficult but I will try"
+      ],
+      "part": 2
+    },
+    {
+      "id": "a2-u02-q33",
+      "level": "A2",
+      "module": "practice",
+      "topic": "going-to-will",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "My dream is to ___ abroad one day. (belajar)",
+      "answer": [
+        "study"
+      ],
+      "part": 2
+    },
+    {
+      "id": "a2-u02-q34",
+      "level": "A2",
+      "module": "practice",
+      "topic": "going-to-will",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "Next year I am going to apply for a scholarship.",
+      "target": "Next year I am going to apply for a scholarship.",
+      "part": 2
     }
   ]
 }

@@ -495,6 +495,144 @@
         "We have been living here for ten years"
       ],
       "part": 2
+    },
+    {
+      "id": "a2-u04-q27",
+      "level": "A2",
+      "module": "practice",
+      "topic": "present-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Teman bertanya \"Have you ever been to Bali?\" Jawaban yang tepat:",
+      "options": [
+        "Yes, I went there last year.",
+        "Yes, I go there.",
+        "Yes, I have went there."
+      ],
+      "answer": 0,
+      "explanation": "Waktu spesifik (last year) → past simple.",
+      "part": 2
+    },
+    {
+      "id": "a2-u04-q28",
+      "level": "A2",
+      "module": "practice",
+      "topic": "present-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih tanggapan yang paling tepat",
+      "audio": "Have you finished your assignment yet?",
+      "answer": 2,
+      "options": [
+        "Yes, I finish.",
+        "No, I didn't finish yesterday.",
+        "Not yet. I'll do it tonight."
+      ],
+      "part": 2
+    },
+    {
+      "id": "a2-u04-q29",
+      "level": "A2",
+      "module": "practice",
+      "topic": "present-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Saya belum pernah naik kereta cepat.",
+      "answer": [
+        "I have never taken the high-speed train",
+        "I have never ridden the high-speed train",
+        "I've never taken the high-speed train",
+        "I have never been on a high-speed train",
+        "I've never been on a high-speed train",
+        "I have never taken a fast train",
+        "I've never taken a fast train"
+      ],
+      "part": 2
+    },
+    {
+      "id": "a2-u04-q30",
+      "level": "A2",
+      "module": "practice",
+      "topic": "present-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Dia sudah pindah ke Medan.",
+      "answer": [
+        "She has moved to Medan",
+        "He has moved to Medan",
+        "She's moved to Medan",
+        "He's moved to Medan"
+      ],
+      "part": 2
+    },
+    {
+      "id": "a2-u04-q31",
+      "level": "A2",
+      "module": "practice",
+      "topic": "present-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Kami sudah saling kenal sejak SD.\"",
+      "words": [
+        "we",
+        "have",
+        "known",
+        "each",
+        "other",
+        "since",
+        "primary",
+        "school",
+        "know"
+      ],
+      "answer": "We have known each other since primary school.",
+      "part": 2
+    },
+    {
+      "id": "a2-u04-q32",
+      "level": "A2",
+      "module": "practice",
+      "topic": "present-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Dengarkan lalu tulis kalimatnya",
+      "audio": "I have just sent you an email.",
+      "answer": [
+        "I have just sent you an email",
+        "I've just sent you an email"
+      ],
+      "part": 2
+    },
+    {
+      "id": "a2-u04-q33",
+      "level": "A2",
+      "module": "practice",
+      "topic": "present-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "She has worked here ___ three years.",
+      "answer": [
+        "for"
+      ],
+      "part": 2
+    },
+    {
+      "id": "a2-u04-q34",
+      "level": "A2",
+      "module": "practice",
+      "topic": "present-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "I have studied English for two years.",
+      "target": "I have studied English for two years.",
+      "part": 2
     }
   ]
 }

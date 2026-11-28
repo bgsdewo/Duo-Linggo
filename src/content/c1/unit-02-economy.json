@@ -498,6 +498,142 @@
         "It is reported that the company has lost money"
       ],
       "part": 2
+    },
+    {
+      "id": "c1-u02-q27",
+      "level": "C1",
+      "module": "practice",
+      "topic": "passive-reporting",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Kalimat laporan ekonomi yang paling objektif:",
+      "options": [
+        "Everyone knows prices will explode!",
+        "It is expected that inflation will rise slightly next quarter.",
+        "I believe inflation is terrible."
+      ],
+      "answer": 1,
+      "part": 2
+    },
+    {
+      "id": "c1-u02-q28",
+      "level": "C1",
+      "module": "practice",
+      "topic": "passive-reporting",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih tanggapan yang paling tepat",
+      "audio": "How has inflation affected ordinary families?",
+      "answer": 2,
+      "options": [
+        "Inflation affected.",
+        "Yes, it has.",
+        "Rising prices have reduced their purchasing power."
+      ],
+      "part": 2
+    },
+    {
+      "id": "c1-u02-q29",
+      "level": "C1",
+      "module": "practice",
+      "topic": "passive-reporting",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Harga minyak diperkirakan akan naik tahun depan.",
+      "answer": [
+        "Oil prices are expected to rise next year",
+        "Oil prices are expected to increase next year",
+        "It is expected that oil prices will rise next year"
+      ],
+      "part": 2
+    },
+    {
+      "id": "c1-u02-q30",
+      "level": "C1",
+      "module": "practice",
+      "topic": "passive-reporting",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Diyakini bahwa resesi telah berakhir.",
+      "answer": [
+        "It is believed that the recession has ended",
+        "It is believed that the recession is over",
+        "The recession is believed to have ended",
+        "The recession is believed to be over"
+      ],
+      "part": 2
+    },
+    {
+      "id": "c1-u02-q31",
+      "level": "C1",
+      "module": "practice",
+      "topic": "passive-reporting",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Perusahaan itu dikatakan telah memecat ratusan karyawan.\"",
+      "words": [
+        "the",
+        "company",
+        "is",
+        "said",
+        "to",
+        "have",
+        "dismissed",
+        "hundreds",
+        "of",
+        "employees",
+        "say"
+      ],
+      "answer": "The company is said to have dismissed hundreds of employees.",
+      "part": 2
+    },
+    {
+      "id": "c1-u02-q32",
+      "level": "C1",
+      "module": "practice",
+      "topic": "passive-reporting",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Dengarkan lalu tulis kalimatnya",
+      "audio": "There is always a trade-off between growth and stability.",
+      "answer": [
+        "There is always a trade-off between growth and stability",
+        "There's always a trade-off between growth and stability"
+      ],
+      "part": 2
+    },
+    {
+      "id": "c1-u02-q33",
+      "level": "C1",
+      "module": "practice",
+      "topic": "passive-reporting",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "When the economy shrinks for two quarters in a row, it is in ___. (resesi)",
+      "answer": [
+        "recession",
+        "a recession"
+      ],
+      "part": 2
+    },
+    {
+      "id": "c1-u02-q34",
+      "level": "C1",
+      "module": "practice",
+      "topic": "passive-reporting",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "It is widely believed that higher interest rates will slow inflation.",
+      "target": "It is widely believed that higher interest rates will slow inflation.",
+      "part": 2
     }
   ]
 }

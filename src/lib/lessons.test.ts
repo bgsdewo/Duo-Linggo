@@ -13,12 +13,12 @@ const units: Unit[] = ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'].flatMap((lvl) =>
 describe('lessons per unit', () => {
   it('keeps the original lesson ids and order (old progress stays valid)', () => {
     const ids = lessonsOf(units[0]).map((l) => l.id);
-    expect(ids).toEqual(['a1-u01-l1', 'a1-u01-v2', 'a1-u01-v3', 'a1-u01-v4', 'a1-u01-l2', 'a1-u01-g2', 'a1-u01-gp2', 'a1-u01-l3', 'a1-u01-rev']);
+    expect(ids).toEqual(['a1-u01-l1', 'a1-u01-v2', 'a1-u01-v3', 'a1-u01-v4', 'a1-u01-l2', 'a1-u01-g2', 'a1-u01-gp2', 'a1-u01-l3', 'a1-u01-pp2', 'a1-u01-rev']);
   });
-  it('every unit has at least 9 stages of 4–10 questions', () => {
+  it('every unit has at least 10 stages of 4–10 questions', () => {
     for (const u of units) {
       const ls = lessonsOf(u);
-      expect(ls.length, u.id).toBeGreaterThanOrEqual(9);
+      expect(ls.length, u.id).toBeGreaterThanOrEqual(10);
       for (const l of ls.filter((x) => !x.sample)) {
         expect(l.questions.length, l.id).toBeGreaterThanOrEqual(4);
         expect(l.questions.length, l.id).toBeLessThanOrEqual(10);

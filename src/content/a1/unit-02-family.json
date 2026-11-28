@@ -490,6 +490,135 @@
         "Her dad's name is Budi"
       ],
       "part": 2
+    },
+    {
+      "id": "a1-u02-q27",
+      "level": "A1",
+      "module": "practice",
+      "topic": "possessives",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Ibu dari ayahmu adalah…",
+      "options": [
+        "your aunt",
+        "your grandmother",
+        "your sister"
+      ],
+      "answer": 1,
+      "part": 2
+    },
+    {
+      "id": "a1-u02-q28",
+      "level": "A1",
+      "module": "practice",
+      "topic": "possessives",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih tanggapan yang paling tepat",
+      "audio": "How many brothers and sisters do you have?",
+      "answer": 0,
+      "options": [
+        "I have one brother and two sisters.",
+        "My brother is tall.",
+        "Yes, I do."
+      ],
+      "part": 2
+    },
+    {
+      "id": "a1-u02-q29",
+      "level": "A1",
+      "module": "practice",
+      "topic": "possessives",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Saya punya dua saudara perempuan.",
+      "answer": [
+        "I have two sisters",
+        "I've got two sisters"
+      ],
+      "part": 2
+    },
+    {
+      "id": "a1-u02-q30",
+      "level": "A1",
+      "module": "practice",
+      "topic": "possessives",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Kakak laki-laki saya seorang dokter.",
+      "answer": [
+        "My brother is a doctor",
+        "My older brother is a doctor",
+        "My big brother is a doctor"
+      ],
+      "part": 2
+    },
+    {
+      "id": "a1-u02-q31",
+      "level": "A1",
+      "module": "practice",
+      "topic": "possessives",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Ini adalah foto keluargaku.\"",
+      "words": [
+        "this",
+        "is",
+        "a",
+        "photo",
+        "of",
+        "my",
+        "family",
+        "families"
+      ],
+      "answer": "This is a photo of my family.",
+      "part": 2
+    },
+    {
+      "id": "a1-u02-q32",
+      "level": "A1",
+      "module": "practice",
+      "topic": "possessives",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Dengarkan lalu tulis kalimatnya",
+      "audio": "My parents live in Surabaya.",
+      "answer": [
+        "My parents live in Surabaya"
+      ],
+      "part": 2
+    },
+    {
+      "id": "a1-u02-q33",
+      "level": "A1",
+      "module": "practice",
+      "topic": "possessives",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "My mother's brother is my ___. (paman)",
+      "answer": [
+        "uncle"
+      ],
+      "part": 2
+    },
+    {
+      "id": "a1-u02-q34",
+      "level": "A1",
+      "module": "practice",
+      "topic": "possessives",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "I live with my parents and my little sister.",
+      "target": "I live with my parents and my little sister.",
+      "part": 2
     }
   ]
 }

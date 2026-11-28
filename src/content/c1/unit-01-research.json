@@ -504,6 +504,137 @@
         "Never have I read such a well-written report"
       ],
       "part": 2
+    },
+    {
+      "id": "c1-u01-q27",
+      "level": "C1",
+      "module": "practice",
+      "topic": "inversion",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Kalimat abstrak penelitian yang paling tepat:",
+      "options": [
+        "We did a study and it was good.",
+        "This study examines the effect of sleep on memory in university students.",
+        "Sleep is very important for everyone."
+      ],
+      "answer": 1,
+      "part": 2
+    },
+    {
+      "id": "c1-u01-q28",
+      "level": "C1",
+      "module": "practice",
+      "topic": "inversion",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih tanggapan yang paling tepat",
+      "audio": "What were the limitations of your study?",
+      "answer": 0,
+      "options": [
+        "The sample was small and drawn from a single university.",
+        "The study was limited.",
+        "Yes, there were."
+      ],
+      "part": 2
+    },
+    {
+      "id": "c1-u01-q29",
+      "level": "C1",
+      "module": "practice",
+      "topic": "inversion",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Hasilnya belum direplikasi oleh peneliti lain.",
+      "answer": [
+        "The results have not been replicated by other researchers",
+        "The results haven't been replicated by other researchers",
+        "The findings have not been replicated by other researchers",
+        "The findings haven't been replicated by other researchers"
+      ],
+      "part": 2
+    },
+    {
+      "id": "c1-u01-q30",
+      "level": "C1",
+      "module": "practice",
+      "topic": "inversion",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Jarang sekali kita melihat hasil yang begitu konsisten.",
+      "answer": [
+        "Rarely do we see such consistent results",
+        "Seldom do we see such consistent results",
+        "Rarely have we seen such consistent results"
+      ],
+      "part": 2
+    },
+    {
+      "id": "c1-u01-q31",
+      "level": "C1",
+      "module": "practice",
+      "topic": "inversion",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Metodologi dijelaskan di bagian dua.\"",
+      "words": [
+        "the",
+        "methodology",
+        "is",
+        "described",
+        "in",
+        "section",
+        "two",
+        "describe"
+      ],
+      "answer": "The methodology is described in section two.",
+      "part": 2
+    },
+    {
+      "id": "c1-u01-q32",
+      "level": "C1",
+      "module": "practice",
+      "topic": "inversion",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Dengarkan lalu tulis kalimatnya",
+      "audio": "Only after peer review was the paper accepted for publication.",
+      "answer": [
+        "Only after peer review was the paper accepted for publication"
+      ],
+      "part": 2
+    },
+    {
+      "id": "c1-u01-q33",
+      "level": "C1",
+      "module": "practice",
+      "topic": "inversion",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "A proposed explanation that can be tested is called a ___. (hipotesis)",
+      "answer": [
+        "hypothesis"
+      ],
+      "part": 2
+    },
+    {
+      "id": "c1-u01-q34",
+      "level": "C1",
+      "module": "practice",
+      "topic": "inversion",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "Not only did the results support the hypothesis, but they also raised new questions.",
+      "target": "Not only did the results support the hypothesis, but they also raised new questions.",
+      "part": 2
     }
   ]
 }

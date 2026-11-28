@@ -499,6 +499,137 @@
         "Is there a park near your home"
       ],
       "part": 2
+    },
+    {
+      "id": "a1-u05-q27",
+      "level": "A1",
+      "module": "practice",
+      "topic": "there-is-are",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Kamu tersesat. Pertanyaan yang tepat:",
+      "options": [
+        "Where am I going yesterday?",
+        "Excuse me, how do I get to the station?",
+        "Station is where?"
+      ],
+      "answer": 1,
+      "part": 2
+    },
+    {
+      "id": "a1-u05-q28",
+      "level": "A1",
+      "module": "practice",
+      "topic": "there-is-are",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih tanggapan yang paling tepat",
+      "audio": "Is there a supermarket near here?",
+      "answer": 0,
+      "options": [
+        "Yes, there's one next to the bank.",
+        "Yes, I like supermarkets.",
+        "No, I don't."
+      ],
+      "part": 2
+    },
+    {
+      "id": "a1-u05-q29",
+      "level": "A1",
+      "module": "practice",
+      "topic": "there-is-are",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Rumah sakitnya di seberang taman.",
+      "answer": [
+        "The hospital is opposite the park",
+        "The hospital is across from the park"
+      ],
+      "part": 2
+    },
+    {
+      "id": "a1-u05-q30",
+      "level": "A1",
+      "module": "practice",
+      "topic": "there-is-are",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Belok kiri di lampu lalu lintas.",
+      "answer": [
+        "Turn left at the traffic lights",
+        "Turn left at the traffic light"
+      ],
+      "part": 2
+    },
+    {
+      "id": "a1-u05-q31",
+      "level": "A1",
+      "module": "practice",
+      "topic": "there-is-are",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Bank itu di antara toko buku dan kafe.\"",
+      "words": [
+        "the",
+        "bank",
+        "is",
+        "between",
+        "the",
+        "bookshop",
+        "and",
+        "the",
+        "café",
+        "on"
+      ],
+      "answer": "The bank is between the bookshop and the café.",
+      "part": 2
+    },
+    {
+      "id": "a1-u05-q32",
+      "level": "A1",
+      "module": "practice",
+      "topic": "there-is-are",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Dengarkan lalu tulis kalimatnya",
+      "audio": "Go straight and turn right at the corner.",
+      "answer": [
+        "Go straight and turn right at the corner",
+        "Go straight on and turn right at the corner"
+      ],
+      "part": 2
+    },
+    {
+      "id": "a1-u05-q33",
+      "level": "A1",
+      "module": "practice",
+      "topic": "there-is-are",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "The school is ___ to the mosque. (di sebelah)",
+      "answer": [
+        "next"
+      ],
+      "part": 2
+    },
+    {
+      "id": "a1-u05-q34",
+      "level": "A1",
+      "module": "practice",
+      "topic": "there-is-are",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "Excuse me, where is the nearest bus stop?",
+      "target": "Excuse me, where is the nearest bus stop?",
+      "part": 2
     }
   ]
 }

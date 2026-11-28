@@ -497,6 +497,141 @@
         "It was only in 2010 that the technology was approved"
       ],
       "part": 2
+    },
+    {
+      "id": "c1-u03-q27",
+      "level": "C1",
+      "module": "practice",
+      "topic": "cleft-sentences",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Kalimat dengan penekanan (cleft) yang benar:",
+      "options": [
+        "What concerns me is the lack of consent.",
+        "What concerns me it is the lack of consent.",
+        "It concerns me what is the lack of consent."
+      ],
+      "answer": 0,
+      "part": 2
+    },
+    {
+      "id": "c1-u03-q28",
+      "level": "C1",
+      "module": "practice",
+      "topic": "cleft-sentences",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih tanggapan yang paling tepat",
+      "audio": "Should governments regulate artificial intelligence?",
+      "answer": 1,
+      "options": [
+        "Governments regulated it.",
+        "I think some regulation is necessary to protect privacy.",
+        "Yes, artificial."
+      ],
+      "part": 2
+    },
+    {
+      "id": "c1-u03-q29",
+      "level": "C1",
+      "module": "practice",
+      "topic": "cleft-sentences",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Yang mengkhawatirkan banyak orang adalah privasi data.",
+      "answer": [
+        "What worries many people is data privacy",
+        "What concerns many people is data privacy",
+        "What many people worry about is data privacy"
+      ],
+      "part": 2
+    },
+    {
+      "id": "c1-u03-q30",
+      "level": "C1",
+      "module": "practice",
+      "topic": "cleft-sentences",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Perusahaan harus dimintai pertanggungjawaban atas penyalahgunaan data.",
+      "answer": [
+        "Companies must be held accountable for data misuse",
+        "Companies should be held accountable for data misuse",
+        "Companies must be held accountable for the misuse of data",
+        "Companies should be held accountable for the misuse of data"
+      ],
+      "part": 2
+    },
+    {
+      "id": "c1-u03-q31",
+      "level": "C1",
+      "module": "practice",
+      "topic": "cleft-sentences",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Baru setelah skandal itu hukum diubah.\"",
+      "words": [
+        "it",
+        "was",
+        "only",
+        "after",
+        "the",
+        "scandal",
+        "that",
+        "the",
+        "law",
+        "was",
+        "changed",
+        "which"
+      ],
+      "answer": "It was only after the scandal that the law was changed.",
+      "part": 2
+    },
+    {
+      "id": "c1-u03-q32",
+      "level": "C1",
+      "module": "practice",
+      "topic": "cleft-sentences",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Dengarkan lalu tulis kalimatnya",
+      "audio": "Participants must give informed consent before the experiment.",
+      "answer": [
+        "Participants must give informed consent before the experiment"
+      ],
+      "part": 2
+    },
+    {
+      "id": "c1-u03-q33",
+      "level": "C1",
+      "module": "practice",
+      "topic": "cleft-sentences",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "The discovery of penicillin was a major medical ___. (terobosan)",
+      "answer": [
+        "breakthrough"
+      ],
+      "part": 2
+    },
+    {
+      "id": "c1-u03-q34",
+      "level": "C1",
+      "module": "practice",
+      "topic": "cleft-sentences",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "It is the ethical implications that we need to discuss.",
+      "target": "It is the ethical implications that we need to discuss.",
+      "part": 2
     }
   ]
 }

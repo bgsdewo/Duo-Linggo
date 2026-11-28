@@ -494,6 +494,138 @@
         "I try to avoid using plastic bags"
       ],
       "part": 2
+    },
+    {
+      "id": "b1-u04-q27",
+      "level": "B1",
+      "module": "practice",
+      "topic": "gerund-infinitive",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Kalimat kampanye lingkungan yang benar:",
+      "options": [
+        "Avoid to use plastic bags!",
+        "Avoid using plastic bags!",
+        "Avoid use plastic bags!"
+      ],
+      "answer": 1,
+      "part": 2
+    },
+    {
+      "id": "b1-u04-q28",
+      "level": "B1",
+      "module": "practice",
+      "topic": "gerund-infinitive",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih tanggapan yang paling tepat",
+      "audio": "What can we do to reduce waste at home?",
+      "answer": 0,
+      "options": [
+        "We can start recycling and stop buying bottled water.",
+        "Waste is reduced.",
+        "Yes, we can do it."
+      ],
+      "part": 2
+    },
+    {
+      "id": "b1-u04-q29",
+      "level": "B1",
+      "module": "practice",
+      "topic": "gerund-infinitive",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Kita perlu mengurangi penggunaan plastik.",
+      "answer": [
+        "We need to reduce our use of plastic",
+        "We need to reduce plastic use",
+        "We need to use less plastic",
+        "We need to reduce the use of plastic"
+      ],
+      "part": 2
+    },
+    {
+      "id": "b1-u04-q30",
+      "level": "B1",
+      "module": "practice",
+      "topic": "gerund-infinitive",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Saya tertarik untuk menjadi relawan lingkungan.",
+      "answer": [
+        "I am interested in becoming an environmental volunteer",
+        "I'm interested in becoming an environmental volunteer",
+        "I am interested in being an environmental volunteer",
+        "I'm interested in being an environmental volunteer"
+      ],
+      "part": 2
+    },
+    {
+      "id": "b1-u04-q31",
+      "level": "B1",
+      "module": "practice",
+      "topic": "gerund-infinitive",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Pemerintah memutuskan untuk melarang sedotan plastik.\"",
+      "words": [
+        "the",
+        "government",
+        "decided",
+        "to",
+        "ban",
+        "plastic",
+        "straws",
+        "banning"
+      ],
+      "answer": "The government decided to ban plastic straws.",
+      "part": 2
+    },
+    {
+      "id": "b1-u04-q32",
+      "level": "B1",
+      "module": "practice",
+      "topic": "gerund-infinitive",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Dengarkan lalu tulis kalimatnya",
+      "audio": "Many cities are suffering from serious air pollution.",
+      "answer": [
+        "Many cities are suffering from serious air pollution"
+      ],
+      "part": 2
+    },
+    {
+      "id": "b1-u04-q33",
+      "level": "B1",
+      "module": "practice",
+      "topic": "gerund-infinitive",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "We should ___ old paper and bottles instead of throwing them away. (mendaur ulang)",
+      "answer": [
+        "recycle"
+      ],
+      "part": 2
+    },
+    {
+      "id": "b1-u04-q34",
+      "level": "B1",
+      "module": "practice",
+      "topic": "gerund-infinitive",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "I try to avoid using plastic bags when I go shopping.",
+      "target": "I try to avoid using plastic bags when I go shopping.",
+      "part": 2
     }
   ]
 }

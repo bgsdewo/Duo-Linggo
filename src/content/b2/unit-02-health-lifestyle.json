@@ -498,6 +498,138 @@
         "I had never taken a plane before 2020"
       ],
       "part": 2
+    },
+    {
+      "id": "b2-u02-q27",
+      "level": "B2",
+      "module": "practice",
+      "topic": "past-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Teman: \"I can't sleep well lately.\" Saran yang paling tepat:",
+      "options": [
+        "You should avoid screens before bed.",
+        "You must to sleep.",
+        "Sleep is good."
+      ],
+      "answer": 0,
+      "part": 2
+    },
+    {
+      "id": "b2-u02-q28",
+      "level": "B2",
+      "module": "practice",
+      "topic": "past-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih tanggapan yang paling tepat",
+      "audio": "How do you stay healthy with such a busy schedule?",
+      "answer": 1,
+      "options": [
+        "I stayed healthy.",
+        "I try to walk to work and cook at home.",
+        "Yes, I am busy."
+      ],
+      "part": 2
+    },
+    {
+      "id": "b2-u02-q29",
+      "level": "B2",
+      "module": "practice",
+      "topic": "past-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Pada saat saya tiba di gym, kelasnya sudah dimulai.",
+      "answer": [
+        "By the time I arrived at the gym, the class had already started",
+        "By the time I got to the gym, the class had already started",
+        "When I arrived at the gym, the class had already started"
+      ],
+      "part": 2
+    },
+    {
+      "id": "b2-u02-q30",
+      "level": "B2",
+      "module": "practice",
+      "topic": "past-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Kesehatan mental sama pentingnya dengan kesehatan fisik.",
+      "answer": [
+        "Mental health is as important as physical health",
+        "Mental health is just as important as physical health"
+      ],
+      "part": 2
+    },
+    {
+      "id": "b2-u02-q31",
+      "level": "B2",
+      "module": "practice",
+      "topic": "past-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Dia sudah berhenti merokok sebelum anaknya lahir.\"",
+      "words": [
+        "he",
+        "had",
+        "stopped",
+        "smoking",
+        "before",
+        "his",
+        "son",
+        "was",
+        "born",
+        "stop"
+      ],
+      "answer": "He had stopped smoking before his son was born.",
+      "part": 2
+    },
+    {
+      "id": "b2-u02-q32",
+      "level": "B2",
+      "module": "practice",
+      "topic": "past-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Dengarkan lalu tulis kalimatnya",
+      "audio": "A balanced diet can help prevent many diseases.",
+      "answer": [
+        "A balanced diet can help prevent many diseases",
+        "A balanced diet can help to prevent many diseases"
+      ],
+      "part": 2
+    },
+    {
+      "id": "b2-u02-q33",
+      "level": "B2",
+      "module": "practice",
+      "topic": "past-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "People who sit all day have a ___ lifestyle. (kurang gerak)",
+      "answer": [
+        "sedentary"
+      ],
+      "part": 2
+    },
+    {
+      "id": "b2-u02-q34",
+      "level": "B2",
+      "module": "practice",
+      "topic": "past-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "I had never exercised regularly until I joined a running club.",
+      "target": "I had never exercised regularly until I joined a running club.",
+      "part": 2
     }
   ]
 }

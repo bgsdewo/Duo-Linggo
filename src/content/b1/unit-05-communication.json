@@ -494,6 +494,141 @@
         "He said that he was busy"
       ],
       "part": 2
+    },
+    {
+      "id": "b1-u05-q27",
+      "level": "B1",
+      "module": "practice",
+      "topic": "reported-speech",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Kamu tidak dengar penjelasan dosen. Kalimat yang sopan:",
+      "options": [
+        "What?",
+        "Sorry, could you explain that again, please?",
+        "Repeat!"
+      ],
+      "answer": 1,
+      "part": 2
+    },
+    {
+      "id": "b1-u05-q28",
+      "level": "B1",
+      "module": "practice",
+      "topic": "reported-speech",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih tanggapan yang paling tepat",
+      "audio": "I'm sorry I'm late. The traffic was terrible.",
+      "answer": 2,
+      "options": [
+        "I'm late too.",
+        "Sorry for the traffic.",
+        "Don't worry. We've just started."
+      ],
+      "part": 2
+    },
+    {
+      "id": "b1-u05-q29",
+      "level": "B1",
+      "module": "practice",
+      "topic": "reported-speech",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Dia bilang dia akan datang besok.",
+      "answer": [
+        "He said he would come the next day",
+        "She said she would come the next day",
+        "He said that he would come the next day",
+        "She said that she would come the next day",
+        "He said he would come tomorrow",
+        "She said she would come tomorrow"
+      ],
+      "part": 2
+    },
+    {
+      "id": "b1-u05-q30",
+      "level": "B1",
+      "module": "practice",
+      "topic": "reported-speech",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Saya minta maaf atas kesalahpahaman itu.",
+      "answer": [
+        "I apologise for the misunderstanding",
+        "I apologize for the misunderstanding",
+        "I am sorry for the misunderstanding",
+        "I'm sorry for the misunderstanding",
+        "I'm sorry about the misunderstanding"
+      ],
+      "part": 2
+    },
+    {
+      "id": "b1-u05-q31",
+      "level": "B1",
+      "module": "practice",
+      "topic": "reported-speech",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Dia menyuruhku menunggu di luar.\"",
+      "words": [
+        "she",
+        "told",
+        "me",
+        "to",
+        "wait",
+        "outside",
+        "waiting"
+      ],
+      "answer": "She told me to wait outside.",
+      "part": 2
+    },
+    {
+      "id": "b1-u05-q32",
+      "level": "B1",
+      "module": "practice",
+      "topic": "reported-speech",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Dengarkan lalu tulis kalimatnya",
+      "audio": "He asked me whether I had finished the report.",
+      "answer": [
+        "He asked me whether I had finished the report",
+        "He asked me if I had finished the report"
+      ],
+      "part": 2
+    },
+    {
+      "id": "b1-u05-q33",
+      "level": "B1",
+      "module": "practice",
+      "topic": "reported-speech",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "Can you give me some ___ about choosing a university? (nasihat)",
+      "answer": [
+        "advice"
+      ],
+      "part": 2
+    },
+    {
+      "id": "b1-u05-q34",
+      "level": "B1",
+      "module": "practice",
+      "topic": "reported-speech",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "She told me that the meeting had been cancelled.",
+      "target": "She told me that the meeting had been cancelled.",
+      "part": 2
     }
   ]
 }

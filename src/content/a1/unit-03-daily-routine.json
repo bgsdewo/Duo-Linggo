@@ -495,6 +495,136 @@
         "My dad doesn't work on Sundays"
       ],
       "part": 2
+    },
+    {
+      "id": "a1-u03-q27",
+      "level": "A1",
+      "module": "practice",
+      "topic": "present-simple",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Temanmu bertanya \"What time do you get up?\" Jawaban yang tepat:",
+      "options": [
+        "At six o'clock.",
+        "On Monday.",
+        "In my room."
+      ],
+      "answer": 0,
+      "part": 2
+    },
+    {
+      "id": "a1-u03-q28",
+      "level": "A1",
+      "module": "practice",
+      "topic": "present-simple",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih tanggapan yang paling tepat",
+      "audio": "What do you usually do on Sundays?",
+      "answer": 1,
+      "options": [
+        "I am at school.",
+        "I usually visit my grandparents.",
+        "Yes, I usually do."
+      ],
+      "part": 2
+    },
+    {
+      "id": "a1-u03-q29",
+      "level": "A1",
+      "module": "practice",
+      "topic": "present-simple",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Saya mandi jam enam pagi.",
+      "answer": [
+        "I take a shower at six in the morning",
+        "I have a shower at six in the morning",
+        "I take a shower at 6 a.m.",
+        "I shower at six in the morning",
+        "I take a bath at six in the morning"
+      ],
+      "part": 2
+    },
+    {
+      "id": "a1-u03-q30",
+      "level": "A1",
+      "module": "practice",
+      "topic": "present-simple",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Dia (perempuan) tidak pernah terlambat.",
+      "answer": [
+        "She is never late",
+        "She's never late"
+      ],
+      "part": 2
+    },
+    {
+      "id": "a1-u03-q31",
+      "level": "A1",
+      "module": "practice",
+      "topic": "present-simple",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Saya pergi tidur jam sepuluh.\"",
+      "words": [
+        "I",
+        "go",
+        "to",
+        "bed",
+        "at",
+        "ten",
+        "goes"
+      ],
+      "answer": "I go to bed at ten.",
+      "part": 2
+    },
+    {
+      "id": "a1-u03-q32",
+      "level": "A1",
+      "module": "practice",
+      "topic": "present-simple",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Dengarkan lalu tulis kalimatnya",
+      "audio": "He has lunch at the office every day.",
+      "answer": [
+        "He has lunch at the office every day"
+      ],
+      "part": 2
+    },
+    {
+      "id": "a1-u03-q33",
+      "level": "A1",
+      "module": "practice",
+      "topic": "present-simple",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "I brush my ___ twice a day. (gigi)",
+      "answer": [
+        "teeth"
+      ],
+      "part": 2
+    },
+    {
+      "id": "a1-u03-q34",
+      "level": "A1",
+      "module": "practice",
+      "topic": "present-simple",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "I usually go to work by motorbike.",
+      "target": "I usually go to work by motorbike.",
+      "part": 2
     }
   ]
 }

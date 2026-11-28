@@ -499,6 +499,138 @@
         "This is the city in which I was born"
       ],
       "part": 2
+    },
+    {
+      "id": "b2-u03-q27",
+      "level": "B2",
+      "module": "practice",
+      "topic": "relative-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Kamu menemukan berita viral tanpa sumber. Tindakan terbaik:",
+      "options": [
+        "Share it immediately.",
+        "Check whether reliable sources report it.",
+        "Believe it because it's popular."
+      ],
+      "answer": 1,
+      "part": 2
+    },
+    {
+      "id": "b2-u03-q28",
+      "level": "B2",
+      "module": "practice",
+      "topic": "relative-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih tanggapan yang paling tepat",
+      "audio": "Where do you usually get your news?",
+      "answer": 0,
+      "options": [
+        "Mostly from news apps that I trust.",
+        "The news was yesterday.",
+        "Yes, I get it."
+      ],
+      "part": 2
+    },
+    {
+      "id": "b2-u03-q29",
+      "level": "B2",
+      "module": "practice",
+      "topic": "relative-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Wartawan yang mewawancarai menteri itu memenangkan penghargaan.",
+      "answer": [
+        "The journalist who interviewed the minister won an award",
+        "The journalist who interviewed the minister has won an award",
+        "The reporter who interviewed the minister won an award"
+      ],
+      "part": 2
+    },
+    {
+      "id": "b2-u03-q30",
+      "level": "B2",
+      "module": "practice",
+      "topic": "relative-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Media sosial, yang dipakai miliaran orang, memengaruhi opini publik.",
+      "answer": [
+        "Social media, which is used by billions of people, influences public opinion",
+        "Social media, which billions of people use, influences public opinion",
+        "Social media, which is used by billions of people, affects public opinion"
+      ],
+      "part": 2
+    },
+    {
+      "id": "b2-u03-q31",
+      "level": "B2",
+      "module": "practice",
+      "topic": "relative-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Ini situs tempat aku membaca berita itu.\"",
+      "words": [
+        "this",
+        "is",
+        "the",
+        "website",
+        "where",
+        "I",
+        "read",
+        "the",
+        "news",
+        "which"
+      ],
+      "answer": "This is the website where I read the news.",
+      "part": 2
+    },
+    {
+      "id": "b2-u03-q32",
+      "level": "B2",
+      "module": "practice",
+      "topic": "relative-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Dengarkan lalu tulis kalimatnya",
+      "audio": "Misleading headlines are designed to attract clicks.",
+      "answer": [
+        "Misleading headlines are designed to attract clicks"
+      ],
+      "part": 2
+    },
+    {
+      "id": "b2-u03-q33",
+      "level": "B2",
+      "module": "practice",
+      "topic": "relative-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "A news article that only shows one side has a strong ___. (keberpihakan)",
+      "answer": [
+        "bias"
+      ],
+      "part": 2
+    },
+    {
+      "id": "b2-u03-q34",
+      "level": "B2",
+      "module": "practice",
+      "topic": "relative-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "I always check the source before I share an article.",
+      "target": "I always check the source before I share an article.",
+      "part": 2
     }
   ]
 }

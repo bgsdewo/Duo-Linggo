@@ -508,6 +508,141 @@
         "This policy will probably fail"
       ],
       "part": 2
+    },
+    {
+      "id": "c1-u04-q27",
+      "level": "C1",
+      "module": "practice",
+      "topic": "hedging",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Menanggapi argumen lawan secara akademik:",
+      "options": [
+        "You are totally wrong.",
+        "While this argument has some merit, it overlooks the cost.",
+        "That is a stupid idea."
+      ],
+      "answer": 1,
+      "part": 2
+    },
+    {
+      "id": "c1-u04-q28",
+      "level": "C1",
+      "module": "practice",
+      "topic": "hedging",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih tanggapan yang paling tepat",
+      "audio": "Do you think social media does more harm than good?",
+      "answer": 0,
+      "options": [
+        "To some extent, yes, although it depends on how it is used.",
+        "Social media harmed.",
+        "Yes, more good harm."
+      ],
+      "part": 2
+    },
+    {
+      "id": "c1-u04-q29",
+      "level": "C1",
+      "module": "practice",
+      "topic": "hedging",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Bisa dikatakan bahwa kebijakan itu sebagian besar berhasil.",
+      "answer": [
+        "It could be argued that the policy was largely successful",
+        "It could be argued that the policy has been largely successful",
+        "Arguably, the policy was largely successful",
+        "Arguably, the policy has been largely successful"
+      ],
+      "part": 2
+    },
+    {
+      "id": "c1-u04-q30",
+      "level": "C1",
+      "module": "practice",
+      "topic": "hedging",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Saya mengakui bahwa rencananya memiliki beberapa kelemahan.",
+      "answer": [
+        "I concede that the plan has some weaknesses",
+        "I admit that the plan has some weaknesses",
+        "I acknowledge that the plan has some weaknesses",
+        "I concede that the plan has some flaws",
+        "I admit that the plan has some flaws"
+      ],
+      "part": 2
+    },
+    {
+      "id": "c1-u04-q31",
+      "level": "C1",
+      "module": "practice",
+      "topic": "hedging",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Anak muda cenderung lebih cepat beradaptasi.\"",
+      "words": [
+        "young",
+        "people",
+        "tend",
+        "to",
+        "adapt",
+        "more",
+        "quickly",
+        "tends"
+      ],
+      "answer": "Young people tend to adapt more quickly.",
+      "part": 2
+    },
+    {
+      "id": "c1-u04-q32",
+      "level": "C1",
+      "module": "practice",
+      "topic": "hedging",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Dengarkan lalu tulis kalimatnya",
+      "audio": "There is some evidence that this approach may reduce costs.",
+      "answer": [
+        "There is some evidence that this approach may reduce costs",
+        "There's some evidence that this approach may reduce costs"
+      ],
+      "part": 2
+    },
+    {
+      "id": "c1-u04-q33",
+      "level": "C1",
+      "module": "practice",
+      "topic": "hedging",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "A good essay addresses the main ___ before reaching a conclusion. (argumen tandingan)",
+      "answer": [
+        "counterargument",
+        "counter-argument"
+      ],
+      "part": 2
+    },
+    {
+      "id": "c1-u04-q34",
+      "level": "C1",
+      "module": "practice",
+      "topic": "hedging",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "It could be argued that the benefits outweigh the risks.",
+      "target": "It could be argued that the benefits outweigh the risks.",
+      "part": 2
     }
   ]
 }

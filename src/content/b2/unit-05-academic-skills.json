@@ -506,6 +506,142 @@
         "Some students prefer exams while others prefer essays"
       ],
       "part": 2
+    },
+    {
+      "id": "b2-u05-q27",
+      "level": "B2",
+      "module": "practice",
+      "topic": "linking-words",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Kalimat pembuka esai IELTS yang paling akademik:",
+      "options": [
+        "Nowadays, everyone knows that technology is very very important.",
+        "It is widely argued that technology has transformed education.",
+        "Technology is good and bad, I think."
+      ],
+      "answer": 1,
+      "part": 2
+    },
+    {
+      "id": "b2-u05-q28",
+      "level": "B2",
+      "module": "practice",
+      "topic": "linking-words",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih tanggapan yang paling tepat",
+      "audio": "Could you summarise the main argument of the article?",
+      "answer": 0,
+      "options": [
+        "The author argues that online learning increases access but reduces interaction.",
+        "The article was long.",
+        "Yes, I could."
+      ],
+      "part": 2
+    },
+    {
+      "id": "b2-u05-q29",
+      "level": "B2",
+      "module": "practice",
+      "topic": "linking-words",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Meskipun mahal, kuliah di luar negeri memberi banyak manfaat.",
+      "answer": [
+        "Although it is expensive, studying abroad offers many benefits",
+        "Although it is expensive, studying abroad has many benefits",
+        "Despite the cost, studying abroad offers many benefits",
+        "Despite the cost, studying abroad has many benefits",
+        "Even though it is expensive, studying abroad has many benefits"
+      ],
+      "part": 2
+    },
+    {
+      "id": "b2-u05-q30",
+      "level": "B2",
+      "module": "practice",
+      "topic": "linking-words",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Akibatnya, banyak mahasiswa bekerja paruh waktu.",
+      "answer": [
+        "As a result, many students work part-time",
+        "As a result, many students work part time",
+        "Consequently, many students work part-time",
+        "Consequently, many students work part time"
+      ],
+      "part": 2
+    },
+    {
+      "id": "b2-u05-q31",
+      "level": "B2",
+      "module": "practice",
+      "topic": "linking-words",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Namun, ada sedikit bukti yang mendukung klaim ini.\"",
+      "words": [
+        "however",
+        "there",
+        "is",
+        "little",
+        "evidence",
+        "to",
+        "support",
+        "this",
+        "claim",
+        "although"
+      ],
+      "answer": "However, there is little evidence to support this claim.",
+      "part": 2
+    },
+    {
+      "id": "b2-u05-q32",
+      "level": "B2",
+      "module": "practice",
+      "topic": "linking-words",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Dengarkan lalu tulis kalimatnya",
+      "audio": "Furthermore, the study was based on a small sample.",
+      "answer": [
+        "Furthermore, the study was based on a small sample",
+        "Furthermore the study was based on a small sample"
+      ],
+      "part": 2
+    },
+    {
+      "id": "b2-u05-q33",
+      "level": "B2",
+      "module": "practice",
+      "topic": "linking-words",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "The results showed a ___ increase in test scores. (signifikan)",
+      "answer": [
+        "significant"
+      ],
+      "part": 2
+    },
+    {
+      "id": "b2-u05-q34",
+      "level": "B2",
+      "module": "practice",
+      "topic": "linking-words",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "Although online learning is flexible, it requires strong self-discipline.",
+      "target": "Although online learning is flexible, it requires strong self-discipline.",
+      "part": 2
     }
   ]
 }

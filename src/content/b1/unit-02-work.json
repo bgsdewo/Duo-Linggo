@@ -504,6 +504,143 @@
         "What were you doing at 9 p.m. last night"
       ],
       "part": 2
+    },
+    {
+      "id": "b1-u02-q27",
+      "level": "B1",
+      "module": "practice",
+      "topic": "past-continuous",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Di wawancara kerja, jawaban terbaik untuk \"Why do you want this job?\"",
+      "options": [
+        "Because I need money.",
+        "Because I want to grow my skills in a company I admire.",
+        "I don't know."
+      ],
+      "answer": 1,
+      "part": 2
+    },
+    {
+      "id": "b1-u02-q28",
+      "level": "B1",
+      "module": "practice",
+      "topic": "past-continuous",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih tanggapan yang paling tepat",
+      "audio": "Can you tell me about your previous experience?",
+      "answer": 1,
+      "options": [
+        "I was experience.",
+        "I worked as a sales assistant for two years.",
+        "Yes, I can tell you."
+      ],
+      "part": 2
+    },
+    {
+      "id": "b1-u02-q29",
+      "level": "B1",
+      "module": "practice",
+      "topic": "past-continuous",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Saya sedang bekerja di bank ketika saya memutuskan untuk kuliah lagi.",
+      "answer": [
+        "I was working at a bank when I decided to study again",
+        "I was working in a bank when I decided to study again",
+        "I was working at a bank when I decided to go back to university",
+        "I was working in a bank when I decided to go back to university"
+      ],
+      "part": 2
+    },
+    {
+      "id": "b1-u02-q30",
+      "level": "B1",
+      "module": "practice",
+      "topic": "past-continuous",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Dia bertanggung jawab atas tim pemasaran.",
+      "answer": [
+        "She is responsible for the marketing team",
+        "He is responsible for the marketing team",
+        "She's responsible for the marketing team",
+        "He's responsible for the marketing team",
+        "She is in charge of the marketing team",
+        "He is in charge of the marketing team"
+      ],
+      "part": 2
+    },
+    {
+      "id": "b1-u02-q31",
+      "level": "B1",
+      "module": "practice",
+      "topic": "past-continuous",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Rekan kerjaku sedang menelepon saat aku datang.\"",
+      "words": [
+        "my",
+        "colleague",
+        "was",
+        "making",
+        "a",
+        "call",
+        "when",
+        "I",
+        "arrived",
+        "made"
+      ],
+      "answer": "My colleague was making a call when I arrived.",
+      "part": 2
+    },
+    {
+      "id": "b1-u02-q32",
+      "level": "B1",
+      "module": "practice",
+      "topic": "past-continuous",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Dengarkan lalu tulis kalimatnya",
+      "audio": "She was promoted after three years in the company.",
+      "answer": [
+        "She was promoted after three years in the company"
+      ],
+      "part": 2
+    },
+    {
+      "id": "b1-u02-q33",
+      "level": "B1",
+      "module": "practice",
+      "topic": "past-continuous",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "He decided to ___ because the job was too stressful. (mengundurkan diri)",
+      "answer": [
+        "resign",
+        "quit"
+      ],
+      "part": 2
+    },
+    {
+      "id": "b1-u02-q34",
+      "level": "B1",
+      "module": "practice",
+      "topic": "past-continuous",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "I was working as a teacher when I decided to change my career.",
+      "target": "I was working as a teacher when I decided to change my career.",
+      "part": 2
     }
   ]
 }

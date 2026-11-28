@@ -495,6 +495,138 @@
         "This coffee is grown in Aceh"
       ],
       "part": 2
+    },
+    {
+      "id": "b1-u03-q27",
+      "level": "B1",
+      "module": "practice",
+      "topic": "passive",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "HP-mu lambat. Saran teman yang paling masuk akal:",
+      "options": [
+        "You should update the software.",
+        "You should eat the battery.",
+        "You should be updated."
+      ],
+      "answer": 0,
+      "part": 2
+    },
+    {
+      "id": "b1-u03-q28",
+      "level": "B1",
+      "module": "practice",
+      "topic": "passive",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih tanggapan yang paling tepat",
+      "audio": "Has your laptop been repaired yet?",
+      "answer": 2,
+      "options": [
+        "Yes, I repair it.",
+        "No, it repairs.",
+        "Yes, it was fixed yesterday."
+      ],
+      "part": 2
+    },
+    {
+      "id": "b1-u03-q29",
+      "level": "B1",
+      "module": "practice",
+      "topic": "passive",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Aplikasi ini dibuat oleh mahasiswa Indonesia.",
+      "answer": [
+        "This app was made by Indonesian students",
+        "This app was created by Indonesian students",
+        "This app was developed by Indonesian students",
+        "This application was made by Indonesian students"
+      ],
+      "part": 2
+    },
+    {
+      "id": "b1-u03-q30",
+      "level": "B1",
+      "module": "practice",
+      "topic": "passive",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Kata sandi harus diganti setiap tiga bulan.",
+      "answer": [
+        "Passwords must be changed every three months",
+        "The password must be changed every three months",
+        "Passwords should be changed every three months",
+        "The password should be changed every three months"
+      ],
+      "part": 2
+    },
+    {
+      "id": "b1-u03-q31",
+      "level": "B1",
+      "module": "practice",
+      "topic": "passive",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Jutaan foto diunggah setiap hari.\"",
+      "words": [
+        "millions",
+        "of",
+        "photos",
+        "are",
+        "uploaded",
+        "every",
+        "day",
+        "upload"
+      ],
+      "answer": "Millions of photos are uploaded every day.",
+      "part": 2
+    },
+    {
+      "id": "b1-u03-q32",
+      "level": "B1",
+      "module": "practice",
+      "topic": "passive",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Dengarkan lalu tulis kalimatnya",
+      "audio": "Your data is protected by a strong password.",
+      "answer": [
+        "Your data is protected by a strong password"
+      ],
+      "part": 2
+    },
+    {
+      "id": "b1-u03-q33",
+      "level": "B1",
+      "module": "practice",
+      "topic": "passive",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "My phone ___ is almost empty. I need to charge it. (baterai)",
+      "answer": [
+        "battery"
+      ],
+      "part": 2
+    },
+    {
+      "id": "b1-u03-q34",
+      "level": "B1",
+      "module": "practice",
+      "topic": "passive",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "The first smartphone was released in the nineteen nineties.",
+      "target": "The first smartphone was released in the nineteen nineties.",
+      "part": 2
     }
   ]
 }

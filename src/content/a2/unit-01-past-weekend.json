@@ -488,6 +488,135 @@
         "I met an old friend two days ago"
       ],
       "part": 2
+    },
+    {
+      "id": "a2-u01-q27",
+      "level": "A2",
+      "module": "practice",
+      "topic": "past-simple",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"How was your weekend?\" Jawaban yang paling tepat:",
+      "options": [
+        "It is great.",
+        "It was great, thanks.",
+        "I go to the beach."
+      ],
+      "answer": 1,
+      "part": 2
+    },
+    {
+      "id": "a2-u01-q28",
+      "level": "A2",
+      "module": "practice",
+      "topic": "past-simple",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih tanggapan yang paling tepat",
+      "audio": "What did you do last night?",
+      "answer": 1,
+      "options": [
+        "I watch TV.",
+        "I watched a film with my sister.",
+        "I will watch a film."
+      ],
+      "part": 2
+    },
+    {
+      "id": "a2-u01-q29",
+      "level": "A2",
+      "module": "practice",
+      "topic": "past-simple",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Kami tidak pergi ke mana-mana akhir pekan lalu.",
+      "answer": [
+        "We did not go anywhere last weekend",
+        "We didn't go anywhere last weekend"
+      ],
+      "part": 2
+    },
+    {
+      "id": "a2-u01-q30",
+      "level": "A2",
+      "module": "practice",
+      "topic": "past-simple",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Kapan kamu mulai belajar bahasa Inggris?",
+      "answer": [
+        "When did you start learning English",
+        "When did you start studying English",
+        "When did you begin learning English",
+        "When did you start to learn English"
+      ],
+      "part": 2
+    },
+    {
+      "id": "a2-u01-q31",
+      "level": "A2",
+      "module": "practice",
+      "topic": "past-simple",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Saya kehilangan dompet kemarin.\"",
+      "words": [
+        "I",
+        "lost",
+        "my",
+        "wallet",
+        "yesterday",
+        "lose"
+      ],
+      "answer": "I lost my wallet yesterday.",
+      "part": 2
+    },
+    {
+      "id": "a2-u01-q32",
+      "level": "A2",
+      "module": "practice",
+      "topic": "past-simple",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Dengarkan lalu tulis kalimatnya",
+      "audio": "We had a picnic by the lake.",
+      "answer": [
+        "We had a picnic by the lake"
+      ],
+      "part": 2
+    },
+    {
+      "id": "a2-u01-q33",
+      "level": "A2",
+      "module": "practice",
+      "topic": "past-simple",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "Last year I ___ (travel) to Yogyakarta by train.",
+      "answer": [
+        "travelled",
+        "traveled"
+      ],
+      "part": 2
+    },
+    {
+      "id": "a2-u01-q34",
+      "level": "A2",
+      "module": "practice",
+      "topic": "past-simple",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "Last Saturday I went to the cinema with my friends.",
+      "target": "Last Saturday I went to the cinema with my friends.",
+      "part": 2
     }
   ]
 }

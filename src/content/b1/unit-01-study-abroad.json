@@ -505,6 +505,141 @@
         "If I don't get a scholarship, I'll work first"
       ],
       "part": 2
+    },
+    {
+      "id": "b1-u01-q27",
+      "level": "B1",
+      "module": "practice",
+      "topic": "first-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Email ke kampus: kalimat pembuka yang paling tepat?",
+      "options": [
+        "Hey, give me info!",
+        "Dear Admissions Office, I am writing to ask about the application process.",
+        "Hi bro, what's up?"
+      ],
+      "answer": 1,
+      "part": 2
+    },
+    {
+      "id": "b1-u01-q28",
+      "level": "B1",
+      "module": "practice",
+      "topic": "first-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih tanggapan yang paling tepat",
+      "audio": "What will you do if your visa is delayed?",
+      "answer": 0,
+      "options": [
+        "If it is delayed, I'll start in the next intake.",
+        "I delayed my visa.",
+        "Yes, it will."
+      ],
+      "part": 2
+    },
+    {
+      "id": "b1-u01-q29",
+      "level": "B1",
+      "module": "practice",
+      "topic": "first-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Batas waktu pendaftarannya tanggal 30 Juni.",
+      "answer": [
+        "The application deadline is 30 June",
+        "The application deadline is June 30",
+        "The deadline for applications is 30 June",
+        "The deadline for applications is June 30",
+        "The application deadline is on 30 June",
+        "The application deadline is on June 30"
+      ],
+      "part": 2
+    },
+    {
+      "id": "b1-u01-q30",
+      "level": "B1",
+      "module": "practice",
+      "topic": "first-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Saya membutuhkan skor IELTS minimal 6.5.",
+      "answer": [
+        "I need an IELTS score of at least 6.5",
+        "I need a minimum IELTS score of 6.5",
+        "I need at least 6.5 in IELTS"
+      ],
+      "part": 2
+    },
+    {
+      "id": "b1-u01-q31",
+      "level": "B1",
+      "module": "practice",
+      "topic": "first-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Jika aku diterima, aku akan pindah ke Melbourne.\"",
+      "words": [
+        "if",
+        "I",
+        "am",
+        "accepted",
+        "I",
+        "will",
+        "move",
+        "to",
+        "Melbourne",
+        "moved"
+      ],
+      "answer": "If I am accepted, I will move to Melbourne.",
+      "part": 2
+    },
+    {
+      "id": "b1-u01-q32",
+      "level": "B1",
+      "module": "practice",
+      "topic": "first-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Dengarkan lalu tulis kalimatnya",
+      "audio": "Students must submit two reference letters.",
+      "answer": [
+        "Students must submit two reference letters"
+      ],
+      "part": 2
+    },
+    {
+      "id": "b1-u01-q33",
+      "level": "B1",
+      "module": "practice",
+      "topic": "first-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "A ___ is money given to students to pay for their studies. (beasiswa)",
+      "answer": [
+        "scholarship"
+      ],
+      "part": 2
+    },
+    {
+      "id": "b1-u01-q34",
+      "level": "B1",
+      "module": "practice",
+      "topic": "first-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "If I get a scholarship, I will study engineering abroad.",
+      "target": "If I get a scholarship, I will study engineering abroad.",
+      "part": 2
     }
   ]
 }

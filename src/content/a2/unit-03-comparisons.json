@@ -495,6 +495,136 @@
         "Trains are faster than buses"
       ],
       "part": 2
+    },
+    {
+      "id": "a2-u03-q27",
+      "level": "A2",
+      "module": "practice",
+      "topic": "comparatives",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Kamu membandingkan dua HP. Kalimat yang benar:",
+      "options": [
+        "This phone is more cheap than that one.",
+        "This phone is cheaper than that one.",
+        "This phone is cheapest than that one."
+      ],
+      "answer": 1,
+      "part": 2
+    },
+    {
+      "id": "a2-u03-q28",
+      "level": "A2",
+      "module": "practice",
+      "topic": "comparatives",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih tanggapan yang paling tepat",
+      "audio": "Which city do you prefer, Jakarta or Bandung?",
+      "answer": 0,
+      "options": [
+        "I prefer Bandung because it's cooler.",
+        "Jakarta is the city.",
+        "Yes, I prefer it."
+      ],
+      "part": 2
+    },
+    {
+      "id": "a2-u03-q29",
+      "level": "A2",
+      "module": "practice",
+      "topic": "comparatives",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Bandung lebih sejuk daripada Jakarta.",
+      "answer": [
+        "Bandung is cooler than Jakarta"
+      ],
+      "part": 2
+    },
+    {
+      "id": "a2-u03-q30",
+      "level": "A2",
+      "module": "practice",
+      "topic": "comparatives",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Ini restoran termahal di kota ini.",
+      "answer": [
+        "This is the most expensive restaurant in this city",
+        "This is the most expensive restaurant in the city",
+        "This is the most expensive restaurant in town"
+      ],
+      "part": 2
+    },
+    {
+      "id": "a2-u03-q31",
+      "level": "A2",
+      "module": "practice",
+      "topic": "comparatives",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Rumahku tidak sebesar rumahmu.\"",
+      "words": [
+        "my",
+        "house",
+        "is",
+        "not",
+        "as",
+        "big",
+        "as",
+        "yours",
+        "bigger"
+      ],
+      "answer": "My house is not as big as yours.",
+      "part": 2
+    },
+    {
+      "id": "a2-u03-q32",
+      "level": "A2",
+      "module": "practice",
+      "topic": "comparatives",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Dengarkan lalu tulis kalimatnya",
+      "audio": "Living in the city is more convenient but more stressful.",
+      "answer": [
+        "Living in the city is more convenient but more stressful",
+        "Living in the city is more convenient, but more stressful"
+      ],
+      "part": 2
+    },
+    {
+      "id": "a2-u03-q33",
+      "level": "A2",
+      "module": "practice",
+      "topic": "comparatives",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "A train is usually ___ (fast) than a bus.",
+      "answer": [
+        "faster"
+      ],
+      "part": 2
+    },
+    {
+      "id": "a2-u03-q34",
+      "level": "A2",
+      "module": "practice",
+      "topic": "comparatives",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "My hometown is quieter and greener than the capital.",
+      "target": "My hometown is quieter and greener than the capital.",
+      "part": 2
     }
   ]
 }

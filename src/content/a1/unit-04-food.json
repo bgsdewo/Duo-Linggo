@@ -492,6 +492,139 @@
         "I'd like an apple and some bananas"
       ],
       "part": 2
+    },
+    {
+      "id": "a1-u04-q27",
+      "level": "A1",
+      "module": "practice",
+      "topic": "articles-some-any",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Di restoran, pelayan bertanya \"What would you like?\" Jawaban sopan:",
+      "options": [
+        "Give me rice.",
+        "I'd like fried rice, please.",
+        "Rice!"
+      ],
+      "answer": 1,
+      "part": 2
+    },
+    {
+      "id": "a1-u04-q28",
+      "level": "A1",
+      "module": "practice",
+      "topic": "articles-some-any",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih tanggapan yang paling tepat",
+      "audio": "Would you like something to drink?",
+      "answer": 2,
+      "options": [
+        "I'm not hungry.",
+        "Yes, I eat.",
+        "Yes, an iced tea, please."
+      ],
+      "part": 2
+    },
+    {
+      "id": "a1-u04-q29",
+      "level": "A1",
+      "module": "practice",
+      "topic": "articles-some-any",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Saya tidak makan daging.",
+      "answer": [
+        "I do not eat meat",
+        "I don't eat meat"
+      ],
+      "part": 2
+    },
+    {
+      "id": "a1-u04-q30",
+      "level": "A1",
+      "module": "practice",
+      "topic": "articles-some-any",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Boleh saya minta tagihannya?",
+      "answer": [
+        "Can I have the bill",
+        "Can I have the bill, please",
+        "Could I have the bill",
+        "Could I have the bill, please",
+        "May I have the bill",
+        "Can I have the check",
+        "Could I have the check"
+      ],
+      "part": 2
+    },
+    {
+      "id": "a1-u04-q31",
+      "level": "A1",
+      "module": "practice",
+      "topic": "articles-some-any",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Saya ingin secangkir kopi.\"",
+      "words": [
+        "I",
+        "would",
+        "like",
+        "a",
+        "cup",
+        "of",
+        "coffee",
+        "cups"
+      ],
+      "answer": "I would like a cup of coffee.",
+      "part": 2
+    },
+    {
+      "id": "a1-u04-q32",
+      "level": "A1",
+      "module": "practice",
+      "topic": "articles-some-any",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Dengarkan lalu tulis kalimatnya",
+      "audio": "This soup is too spicy for me.",
+      "answer": [
+        "This soup is too spicy for me"
+      ],
+      "part": 2
+    },
+    {
+      "id": "a1-u04-q33",
+      "level": "A1",
+      "module": "practice",
+      "topic": "articles-some-any",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "I'm ___. Can I have some water? (haus)",
+      "answer": [
+        "thirsty"
+      ],
+      "part": 2
+    },
+    {
+      "id": "a1-u04-q34",
+      "level": "A1",
+      "module": "practice",
+      "topic": "articles-some-any",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "Can I have a glass of water, please?",
+      "target": "Can I have a glass of water, please?",
+      "part": 2
     }
   ]
 }

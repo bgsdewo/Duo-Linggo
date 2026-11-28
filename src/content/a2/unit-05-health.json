@@ -499,6 +499,134 @@
         "You should not stay up too late"
       ],
       "part": 2
+    },
+    {
+      "id": "a2-u05-q27",
+      "level": "A2",
+      "module": "practice",
+      "topic": "should-must",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Teman bilang \"I have a sore throat.\" Saran yang tepat:",
+      "options": [
+        "You should drink warm water.",
+        "You must eating ice cream.",
+        "You should to rest."
+      ],
+      "answer": 0,
+      "part": 2
+    },
+    {
+      "id": "a2-u05-q28",
+      "level": "A2",
+      "module": "practice",
+      "topic": "should-must",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih tanggapan yang paling tepat",
+      "audio": "What's the matter? You look pale.",
+      "answer": 1,
+      "options": [
+        "I'm fine, I looked pale.",
+        "I feel dizzy. I didn't sleep well.",
+        "Yes, I look."
+      ],
+      "part": 2
+    },
+    {
+      "id": "a2-u05-q29",
+      "level": "A2",
+      "module": "practice",
+      "topic": "should-must",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Saya sakit kepala sejak tadi pagi.",
+      "answer": [
+        "I have had a headache since this morning",
+        "I've had a headache since this morning"
+      ],
+      "part": 2
+    },
+    {
+      "id": "a2-u05-q30",
+      "level": "A2",
+      "module": "practice",
+      "topic": "should-must",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Kamu harus minum obat ini tiga kali sehari.",
+      "answer": [
+        "You must take this medicine three times a day",
+        "You have to take this medicine three times a day",
+        "You should take this medicine three times a day"
+      ],
+      "part": 2
+    },
+    {
+      "id": "a2-u05-q31",
+      "level": "A2",
+      "module": "practice",
+      "topic": "should-must",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Sebaiknya kamu tidak makan terlalu banyak gula.\"",
+      "words": [
+        "you",
+        "shouldn't",
+        "eat",
+        "too",
+        "much",
+        "sugar",
+        "many"
+      ],
+      "answer": "You shouldn't eat too much sugar.",
+      "part": 2
+    },
+    {
+      "id": "a2-u05-q32",
+      "level": "A2",
+      "module": "practice",
+      "topic": "should-must",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Dengarkan lalu tulis kalimatnya",
+      "audio": "Remember to drink plenty of water and get some rest.",
+      "answer": [
+        "Remember to drink plenty of water and get some rest"
+      ],
+      "part": 2
+    },
+    {
+      "id": "a2-u05-q33",
+      "level": "A2",
+      "module": "practice",
+      "topic": "should-must",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "I need to make an ___ with the dentist. (janji temu)",
+      "answer": [
+        "appointment"
+      ],
+      "part": 2
+    },
+    {
+      "id": "a2-u05-q34",
+      "level": "A2",
+      "module": "practice",
+      "topic": "should-must",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "I think you should see a doctor.",
+      "target": "I think you should see a doctor.",
+      "part": 2
     }
   ]
 }

@@ -508,6 +508,137 @@
         "If I was you, I would study every day"
       ],
       "part": 2
+    },
+    {
+      "id": "b2-u01-q27",
+      "level": "B2",
+      "module": "practice",
+      "topic": "second-third-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Paragraf esai: kalimat topik yang paling kuat?",
+      "options": [
+        "Education is good.",
+        "Free education can reduce inequality, but it is expensive for governments.",
+        "I think school is nice."
+      ],
+      "answer": 1,
+      "part": 2
+    },
+    {
+      "id": "b2-u01-q28",
+      "level": "B2",
+      "module": "practice",
+      "topic": "second-third-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih tanggapan yang paling tepat",
+      "audio": "What would you change if you were the minister of education?",
+      "answer": 0,
+      "options": [
+        "I would reduce class sizes and train more teachers.",
+        "I changed the minister.",
+        "If I am, I will."
+      ],
+      "part": 2
+    },
+    {
+      "id": "b2-u01-q29",
+      "level": "B2",
+      "module": "practice",
+      "topic": "second-third-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Jika pendidikan gratis, lebih banyak anak muda akan kuliah.",
+      "answer": [
+        "If education were free, more young people would go to university",
+        "If education was free, more young people would go to university",
+        "If education were free, more young people would study at university"
+      ],
+      "part": 2
+    },
+    {
+      "id": "b2-u01-q30",
+      "level": "B2",
+      "module": "practice",
+      "topic": "second-third-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Seandainya saya belajar lebih giat, saya pasti lulus.",
+      "answer": [
+        "If I had studied harder, I would have passed",
+        "If I had studied harder I would have passed"
+      ],
+      "part": 2
+    },
+    {
+      "id": "b2-u01-q31",
+      "level": "B2",
+      "module": "practice",
+      "topic": "second-third-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Kurikulum seharusnya lebih fokus pada keterampilan praktis.\"",
+      "words": [
+        "the",
+        "curriculum",
+        "should",
+        "focus",
+        "more",
+        "on",
+        "practical",
+        "skills",
+        "focusing"
+      ],
+      "answer": "The curriculum should focus more on practical skills.",
+      "part": 2
+    },
+    {
+      "id": "b2-u01-q32",
+      "level": "B2",
+      "module": "practice",
+      "topic": "second-third-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Dengarkan lalu tulis kalimatnya",
+      "audio": "Assessment should not depend only on final exams.",
+      "answer": [
+        "Assessment should not depend only on final exams",
+        "Assessment shouldn't depend only on final exams"
+      ],
+      "part": 2
+    },
+    {
+      "id": "b2-u01-q33",
+      "level": "B2",
+      "module": "practice",
+      "topic": "second-third-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "Learning only by memorising facts is called ___ learning. (hafalan)",
+      "answer": [
+        "rote"
+      ],
+      "part": 2
+    },
+    {
+      "id": "b2-u01-q34",
+      "level": "B2",
+      "module": "practice",
+      "topic": "second-third-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "If schools taught more practical skills, students would be better prepared for work.",
+      "target": "If schools taught more practical skills, students would be better prepared for work.",
+      "part": 2
     }
   ]
 }

@@ -505,6 +505,139 @@
         "Having completed his studies, he worked in Jakarta"
       ],
       "part": 2
+    },
+    {
+      "id": "c1-u05-q27",
+      "level": "C1",
+      "module": "practice",
+      "topic": "participle-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Participle clause yang benar:",
+      "options": [
+        "Having lived in Japan, she understands the culture well.",
+        "Having lived in Japan, the culture is understood.",
+        "Lived in Japan, she understands it."
+      ],
+      "answer": 0,
+      "part": 2
+    },
+    {
+      "id": "c1-u05-q28",
+      "level": "C1",
+      "module": "practice",
+      "topic": "participle-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih tanggapan yang paling tepat",
+      "audio": "How has globalisation affected your local culture?",
+      "answer": 2,
+      "options": [
+        "It globalised.",
+        "Yes, culture.",
+        "Western food has become popular, but traditional festivals remain strong."
+      ],
+      "part": 2
+    },
+    {
+      "id": "c1-u05-q29",
+      "level": "C1",
+      "module": "practice",
+      "topic": "participle-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Banyak tradisi lokal terancam hilang.",
+      "answer": [
+        "Many local traditions are in danger of disappearing",
+        "Many local traditions are at risk of disappearing",
+        "Many local traditions are threatened with extinction",
+        "Many local traditions are in danger of being lost",
+        "Many local traditions are at risk of being lost"
+      ],
+      "part": 2
+    },
+    {
+      "id": "c1-u05-q30",
+      "level": "C1",
+      "module": "practice",
+      "topic": "participle-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Tidak bisa berbahasa setempat, mereka merasa terasing.",
+      "answer": [
+        "Not speaking the local language, they felt isolated",
+        "Not knowing the local language, they felt isolated",
+        "Unable to speak the local language, they felt isolated"
+      ],
+      "part": 2
+    },
+    {
+      "id": "c1-u05-q31",
+      "level": "C1",
+      "module": "practice",
+      "topic": "participle-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Dibangun berabad-abad lalu, candi itu masih berdiri.\"",
+      "words": [
+        "built",
+        "centuries",
+        "ago",
+        "the",
+        "temple",
+        "still",
+        "stands",
+        "building"
+      ],
+      "answer": "Built centuries ago, the temple still stands.",
+      "part": 2
+    },
+    {
+      "id": "c1-u05-q32",
+      "level": "C1",
+      "module": "practice",
+      "topic": "participle-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Dengarkan lalu tulis kalimatnya",
+      "audio": "Many expats struggle to feel that they belong.",
+      "answer": [
+        "Many expats struggle to feel that they belong",
+        "Many expats struggle to feel they belong"
+      ],
+      "part": 2
+    },
+    {
+      "id": "c1-u05-q33",
+      "level": "C1",
+      "module": "practice",
+      "topic": "participle-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "The batik tradition is an important part of Indonesia's cultural ___. (warisan)",
+      "answer": [
+        "heritage"
+      ],
+      "part": 2
+    },
+    {
+      "id": "c1-u05-q34",
+      "level": "C1",
+      "module": "practice",
+      "topic": "participle-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "Having moved abroad, I learned to appreciate my own culture.",
+      "target": "Having moved abroad, I learned to appreciate my own culture.",
+      "part": 2
     }
   ]
 }

@@ -503,6 +503,136 @@
         "If not, we have to start from the beginning"
       ],
       "part": 2
+    },
+    {
+      "id": "c2-u04-q27",
+      "level": "C2",
+      "module": "practice",
+      "topic": "ellipsis-substitution",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Ringkasan yang paling ringkas (concise):",
+      "options": [
+        "In my personal opinion, I personally think that it is true.",
+        "I believe this is true.",
+        "I think, in my opinion, that this, in fact, is true."
+      ],
+      "answer": 1,
+      "part": 2
+    },
+    {
+      "id": "c2-u04-q28",
+      "level": "C2",
+      "module": "practice",
+      "topic": "ellipsis-substitution",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih tanggapan yang paling tepat",
+      "audio": "Will the results be published this year?",
+      "answer": 0,
+      "options": [
+        "I expect so, but nothing is confirmed.",
+        "I expect it.",
+        "The results will be."
+      ],
+      "part": 2
+    },
+    {
+      "id": "c2-u04-q29",
+      "level": "C2",
+      "module": "practice",
+      "topic": "ellipsis-substitution",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Petunjuknya ambigu, jadi banyak mahasiswa bingung.",
+      "answer": [
+        "The instructions were ambiguous, so many students were confused",
+        "The instructions were ambiguous so many students were confused",
+        "The instructions are ambiguous, so many students are confused"
+      ],
+      "part": 2
+    },
+    {
+      "id": "c2-u04-q30",
+      "level": "C2",
+      "module": "practice",
+      "topic": "ellipsis-substitution",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Laptop ini terlalu lambat; saya butuh yang baru.",
+      "answer": [
+        "This laptop is too slow; I need a new one",
+        "This laptop is too slow, I need a new one",
+        "This laptop is too slow. I need a new one"
+      ],
+      "part": 2
+    },
+    {
+      "id": "c2-u04-q31",
+      "level": "C2",
+      "module": "practice",
+      "topic": "ellipsis-substitution",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Dia berjanji membantu dan melakukannya.\"",
+      "words": [
+        "she",
+        "promised",
+        "to",
+        "help",
+        "and",
+        "did",
+        "so",
+        "it"
+      ],
+      "answer": "She promised to help and did so.",
+      "part": 2
+    },
+    {
+      "id": "c2-u04-q32",
+      "level": "C2",
+      "module": "practice",
+      "topic": "ellipsis-substitution",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Dengarkan lalu tulis kalimatnya",
+      "audio": "Remove any redundant words to make your writing more concise.",
+      "answer": [
+        "Remove any redundant words to make your writing more concise"
+      ],
+      "part": 2
+    },
+    {
+      "id": "c2-u04-q33",
+      "level": "C2",
+      "module": "practice",
+      "topic": "ellipsis-substitution",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "\"Is the exam difficult?\" \"I hope ___!\" (semoga tidak)",
+      "answer": [
+        "not"
+      ],
+      "part": 2
+    },
+    {
+      "id": "c2-u04-q34",
+      "level": "C2",
+      "module": "practice",
+      "topic": "ellipsis-substitution",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "Some students chose history, others economics.",
+      "target": "Some students chose history, others economics.",
+      "part": 2
     }
   ]
 }

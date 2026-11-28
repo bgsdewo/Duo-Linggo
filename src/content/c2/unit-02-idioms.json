@@ -504,6 +504,134 @@
         "Stop beating around the bush and tell the truth"
       ],
       "part": 2
+    },
+    {
+      "id": "c2-u02-q27",
+      "level": "C2",
+      "module": "practice",
+      "topic": "idioms",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Teman ragu-ragu menerima tawaran kerja. Kamu bilang ia…",
+      "options": [
+        "is on the fence",
+        "hits the nail on the head",
+        "gets the ball rolling"
+      ],
+      "answer": 0,
+      "part": 2
+    },
+    {
+      "id": "c2-u02-q28",
+      "level": "C2",
+      "module": "practice",
+      "topic": "idioms",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih tanggapan yang paling tepat",
+      "audio": "So, shall we get the ball rolling?",
+      "answer": 2,
+      "options": [
+        "The ball is rolling.",
+        "I don't play football.",
+        "Sure, let's start with the budget."
+      ],
+      "part": 2
+    },
+    {
+      "id": "c2-u02-q29",
+      "level": "C2",
+      "module": "practice",
+      "topic": "idioms",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Kehilangan pekerjaan itu ternyata merupakan hikmah.",
+      "answer": [
+        "Losing that job turned out to be a blessing in disguise",
+        "Losing that job was a blessing in disguise",
+        "Losing the job turned out to be a blessing in disguise"
+      ],
+      "part": 2
+    },
+    {
+      "id": "c2-u02-q30",
+      "level": "C2",
+      "module": "practice",
+      "topic": "idioms",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Media sosial adalah pedang bermata dua.",
+      "answer": [
+        "Social media is a double-edged sword"
+      ],
+      "part": 2
+    },
+    {
+      "id": "c2-u02-q31",
+      "level": "C2",
+      "module": "practice",
+      "topic": "idioms",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Jangan mengambil jalan pintas dalam pekerjaanmu.\"",
+      "words": [
+        "don't",
+        "cut",
+        "corners",
+        "in",
+        "your",
+        "work",
+        "corner"
+      ],
+      "answer": "Don't cut corners in your work.",
+      "part": 2
+    },
+    {
+      "id": "c2-u02-q32",
+      "level": "C2",
+      "module": "practice",
+      "topic": "idioms",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Dengarkan lalu tulis kalimatnya",
+      "audio": "These problems are only the tip of the iceberg.",
+      "answer": [
+        "These problems are only the tip of the iceberg",
+        "These problems are just the tip of the iceberg"
+      ],
+      "part": 2
+    },
+    {
+      "id": "c2-u02-q33",
+      "level": "C2",
+      "module": "practice",
+      "topic": "idioms",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "You hit the nail on the ___! That's exactly the problem.",
+      "answer": [
+        "head"
+      ],
+      "part": 2
+    },
+    {
+      "id": "c2-u02-q34",
+      "level": "C2",
+      "module": "practice",
+      "topic": "idioms",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "Moving abroad was a blessing in disguise for my career.",
+      "target": "Moving abroad was a blessing in disguise for my career.",
+      "part": 2
     }
   ]
 }

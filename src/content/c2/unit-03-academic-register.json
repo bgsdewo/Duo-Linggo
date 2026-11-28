@@ -496,6 +496,135 @@
         "The decrease in oil prices affected the economy"
       ],
       "part": 2
+    },
+    {
+      "id": "c2-u03-q27",
+      "level": "C2",
+      "module": "practice",
+      "topic": "nominalisation",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Versi paling akademik dari \"Cities grew fast, so pollution got worse\":",
+      "options": [
+        "The rapid growth of cities has exacerbated pollution.",
+        "Cities grew fast and pollution was worse.",
+        "Because cities grew, pollution got badder."
+      ],
+      "answer": 0,
+      "part": 2
+    },
+    {
+      "id": "c2-u03-q28",
+      "level": "C2",
+      "module": "practice",
+      "topic": "nominalisation",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih tanggapan yang paling tepat",
+      "audio": "What are the salient features of the data?",
+      "answer": 1,
+      "options": [
+        "The data are salient.",
+        "There is a sharp rise in 2020, followed by a gradual decline.",
+        "Yes, they are features."
+      ],
+      "part": 2
+    },
+    {
+      "id": "c2-u03-q29",
+      "level": "C2",
+      "module": "practice",
+      "topic": "nominalisation",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Peningkatan pesat penggunaan ponsel telah mengubah komunikasi.",
+      "answer": [
+        "The rapid increase in mobile phone use has changed communication",
+        "The rapid increase in mobile phone use has transformed communication",
+        "The rapid rise in mobile phone use has changed communication",
+        "The rapid rise in mobile phone use has transformed communication",
+        "The rapid increase in the use of mobile phones has changed communication"
+      ],
+      "part": 2
+    },
+    {
+      "id": "c2-u03-q30",
+      "level": "C2",
+      "module": "practice",
+      "topic": "nominalisation",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Ada ketidaksesuaian antara kedua laporan itu.",
+      "answer": [
+        "There is a discrepancy between the two reports",
+        "There is a discrepancy between both reports"
+      ],
+      "part": 2
+    },
+    {
+      "id": "c2-u03-q31",
+      "level": "C2",
+      "module": "practice",
+      "topic": "nominalisation",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Teori ini kurang didukung bukti empiris.\"",
+      "words": [
+        "this",
+        "theory",
+        "lacks",
+        "empirical",
+        "support",
+        "empire"
+      ],
+      "answer": "This theory lacks empirical support.",
+      "part": 2
+    },
+    {
+      "id": "c2-u03-q32",
+      "level": "C2",
+      "module": "practice",
+      "topic": "nominalisation",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Dengarkan lalu tulis kalimatnya",
+      "audio": "The proliferation of fake news is a serious concern.",
+      "answer": [
+        "The proliferation of fake news is a serious concern"
+      ],
+      "part": 2
+    },
+    {
+      "id": "c2-u03-q33",
+      "level": "C2",
+      "module": "practice",
+      "topic": "nominalisation",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "Planting trees can help ___ the effects of climate change. (mengurangi dampak)",
+      "answer": [
+        "mitigate"
+      ],
+      "part": 2
+    },
+    {
+      "id": "c2-u03-q34",
+      "level": "C2",
+      "module": "practice",
+      "topic": "nominalisation",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "The expansion of the city has led to a significant rise in pollution.",
+      "target": "The expansion of the city has led to a significant rise in pollution.",
+      "part": 2
     }
   ]
 }

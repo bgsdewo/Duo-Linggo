@@ -501,6 +501,141 @@
         "They might have got stuck in traffic"
       ],
       "part": 2
+    },
+    {
+      "id": "b2-u04-q27",
+      "level": "B2",
+      "module": "practice",
+      "topic": "modals-deduction",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Jalanan macet total dan semua orang membunyikan klakson. Kesimpulan logis:",
+      "options": [
+        "There must be an accident ahead.",
+        "There can't be any traffic.",
+        "It might be empty."
+      ],
+      "answer": 0,
+      "part": 2
+    },
+    {
+      "id": "b2-u04-q28",
+      "level": "B2",
+      "module": "practice",
+      "topic": "modals-deduction",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih tanggapan yang paling tepat",
+      "audio": "Why is the city centre so quiet today?",
+      "answer": 2,
+      "options": [
+        "It must quiet.",
+        "Yes, it is quiet.",
+        "It might be because of the public holiday."
+      ],
+      "part": 2
+    },
+    {
+      "id": "b2-u04-q29",
+      "level": "B2",
+      "module": "practice",
+      "topic": "modals-deduction",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Perumahan yang terjangkau sangat sulit ditemukan di kota besar.",
+      "answer": [
+        "Affordable housing is very hard to find in big cities",
+        "Affordable housing is very difficult to find in big cities",
+        "It is very hard to find affordable housing in big cities"
+      ],
+      "part": 2
+    },
+    {
+      "id": "b2-u04-q30",
+      "level": "B2",
+      "module": "practice",
+      "topic": "modals-deduction",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Dia pasti sudah berangkat; mobilnya tidak ada.",
+      "answer": [
+        "He must have left; his car is not here",
+        "She must have left; her car is not here",
+        "He must have left; his car isn't here",
+        "She must have left; her car isn't here",
+        "He must have left, his car is not here",
+        "She must have left, her car is not here",
+        "He must have left; his car is gone",
+        "She must have left; her car is gone"
+      ],
+      "part": 2
+    },
+    {
+      "id": "b2-u04-q31",
+      "level": "B2",
+      "module": "practice",
+      "topic": "modals-deduction",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Kota ini butuh transportasi umum yang lebih baik.\"",
+      "words": [
+        "the",
+        "city",
+        "needs",
+        "better",
+        "public",
+        "transport",
+        "good"
+      ],
+      "answer": "The city needs better public transport.",
+      "part": 2
+    },
+    {
+      "id": "b2-u04-q32",
+      "level": "B2",
+      "module": "practice",
+      "topic": "modals-deduction",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Dengarkan lalu tulis kalimatnya",
+      "audio": "Many people commute for more than two hours a day.",
+      "answer": [
+        "Many people commute for more than two hours a day",
+        "Many people commute more than two hours a day"
+      ],
+      "part": 2
+    },
+    {
+      "id": "b2-u04-q33",
+      "level": "B2",
+      "module": "practice",
+      "topic": "modals-deduction",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "Areas in the countryside are called ___ areas. (pedesaan)",
+      "answer": [
+        "rural"
+      ],
+      "part": 2
+    },
+    {
+      "id": "b2-u04-q34",
+      "level": "B2",
+      "module": "practice",
+      "topic": "modals-deduction",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "The traffic is terrible; there must have been an accident.",
+      "target": "The traffic is terrible; there must have been an accident.",
+      "part": 2
     }
   ]
 }

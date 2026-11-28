@@ -491,6 +491,138 @@
         "He's not busy today"
       ],
       "part": 2
+    },
+    {
+      "id": "a1-u01-q27",
+      "level": "A1",
+      "module": "practice",
+      "topic": "to-be",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Kamu bertemu dosen di pagi hari. Apa salam yang tepat?",
+      "options": [
+        "Good night, sir.",
+        "Good morning, sir.",
+        "Goodbye, sir."
+      ],
+      "answer": 1,
+      "part": 2
+    },
+    {
+      "id": "a1-u01-q28",
+      "level": "A1",
+      "module": "practice",
+      "topic": "to-be",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih tanggapan yang paling tepat",
+      "audio": "Hi, I'm Sarah. What's your name?",
+      "answer": 1,
+      "options": [
+        "I'm fine, thanks.",
+        "My name is Budi.",
+        "Goodbye!"
+      ],
+      "part": 2
+    },
+    {
+      "id": "a1-u01-q29",
+      "level": "A1",
+      "module": "practice",
+      "topic": "to-be",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Saya dari Indonesia.",
+      "answer": [
+        "I am from Indonesia",
+        "I'm from Indonesia",
+        "I come from Indonesia"
+      ],
+      "part": 2
+    },
+    {
+      "id": "a1-u01-q30",
+      "level": "A1",
+      "module": "practice",
+      "topic": "to-be",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Siapa nama gurumu?",
+      "answer": [
+        "What is your teacher's name",
+        "What's your teacher's name",
+        "Who is your teacher"
+      ],
+      "part": 2
+    },
+    {
+      "id": "a1-u01-q31",
+      "level": "A1",
+      "module": "practice",
+      "topic": "to-be",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Senang bertemu denganmu juga.\"",
+      "words": [
+        "nice",
+        "to",
+        "meet",
+        "you",
+        "too",
+        "two"
+      ],
+      "answer": "Nice to meet you too.",
+      "part": 2
+    },
+    {
+      "id": "a1-u01-q32",
+      "level": "A1",
+      "module": "practice",
+      "topic": "to-be",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Dengarkan lalu tulis kalimatnya",
+      "audio": "This is my friend, Ana.",
+      "answer": [
+        "This is my friend, Ana",
+        "This is my friend Ana"
+      ],
+      "part": 2
+    },
+    {
+      "id": "a1-u01-q33",
+      "level": "A1",
+      "module": "practice",
+      "topic": "to-be",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "A: How are you? B: I'm ___, thank you. (baik)",
+      "answer": [
+        "fine",
+        "good",
+        "well",
+        "great"
+      ],
+      "part": 2
+    },
+    {
+      "id": "a1-u01-q34",
+      "level": "A1",
+      "module": "practice",
+      "topic": "to-be",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "Hello, I am a student from Indonesia.",
+      "target": "Hello, I am a student from Indonesia.",
+      "part": 2
     }
   ]
 }

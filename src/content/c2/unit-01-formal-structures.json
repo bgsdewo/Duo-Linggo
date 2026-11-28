@@ -504,6 +504,136 @@
         "It is crucial that every student be present"
       ],
       "part": 2
+    },
+    {
+      "id": "c2-u01-q27",
+      "level": "C2",
+      "module": "practice",
+      "topic": "subjunctive",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Kalimat email formal yang benar:",
+      "options": [
+        "Should you require further assistance, do not hesitate to contact us.",
+        "If you will require assistance, contact.",
+        "Should you requiring assistance, contact us."
+      ],
+      "answer": 0,
+      "part": 2
+    },
+    {
+      "id": "c2-u01-q28",
+      "level": "C2",
+      "module": "practice",
+      "topic": "subjunctive",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih tanggapan yang paling tepat",
+      "audio": "Is attendance compulsory for all sessions?",
+      "answer": 1,
+      "options": [
+        "Yes, it compulsories.",
+        "It is essential that every student attend at least eighty percent.",
+        "Attendance was."
+      ],
+      "part": 2
+    },
+    {
+      "id": "c2-u01-q29",
+      "level": "C2",
+      "module": "practice",
+      "topic": "subjunctive",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Dewan merekomendasikan agar proyek itu ditunda.",
+      "answer": [
+        "The board recommended that the project be postponed",
+        "The board recommends that the project be postponed",
+        "The board recommended that the project be delayed"
+      ],
+      "part": 2
+    },
+    {
+      "id": "c2-u01-q30",
+      "level": "C2",
+      "module": "practice",
+      "topic": "subjunctive",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Seandainya saya dalam posisimu, saya akan menerima tawaran itu.",
+      "answer": [
+        "Were I in your position, I would accept the offer",
+        "If I were in your position, I would accept the offer",
+        "Were I in your position, I'd accept the offer",
+        "If I were in your position, I'd accept the offer"
+      ],
+      "part": 2
+    },
+    {
+      "id": "c2-u01-q31",
+      "level": "C2",
+      "module": "practice",
+      "topic": "subjunctive",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Biaya pendaftaran dapat dibebaskan.\"",
+      "words": [
+        "the",
+        "application",
+        "fee",
+        "may",
+        "be",
+        "waived",
+        "waive"
+      ],
+      "answer": "The application fee may be waived.",
+      "part": 2
+    },
+    {
+      "id": "c2-u01-q32",
+      "level": "C2",
+      "module": "practice",
+      "topic": "subjunctive",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Dengarkan lalu tulis kalimatnya",
+      "audio": "Extensions are granted at the lecturer's discretion.",
+      "answer": [
+        "Extensions are granted at the lecturer's discretion"
+      ],
+      "part": 2
+    },
+    {
+      "id": "c2-u01-q33",
+      "level": "C2",
+      "module": "practice",
+      "topic": "subjunctive",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "All employees must ___ to the safety guidelines. (mematuhi)",
+      "answer": [
+        "adhere"
+      ],
+      "part": 2
+    },
+    {
+      "id": "c2-u01-q34",
+      "level": "C2",
+      "module": "practice",
+      "topic": "subjunctive",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "It is imperative that the data be kept confidential.",
+      "target": "It is imperative that the data be kept confidential.",
+      "part": 2
     }
   ]
 }

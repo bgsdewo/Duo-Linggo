@@ -511,6 +511,140 @@
         "That theory is useful insofar as it explains the data"
       ],
       "part": 2
+    },
+    {
+      "id": "c2-u05-q27",
+      "level": "C2",
+      "module": "practice",
+      "topic": "advanced-concession",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Kekeliruan logika apa ini: \"Ice cream sales and drownings both rise in summer, so ice cream causes drowning.\"",
+      "options": [
+        "Confusing correlation with causation",
+        "A valid inference",
+        "Circular reasoning about ice cream"
+      ],
+      "answer": 0,
+      "part": 2
+    },
+    {
+      "id": "c2-u05-q28",
+      "level": "C2",
+      "module": "practice",
+      "topic": "advanced-concession",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih tanggapan yang paling tepat",
+      "audio": "Do you find the author's argument convincing?",
+      "answer": 1,
+      "options": [
+        "The author convinced.",
+        "To some extent, albeit the evidence is rather limited.",
+        "Yes, it is an argument."
+      ],
+      "part": 2
+    },
+    {
+      "id": "c2-u05-q29",
+      "level": "C2",
+      "module": "practice",
+      "topic": "advanced-concession",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Kesimpulan apa yang bisa ditarik dari data ini?",
+      "answer": [
+        "What conclusion can be drawn from this data",
+        "What conclusion can be drawn from these data",
+        "What inference can be drawn from this data",
+        "What inference can be drawn from these data",
+        "What conclusion can we draw from this data"
+      ],
+      "part": 2
+    },
+    {
+      "id": "c2-u05-q30",
+      "level": "C2",
+      "module": "practice",
+      "topic": "advanced-concession",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Hubungan antara kedua variabel itu lemah.",
+      "answer": [
+        "The link between the two variables is tenuous",
+        "The relationship between the two variables is weak",
+        "The connection between the two variables is tenuous",
+        "The link between the two variables is weak"
+      ],
+      "part": 2
+    },
+    {
+      "id": "c2-u05-q31",
+      "level": "C2",
+      "module": "practice",
+      "topic": "advanced-concession",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Terlepas dari keterbatasannya, studi ini berguna.\"",
+      "words": [
+        "notwithstanding",
+        "its",
+        "limitations",
+        "the",
+        "study",
+        "is",
+        "useful",
+        "albeit"
+      ],
+      "answer": "Notwithstanding its limitations, the study is useful.",
+      "part": 2
+    },
+    {
+      "id": "c2-u05-q32",
+      "level": "C2",
+      "module": "practice",
+      "topic": "advanced-concession",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Dengarkan lalu tulis kalimatnya",
+      "audio": "Reviewers will scrutinise the methodology carefully.",
+      "answer": [
+        "Reviewers will scrutinise the methodology carefully",
+        "Reviewers will scrutinize the methodology carefully"
+      ],
+      "part": 2
+    },
+    {
+      "id": "c2-u05-q33",
+      "level": "C2",
+      "module": "practice",
+      "topic": "advanced-concession",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "The ___ of the argument is false, so the conclusion is unreliable. (premis)",
+      "answer": [
+        "premise"
+      ],
+      "part": 2
+    },
+    {
+      "id": "c2-u05-q34",
+      "level": "C2",
+      "module": "practice",
+      "topic": "advanced-concession",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "Much as I admire the research, I find the conclusion unconvincing.",
+      "target": "Much as I admire the research, I find the conclusion unconvincing.",
+      "part": 2
     }
   ]
 }
