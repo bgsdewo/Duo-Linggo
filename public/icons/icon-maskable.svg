@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#40C057"/>
+    <stop offset="1" stop-color="#2B8A3E"/>
+  </linearGradient>
+</defs>
+<rect width="512" height="512" rx="0" fill="url(#bg)"/>
+
+<!-- speech bubble shadow + bubble -->
+<g transform="translate(51.2 51.2) scale(.8)"><path d="M150 128h212a58 58 0 0 1 58 58v118a58 58 0 0 1-58 58H232l-74 56 10-56h-18a58 58 0 0 1-58-58V186a58 58 0 0 1 58-58z" fill="#1F7A35" transform="translate(0 14)" opacity=".55"/>
+<path d="M150 128h212a58 58 0 0 1 58 58v118a58 58 0 0 1-58 58H232l-74 56 10-56h-18a58 58 0 0 1-58-58V186a58 58 0 0 1 58-58z" fill="#fff"/>
+<!-- "Ku" drawn as strokes -->
+<g fill="none" stroke="#2F9E44" stroke-width="40" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M178 186v120"/>
+  <path d="M248 186l-64 60 64 60"/>
+  <path d="M292 220v42a34 34 0 0 0 68 0v-42"/>
+  <path d="M360 220v86"/>
+</g>
+<!-- orange sparkle -->
+<path d="M404 78c6 30 14 38 44 44-30 6-38 14-44 44-6-30-14-38-44-44 30-6 38-14 44-44z" fill="#F08C00"/>
+<circle cx="452" cy="186" r="12" fill="#FFD43B"/></g></svg>
