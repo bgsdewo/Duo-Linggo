@@ -255,7 +255,7 @@ export const t = {
     accentGB: 'Inggris (en-GB)',
     testVoice: 'Tes suara',
     speakQ: 'Soal bicara (mic)',
-    speakQDesc: 'Mati: soal "ucapkan kalimat" diganti dikte (dengar lalu ketik). Nyalakan hanya jika browsermu mendukung pengenalan suara (mis. Chrome di Android/laptop).',
+    speakQDesc: 'Mati: soal "ucapkan kalimat" diganti dikte (dengar lalu ketik) dan bagian Speaking di Exam Prep disembunyikan. Nyalakan hanya jika browsermu mendukung mikrofon & pengenalan suara (mis. Chrome di Android/laptop).',
     sfx: 'Efek suara & getar',
     sfxDesc: 'Bunyi saat benar, salah, dan menyelesaikan pelajaran.',
     testSfx: 'Tes efek suara',

@@ -49,7 +49,9 @@ function ItemRow({ item }: { item: ExamItem }) {
 export function ExamPrepPage() {
   const [params, setParams] = useSearchParams();
   const exam: ExamName = params.get('exam') === 'toefl' ? 'toefl' : 'ielts';
-  const items = examItems.filter((x) => x.exam === exam);
+  const speakOn = useProgress((s) => s.speakQuestions);
+  // speaking needs the microphone; hidden unless 'Soal bicara (mic)' is on in Profile
+  const items = examItems.filter((x) => x.exam === exam && (speakOn || x.skill !== 'speaking'));
   return (
     <div className="mx-auto max-w-md">
       <TopBar title={t.examPrep.title} />

@@ -154,7 +154,7 @@ Aturan per `type`:
 - `arrange` → `words` (array kata acak, boleh ada pengecoh) + `answer` (string kalimat benar).
 - `listen` → `audio` (teks yang dibacakan TTS) + `answer`.
 - `speak` → `target` (kalimat yang diucapkan); nilai dengan kemiripan teks hasil STT, toleran terhadap kesalahan kecil.
-  Default di aplikasi: **soal bicara dimatikan** (Profil → "Soal bicara (mic)"), sehingga `speak` ditampilkan sebagai dikte (dengar lalu ketik `target`, id sama) lewat `asDictation` di `src/lib/answer.ts`. Alasannya: aplikasi Layar Utama iPhone tidak mendukung pengenalan suara. Dikte kalimat ≥6 kata menerima satu salah ketik kecil.
+  Default di aplikasi: **soal bicara dimatikan** (Profil → "Soal bicara (mic)"), sehingga `speak` ditampilkan sebagai dikte (dengar lalu ketik `target`, id sama) lewat `asDictation` di `src/lib/answer.ts`, dan bagian Speaking IELTS/TOEFL di Exam Prep disembunyikan. Alasannya: aplikasi Layar Utama iPhone tidak mendukung pengenalan suara. Dikte kalimat ≥6 kata menerima satu salah ketik kecil.
 - `match` → `pairs` (array `[en, id]`).
 - Soal ujian memakai `exam: "ielts" | "toefl"` dan `skill: "listening" | "reading" | "writing" | "speaking"`.
 
