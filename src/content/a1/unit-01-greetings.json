@@ -1,0 +1,359 @@
+{
+  "id": "a1-u01",
+  "level": "A1",
+  "order": 1,
+  "title": "Greetings & Introductions",
+  "titleId": "Salam & Perkenalan",
+  "vocab": [
+    {
+      "word": "hello",
+      "meaning": "halo",
+      "example": "Hello, I am Rina."
+    },
+    {
+      "word": "good morning",
+      "meaning": "selamat pagi",
+      "example": "Good morning, everyone!"
+    },
+    {
+      "word": "name",
+      "meaning": "nama",
+      "example": "My name is Budi."
+    },
+    {
+      "word": "nice to meet you",
+      "meaning": "senang bertemu denganmu",
+      "example": "Nice to meet you, Sarah."
+    },
+    {
+      "word": "friend",
+      "meaning": "teman",
+      "example": "She is my friend."
+    },
+    {
+      "word": "student",
+      "meaning": "pelajar / mahasiswa",
+      "example": "I am a student."
+    },
+    {
+      "word": "teacher",
+      "meaning": "guru",
+      "example": "He is a teacher."
+    },
+    {
+      "word": "goodbye",
+      "meaning": "selamat tinggal",
+      "example": "Goodbye, see you tomorrow!"
+    }
+  ],
+  "grammar": {
+    "topic": "to-be",
+    "title": "To be: am / is / are",
+    "explanation": "\"To be\" dipakai untuk menyebut identitas, keadaan, dan asal (artinya kira-kira \"adalah\").\n\n• I → am\n• he / she / it → is\n• you / we / they → are\n\nBentuk singkat: I am = I'm, she is = she's, they are = they're.\nNegatif: tambahkan not → I am not, she is not (isn't), they are not (aren't).\nPertanyaan: tukar posisi → Are you a student? Is he your friend?",
+    "examples": [
+      "I am a student.",
+      "She is my friend.",
+      "They are teachers.",
+      "Are you Rina?"
+    ]
+  },
+  "questions": [
+    {
+      "id": "a1-u01-q01",
+      "level": "A1",
+      "module": "vocab",
+      "topic": "a1-vocab-greetings",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Apa arti \"good morning\"?",
+      "options": [
+        "selamat pagi",
+        "selamat malam",
+        "selamat tinggal",
+        "terima kasih"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "a1-u01-q02",
+      "level": "A1",
+      "module": "vocab",
+      "topic": "a1-vocab-greetings",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Bahasa Inggris dari \"teman\" adalah…",
+      "options": [
+        "teacher",
+        "friend",
+        "student",
+        "name"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "a1-u01-q03",
+      "level": "A1",
+      "module": "vocab",
+      "topic": "a1-vocab-greetings",
+      "exam": null,
+      "skill": null,
+      "type": "match",
+      "prompt": "Pasangkan kata bahasa Inggris dengan artinya",
+      "pairs": [
+        [
+          "hello",
+          "halo"
+        ],
+        [
+          "name",
+          "nama"
+        ],
+        [
+          "teacher",
+          "guru"
+        ],
+        [
+          "goodbye",
+          "selamat tinggal"
+        ]
+      ]
+    },
+    {
+      "id": "a1-u01-q04",
+      "level": "A1",
+      "module": "vocab",
+      "topic": "a1-vocab-greetings",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih yang kamu dengar",
+      "audio": "Nice to meet you.",
+      "answer": 1,
+      "options": [
+        "Nice to see you.",
+        "Nice to meet you.",
+        "Nice to meet him."
+      ]
+    },
+    {
+      "id": "a1-u01-q05",
+      "level": "A1",
+      "module": "vocab",
+      "topic": "a1-vocab-greetings",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Nama saya Rina.",
+      "answer": [
+        "My name is Rina",
+        "My name's Rina",
+        "I am Rina"
+      ]
+    },
+    {
+      "id": "a1-u01-q06",
+      "level": "A1",
+      "module": "vocab",
+      "topic": "a1-vocab-greetings",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Kamu bertemu orang baru. Apa yang kamu ucapkan?",
+      "options": [
+        "Goodbye.",
+        "Nice to meet you.",
+        "Good night."
+      ],
+      "answer": 1,
+      "explanation": "\"Nice to meet you\" diucapkan saat pertama kali berkenalan."
+    },
+    {
+      "id": "a1-u01-q07",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "to-be",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "I ___ a developer.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": 0,
+      "explanation": "Subjek I selalu memakai am."
+    },
+    {
+      "id": "a1-u01-q08",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "to-be",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "She ___ my friend.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": 1,
+      "explanation": "He / she / it memakai is."
+    },
+    {
+      "id": "a1-u01-q09",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "to-be",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "They ___ students.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": 2,
+      "explanation": "You / we / they memakai are."
+    },
+    {
+      "id": "a1-u01-q10",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "to-be",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "We ___ from Indonesia.",
+      "answer": [
+        "are"
+      ],
+      "explanation": "We memakai are."
+    },
+    {
+      "id": "a1-u01-q11",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "to-be",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "He ___ not a teacher.",
+      "answer": [
+        "is"
+      ],
+      "explanation": "Negatif: he is not (isn't)."
+    },
+    {
+      "id": "a1-u01-q12",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "to-be",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Apakah kamu seorang pelajar?\"",
+      "words": [
+        "are",
+        "you",
+        "a",
+        "student",
+        "is",
+        "am"
+      ],
+      "answer": "Are you a student?",
+      "explanation": "Pertanyaan: to be diletakkan di depan subjek."
+    },
+    {
+      "id": "a1-u01-q13",
+      "level": "A1",
+      "module": "practice",
+      "topic": "to-be",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Dia (perempuan) adalah guru saya.",
+      "answer": [
+        "She is my teacher",
+        "She's my teacher"
+      ]
+    },
+    {
+      "id": "a1-u01-q14",
+      "level": "A1",
+      "module": "practice",
+      "topic": "to-be",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Senang bertemu denganmu.\"",
+      "words": [
+        "nice",
+        "to",
+        "meet",
+        "you",
+        "me"
+      ],
+      "answer": "Nice to meet you."
+    },
+    {
+      "id": "a1-u01-q15",
+      "level": "A1",
+      "module": "practice",
+      "topic": "to-be",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Ketik apa yang kamu dengar",
+      "audio": "My name is Budi.",
+      "answer": [
+        "My name is Budi",
+        "My name's Budi"
+      ]
+    },
+    {
+      "id": "a1-u01-q16",
+      "level": "A1",
+      "module": "practice",
+      "topic": "to-be",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "Hello, my name is Rina.",
+      "target": "Hello, my name is Rina."
+    },
+    {
+      "id": "a1-u01-q17",
+      "level": "A1",
+      "module": "practice",
+      "topic": "to-be",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "Good ___, everyone! (pagi)",
+      "answer": [
+        "morning"
+      ]
+    },
+    {
+      "id": "a1-u01-q18",
+      "level": "A1",
+      "module": "practice",
+      "topic": "to-be",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Kami bukan guru.",
+      "answer": [
+        "We are not teachers",
+        "We aren't teachers",
+        "We're not teachers"
+      ],
+      "explanation": "Negatif: are + not."
+    }
+  ]
+}

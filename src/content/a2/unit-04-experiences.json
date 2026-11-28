@@ -1,0 +1,361 @@
+{
+  "id": "a2-u04",
+  "level": "A2",
+  "order": 4,
+  "title": "Life Experiences",
+  "titleId": "Pengalaman Hidup",
+  "vocab": [
+    {
+      "word": "ever",
+      "meaning": "pernah",
+      "example": "Have you ever been to Japan?"
+    },
+    {
+      "word": "already",
+      "meaning": "sudah",
+      "example": "I have already finished."
+    },
+    {
+      "word": "yet",
+      "meaning": "belum / sudah (tanya)",
+      "example": "Have you eaten yet?"
+    },
+    {
+      "word": "just",
+      "meaning": "baru saja",
+      "example": "She has just arrived."
+    },
+    {
+      "word": "try",
+      "meaning": "mencoba",
+      "example": "I have tried sushi."
+    },
+    {
+      "word": "lose",
+      "meaning": "kehilangan",
+      "example": "I have lost my keys."
+    },
+    {
+      "word": "win",
+      "meaning": "menang",
+      "example": "Our team has won the cup."
+    },
+    {
+      "word": "abroad",
+      "meaning": "luar negeri",
+      "example": "He has never lived abroad."
+    }
+  ],
+  "grammar": {
+    "topic": "present-perfect",
+    "title": "Present perfect: have / has + V3",
+    "explanation": "Present perfect menghubungkan masa lalu dengan sekarang: pengalaman, hasil yang masih terasa, kejadian baru saja.\n\nBentuk: have / has + past participle (V3)\n• I / you / we / they → have: I have visited Bali.\n• he / she / it → has: She has finished.\n\nV3 regular = -ed (visited). Irregular: go → gone/been, see → seen, eat → eaten, lose → lost, win → won.\n\n• ever (pertanyaan), never → Have you ever…? I have never…\n• already, just → sebelum V3. yet → di akhir kalimat negatif/tanya.\n\nJika waktunya disebut (yesterday, in 2020) pakai past simple, bukan present perfect.",
+    "examples": [
+      "I have visited Bali twice.",
+      "She has just arrived.",
+      "Have you ever tried durian?",
+      "We haven't finished yet."
+    ]
+  },
+  "questions": [
+    {
+      "id": "a2-u04-q01",
+      "level": "A2",
+      "module": "vocab",
+      "topic": "a2-vocab-experiences",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Apa arti \"just\" dalam \"She has just arrived\"?",
+      "options": [
+        "hanya",
+        "baru saja",
+        "adil",
+        "sudah lama"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "a2-u04-q02",
+      "level": "A2",
+      "module": "vocab",
+      "topic": "a2-vocab-experiences",
+      "exam": null,
+      "skill": null,
+      "type": "match",
+      "prompt": "Pasangkan kata bahasa Inggris dengan artinya",
+      "pairs": [
+        [
+          "try",
+          "mencoba"
+        ],
+        [
+          "lose",
+          "kehilangan"
+        ],
+        [
+          "win",
+          "menang"
+        ],
+        [
+          "ever",
+          "pernah"
+        ]
+      ]
+    },
+    {
+      "id": "a2-u04-q03",
+      "level": "A2",
+      "module": "vocab",
+      "topic": "a2-vocab-experiences",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"Have you eaten yet?\" artinya…",
+      "options": [
+        "Kamu sudah makan?",
+        "Kamu mau makan?",
+        "Kamu sedang makan?"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "a2-u04-q04",
+      "level": "A2",
+      "module": "vocab",
+      "topic": "a2-vocab-experiences",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih yang kamu dengar",
+      "audio": "I have lost my keys.",
+      "answer": 1,
+      "options": [
+        "I have lost my keys.",
+        "I lost my keys.",
+        "I have lost my key."
+      ]
+    },
+    {
+      "id": "a2-u04-q05",
+      "level": "A2",
+      "module": "vocab",
+      "topic": "a2-vocab-experiences",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Saya sudah selesai.",
+      "answer": [
+        "I have already finished",
+        "I have finished",
+        "I've finished",
+        "I've already finished"
+      ]
+    },
+    {
+      "id": "a2-u04-q06",
+      "level": "A2",
+      "module": "vocab",
+      "topic": "a2-vocab-experiences",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Bahasa Inggris dari \"tidak pernah\" adalah…",
+      "options": [
+        "ever",
+        "never",
+        "already"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "a2-u04-q07",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "present-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "She ___ visited London twice.",
+      "options": [
+        "have",
+        "has",
+        "is"
+      ],
+      "answer": 1,
+      "explanation": "She → has."
+    },
+    {
+      "id": "a2-u04-q08",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "present-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Have you ever ___ sushi?",
+      "options": [
+        "eat",
+        "ate",
+        "eaten"
+      ],
+      "answer": 2,
+      "explanation": "have + V3: eat → eaten."
+    },
+    {
+      "id": "a2-u04-q09",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "present-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "I have never ___ (be) to Japan.",
+      "answer": [
+        "been"
+      ],
+      "explanation": "be → been."
+    },
+    {
+      "id": "a2-u04-q10",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "present-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "We haven't finished ___.",
+      "options": [
+        "already",
+        "yet",
+        "just"
+      ],
+      "answer": 1,
+      "explanation": "yet di akhir kalimat negatif."
+    },
+    {
+      "id": "a2-u04-q11",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "present-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "I ___ to Bali in 2020.",
+      "options": [
+        "have gone",
+        "went",
+        "have been"
+      ],
+      "answer": 1,
+      "explanation": "Waktu spesifik (in 2020) → past simple."
+    },
+    {
+      "id": "a2-u04-q12",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "present-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Tim kami sudah memenangkan piala.\"",
+      "words": [
+        "our",
+        "team",
+        "has",
+        "won",
+        "the",
+        "cup",
+        "have"
+      ],
+      "answer": "Our team has won the cup."
+    },
+    {
+      "id": "a2-u04-q13",
+      "level": "A2",
+      "module": "practice",
+      "topic": "present-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Apakah kamu pernah tinggal di luar negeri?",
+      "answer": [
+        "Have you ever lived abroad"
+      ]
+    },
+    {
+      "id": "a2-u04-q14",
+      "level": "A2",
+      "module": "practice",
+      "topic": "present-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Dia (laki-laki) baru saja pergi.\"",
+      "words": [
+        "he",
+        "has",
+        "just",
+        "left",
+        "have"
+      ],
+      "answer": "He has just left."
+    },
+    {
+      "id": "a2-u04-q15",
+      "level": "A2",
+      "module": "practice",
+      "topic": "present-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Ketik apa yang kamu dengar",
+      "audio": "Have you ever tried durian?",
+      "answer": [
+        "Have you ever tried durian"
+      ]
+    },
+    {
+      "id": "a2-u04-q16",
+      "level": "A2",
+      "module": "practice",
+      "topic": "present-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "I have never been to London.",
+      "target": "I have never been to London."
+    },
+    {
+      "id": "a2-u04-q17",
+      "level": "A2",
+      "module": "practice",
+      "topic": "present-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih kalimat yang benar.",
+      "options": [
+        "I have saw that film.",
+        "I have seen that film.",
+        "I has seen that film."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "a2-u04-q18",
+      "level": "A2",
+      "module": "practice",
+      "topic": "present-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Saya belum makan.",
+      "answer": [
+        "I have not eaten yet",
+        "I haven't eaten yet",
+        "I haven't eaten"
+      ]
+    }
+  ]
+}

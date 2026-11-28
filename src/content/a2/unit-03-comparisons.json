@@ -1,0 +1,360 @@
+{
+  "id": "a2-u03",
+  "level": "A2",
+  "order": 3,
+  "title": "Comparing Things",
+  "titleId": "Membandingkan",
+  "vocab": [
+    {
+      "word": "cheap",
+      "meaning": "murah",
+      "example": "This bag is cheap."
+    },
+    {
+      "word": "expensive",
+      "meaning": "mahal",
+      "example": "London is expensive."
+    },
+    {
+      "word": "big",
+      "meaning": "besar",
+      "example": "Jakarta is a big city."
+    },
+    {
+      "word": "small",
+      "meaning": "kecil",
+      "example": "My room is small."
+    },
+    {
+      "word": "fast",
+      "meaning": "cepat",
+      "example": "The train is fast."
+    },
+    {
+      "word": "comfortable",
+      "meaning": "nyaman",
+      "example": "This chair is comfortable."
+    },
+    {
+      "word": "busy",
+      "meaning": "sibuk",
+      "example": "The city is very busy."
+    },
+    {
+      "word": "quiet",
+      "meaning": "sepi / tenang",
+      "example": "The village is quiet."
+    }
+  ],
+  "grammar": {
+    "topic": "comparatives",
+    "title": "Comparatives & superlatives",
+    "explanation": "Comparative (lebih …) dipakai dengan \"than\":\n• kata pendek + -er → cheaper, faster, bigger (huruf akhir digandakan), busier (y → i)\n• kata panjang → more + adj → more expensive, more comfortable\n\nSuperlative (paling …) memakai \"the\":\n• the + -est → the cheapest, the biggest\n• the most + adj → the most expensive\n\nIrregular: good → better → the best, bad → worse → the worst.",
+    "examples": [
+      "The train is faster than the bus.",
+      "London is more expensive than Jakarta.",
+      "This is the biggest room.",
+      "She is the best student in the class."
+    ]
+  },
+  "questions": [
+    {
+      "id": "a2-u03-q01",
+      "level": "A2",
+      "module": "vocab",
+      "topic": "a2-vocab-comparisons",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Apa arti \"expensive\"?",
+      "options": [
+        "murah",
+        "mahal",
+        "gratis",
+        "rusak"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "a2-u03-q02",
+      "level": "A2",
+      "module": "vocab",
+      "topic": "a2-vocab-comparisons",
+      "exam": null,
+      "skill": null,
+      "type": "match",
+      "prompt": "Pasangkan kata bahasa Inggris dengan artinya",
+      "pairs": [
+        [
+          "cheap",
+          "murah"
+        ],
+        [
+          "quiet",
+          "sepi / tenang"
+        ],
+        [
+          "busy",
+          "sibuk"
+        ],
+        [
+          "fast",
+          "cepat"
+        ]
+      ]
+    },
+    {
+      "id": "a2-u03-q03",
+      "level": "A2",
+      "module": "vocab",
+      "topic": "a2-vocab-comparisons",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Lawan kata \"big\" adalah…",
+      "options": [
+        "small",
+        "fast",
+        "busy",
+        "cheap"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "a2-u03-q04",
+      "level": "A2",
+      "module": "vocab",
+      "topic": "a2-vocab-comparisons",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih yang kamu dengar",
+      "audio": "This chair is very comfortable.",
+      "answer": 2,
+      "options": [
+        "This chair is very cheap.",
+        "This car is very comfortable.",
+        "This chair is very comfortable."
+      ]
+    },
+    {
+      "id": "a2-u03-q05",
+      "level": "A2",
+      "module": "vocab",
+      "topic": "a2-vocab-comparisons",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Kota ini sangat sibuk.",
+      "answer": [
+        "This city is very busy",
+        "The city is very busy"
+      ]
+    },
+    {
+      "id": "a2-u03-q06",
+      "level": "A2",
+      "module": "vocab",
+      "topic": "a2-vocab-comparisons",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Bahasa Inggris dari \"cepat\" adalah…",
+      "options": [
+        "slow",
+        "fast",
+        "quiet"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "a2-u03-q07",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "comparatives",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "The train is ___ than the bus.",
+      "options": [
+        "fast",
+        "faster",
+        "fastest"
+      ],
+      "answer": 1,
+      "explanation": "Comparative + than."
+    },
+    {
+      "id": "a2-u03-q08",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "comparatives",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "London is ___ expensive than Jakarta.",
+      "options": [
+        "more",
+        "most",
+        "-er"
+      ],
+      "answer": 0,
+      "explanation": "Kata panjang → more."
+    },
+    {
+      "id": "a2-u03-q09",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "comparatives",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "My room is ___ (big) than your room.",
+      "answer": [
+        "bigger"
+      ],
+      "explanation": "big → bigger (g digandakan)."
+    },
+    {
+      "id": "a2-u03-q10",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "comparatives",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "This is the ___ restaurant in town.",
+      "options": [
+        "better",
+        "best",
+        "good"
+      ],
+      "answer": 1,
+      "explanation": "good → better → the best."
+    },
+    {
+      "id": "a2-u03-q11",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "comparatives",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "The village is ___ (quiet) than the city.",
+      "answer": [
+        "quieter",
+        "more quiet"
+      ],
+      "explanation": "quiet → quieter."
+    },
+    {
+      "id": "a2-u03-q12",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "comparatives",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Ini kamar termurah.\"",
+      "words": [
+        "this",
+        "is",
+        "the",
+        "cheapest",
+        "room",
+        "cheaper"
+      ],
+      "answer": "This is the cheapest room."
+    },
+    {
+      "id": "a2-u03-q13",
+      "level": "A2",
+      "module": "practice",
+      "topic": "comparatives",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Mobil saya lebih kecil dari mobilmu.",
+      "answer": [
+        "My car is smaller than your car",
+        "My car is smaller than yours"
+      ]
+    },
+    {
+      "id": "a2-u03-q14",
+      "level": "A2",
+      "module": "practice",
+      "topic": "comparatives",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Bus lebih lambat dari kereta.\"",
+      "words": [
+        "the",
+        "bus",
+        "is",
+        "slower",
+        "than",
+        "the",
+        "train",
+        "slowest"
+      ],
+      "answer": "The bus is slower than the train."
+    },
+    {
+      "id": "a2-u03-q15",
+      "level": "A2",
+      "module": "practice",
+      "topic": "comparatives",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Ketik apa yang kamu dengar",
+      "audio": "She is the best student in the class.",
+      "answer": [
+        "She is the best student in the class",
+        "She's the best student in the class"
+      ]
+    },
+    {
+      "id": "a2-u03-q16",
+      "level": "A2",
+      "module": "practice",
+      "topic": "comparatives",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "The train is faster than the bus.",
+      "target": "The train is faster than the bus."
+    },
+    {
+      "id": "a2-u03-q17",
+      "level": "A2",
+      "module": "practice",
+      "topic": "comparatives",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih kalimat yang benar.",
+      "options": [
+        "It is more cheaper.",
+        "It is cheaper.",
+        "It is more cheap than."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "a2-u03-q18",
+      "level": "A2",
+      "module": "practice",
+      "topic": "comparatives",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Ini kursi paling nyaman.",
+      "answer": [
+        "This is the most comfortable chair"
+      ]
+    }
+  ]
+}

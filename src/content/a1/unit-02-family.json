@@ -1,0 +1,358 @@
+{
+  "id": "a1-u02",
+  "level": "A1",
+  "order": 2,
+  "title": "Family & People",
+  "titleId": "Keluarga & Orang",
+  "vocab": [
+    {
+      "word": "mother",
+      "meaning": "ibu",
+      "example": "My mother is a nurse."
+    },
+    {
+      "word": "father",
+      "meaning": "ayah",
+      "example": "His father is tall."
+    },
+    {
+      "word": "brother",
+      "meaning": "saudara laki-laki",
+      "example": "I have one brother."
+    },
+    {
+      "word": "sister",
+      "meaning": "saudara perempuan",
+      "example": "Her sister is ten years old."
+    },
+    {
+      "word": "son",
+      "meaning": "anak laki-laki",
+      "example": "Their son is a doctor."
+    },
+    {
+      "word": "daughter",
+      "meaning": "anak perempuan",
+      "example": "My daughter likes music."
+    },
+    {
+      "word": "husband",
+      "meaning": "suami",
+      "example": "Her husband is from Bandung."
+    },
+    {
+      "word": "wife",
+      "meaning": "istri",
+      "example": "His wife is very kind."
+    }
+  ],
+  "grammar": {
+    "topic": "possessives",
+    "title": "Possessive adjectives: my, your, his, her…",
+    "explanation": "Kata kepemilikan diletakkan sebelum benda.\n\n• I → my (milikku)\n• you → your\n• he → his\n• she → her\n• it → its\n• we → our\n• they → their\n\nUntuk nama orang pakai 's: Rina's brother = saudara laki-laki Rina.",
+    "examples": [
+      "My mother is a nurse.",
+      "Is this your bag?",
+      "Their house is big.",
+      "Rina's sister is a student."
+    ]
+  },
+  "questions": [
+    {
+      "id": "a1-u02-q01",
+      "level": "A1",
+      "module": "vocab",
+      "topic": "a1-vocab-family",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Apa arti \"sister\"?",
+      "options": [
+        "saudara laki-laki",
+        "saudara perempuan",
+        "ibu",
+        "istri"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "a1-u02-q02",
+      "level": "A1",
+      "module": "vocab",
+      "topic": "a1-vocab-family",
+      "exam": null,
+      "skill": null,
+      "type": "match",
+      "prompt": "Pasangkan kata bahasa Inggris dengan artinya",
+      "pairs": [
+        [
+          "father",
+          "ayah"
+        ],
+        [
+          "mother",
+          "ibu"
+        ],
+        [
+          "son",
+          "anak laki-laki"
+        ],
+        [
+          "daughter",
+          "anak perempuan"
+        ]
+      ]
+    },
+    {
+      "id": "a1-u02-q03",
+      "level": "A1",
+      "module": "vocab",
+      "topic": "a1-vocab-family",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Bahasa Inggris dari \"suami\" adalah…",
+      "options": [
+        "wife",
+        "brother",
+        "husband",
+        "father"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "a1-u02-q04",
+      "level": "A1",
+      "module": "vocab",
+      "topic": "a1-vocab-family",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih yang kamu dengar",
+      "audio": "This is my brother.",
+      "answer": 0,
+      "options": [
+        "This is my brother.",
+        "This is my mother.",
+        "This is her brother."
+      ]
+    },
+    {
+      "id": "a1-u02-q05",
+      "level": "A1",
+      "module": "vocab",
+      "topic": "a1-vocab-family",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Ayah saya tinggi.",
+      "answer": [
+        "My father is tall",
+        "My dad is tall"
+      ]
+    },
+    {
+      "id": "a1-u02-q06",
+      "level": "A1",
+      "module": "vocab",
+      "topic": "a1-vocab-family",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "The mother of your mother is your…",
+      "options": [
+        "aunt",
+        "grandmother",
+        "sister",
+        "daughter"
+      ],
+      "answer": 1,
+      "explanation": "Ibu dari ibu = nenek (grandmother)."
+    },
+    {
+      "id": "a1-u02-q07",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "possessives",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Budi is my brother. ___ wife is a doctor.",
+      "options": [
+        "Her",
+        "His",
+        "Their"
+      ],
+      "answer": 1,
+      "explanation": "Budi laki-laki → his."
+    },
+    {
+      "id": "a1-u02-q08",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "possessives",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Sarah and Tom are married. ___ son is five.",
+      "options": [
+        "Their",
+        "Our",
+        "His"
+      ],
+      "answer": 0,
+      "explanation": "Sarah and Tom = they → their."
+    },
+    {
+      "id": "a1-u02-q09",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "possessives",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "I have a sister. ___ name is Ana. (Nama dia = perempuan)",
+      "answer": [
+        "Her"
+      ],
+      "explanation": "She → her."
+    },
+    {
+      "id": "a1-u02-q10",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "possessives",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "We love ___ parents.",
+      "options": [
+        "our",
+        "we",
+        "us"
+      ],
+      "answer": 0,
+      "explanation": "We → our."
+    },
+    {
+      "id": "a1-u02-q11",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "possessives",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "Is this ___ phone? (milikmu)",
+      "answer": [
+        "your"
+      ],
+      "explanation": "You → your."
+    },
+    {
+      "id": "a1-u02-q12",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "possessives",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Ini adalah saudara perempuan Rina.\"",
+      "words": [
+        "this",
+        "is",
+        "Rina's",
+        "sister",
+        "Rina"
+      ],
+      "answer": "This is Rina's sister.",
+      "explanation": "Nama + 's untuk kepemilikan."
+    },
+    {
+      "id": "a1-u02-q13",
+      "level": "A1",
+      "module": "practice",
+      "topic": "possessives",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Ibunya (perempuan) adalah perawat.",
+      "answer": [
+        "Her mother is a nurse",
+        "Her mum is a nurse",
+        "Her mom is a nurse"
+      ]
+    },
+    {
+      "id": "a1-u02-q14",
+      "level": "A1",
+      "module": "practice",
+      "topic": "possessives",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Rumah mereka besar.\"",
+      "words": [
+        "their",
+        "house",
+        "is",
+        "big",
+        "they"
+      ],
+      "answer": "Their house is big."
+    },
+    {
+      "id": "a1-u02-q15",
+      "level": "A1",
+      "module": "practice",
+      "topic": "possessives",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Ketik apa yang kamu dengar",
+      "audio": "Her husband is very kind.",
+      "answer": [
+        "Her husband is very kind"
+      ]
+    },
+    {
+      "id": "a1-u02-q16",
+      "level": "A1",
+      "module": "practice",
+      "topic": "possessives",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "This is my family.",
+      "target": "This is my family."
+    },
+    {
+      "id": "a1-u02-q17",
+      "level": "A1",
+      "module": "practice",
+      "topic": "possessives",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih kalimat yang benar.",
+      "options": [
+        "He name is Tom.",
+        "His name is Tom.",
+        "Him name is Tom."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "a1-u02-q18",
+      "level": "A1",
+      "module": "practice",
+      "topic": "possessives",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Kami punya dua anak perempuan.",
+      "answer": [
+        "We have two daughters"
+      ]
+    }
+  ]
+}

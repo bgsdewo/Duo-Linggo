@@ -1,0 +1,364 @@
+{
+  "id": "a1-u05",
+  "level": "A1",
+  "order": 5,
+  "title": "Places in Town",
+  "titleId": "Tempat di Kota",
+  "vocab": [
+    {
+      "word": "school",
+      "meaning": "sekolah",
+      "example": "The school is near my house."
+    },
+    {
+      "word": "hospital",
+      "meaning": "rumah sakit",
+      "example": "There is a hospital in my town."
+    },
+    {
+      "word": "market",
+      "meaning": "pasar",
+      "example": "We buy fruit at the market."
+    },
+    {
+      "word": "bank",
+      "meaning": "bank",
+      "example": "The bank opens at eight."
+    },
+    {
+      "word": "park",
+      "meaning": "taman",
+      "example": "Children play in the park."
+    },
+    {
+      "word": "near",
+      "meaning": "dekat",
+      "example": "The station is near the park."
+    },
+    {
+      "word": "next to",
+      "meaning": "di sebelah",
+      "example": "The bank is next to the school."
+    },
+    {
+      "word": "street",
+      "meaning": "jalan",
+      "example": "There are many shops on this street."
+    }
+  ],
+  "grammar": {
+    "topic": "there-is-are",
+    "title": "There is / There are + preposisi tempat",
+    "explanation": "\"There is / there are\" artinya \"ada\".\n• There is + satu benda: There is a bank.\n• There are + banyak benda: There are two parks.\n\nNegatif: There isn't a… / There aren't any…\nPertanyaan: Is there a…? / Are there any…?\n\nPreposisi tempat: in (di dalam), on (di atas / di jalan), next to (di sebelah), near (dekat), between (di antara), opposite (di seberang).",
+    "examples": [
+      "There is a hospital in my town.",
+      "There are many shops on this street.",
+      "Is there a bank near here?",
+      "The café is next to the park."
+    ]
+  },
+  "questions": [
+    {
+      "id": "a1-u05-q01",
+      "level": "A1",
+      "module": "vocab",
+      "topic": "a1-vocab-places",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Apa arti \"hospital\"?",
+      "options": [
+        "sekolah",
+        "rumah sakit",
+        "pasar",
+        "hotel"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "a1-u05-q02",
+      "level": "A1",
+      "module": "vocab",
+      "topic": "a1-vocab-places",
+      "exam": null,
+      "skill": null,
+      "type": "match",
+      "prompt": "Pasangkan kata bahasa Inggris dengan artinya",
+      "pairs": [
+        [
+          "school",
+          "sekolah"
+        ],
+        [
+          "market",
+          "pasar"
+        ],
+        [
+          "park",
+          "taman"
+        ],
+        [
+          "street",
+          "jalan"
+        ]
+      ]
+    },
+    {
+      "id": "a1-u05-q03",
+      "level": "A1",
+      "module": "vocab",
+      "topic": "a1-vocab-places",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Bahasa Inggris dari \"di sebelah\" adalah…",
+      "options": [
+        "near",
+        "next to",
+        "in",
+        "under"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "a1-u05-q04",
+      "level": "A1",
+      "module": "vocab",
+      "topic": "a1-vocab-places",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih yang kamu dengar",
+      "audio": "The bank is next to the school.",
+      "answer": 0,
+      "options": [
+        "The bank is next to the school.",
+        "The bank is near the school.",
+        "The park is next to the school."
+      ]
+    },
+    {
+      "id": "a1-u05-q05",
+      "level": "A1",
+      "module": "vocab",
+      "topic": "a1-vocab-places",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Anak-anak bermain di taman.",
+      "answer": [
+        "Children play in the park",
+        "The children play in the park",
+        "Kids play in the park"
+      ]
+    },
+    {
+      "id": "a1-u05-q06",
+      "level": "A1",
+      "module": "vocab",
+      "topic": "a1-vocab-places",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Tempat untuk membeli buah dan sayur adalah…",
+      "options": [
+        "bank",
+        "market",
+        "hospital"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "a1-u05-q07",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "there-is-are",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "There ___ a park near my house.",
+      "options": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer": 0,
+      "explanation": "Satu benda → there is."
+    },
+    {
+      "id": "a1-u05-q08",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "there-is-are",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "There ___ three banks on this street.",
+      "options": [
+        "is",
+        "are",
+        "be"
+      ],
+      "answer": 1,
+      "explanation": "Banyak benda → there are."
+    },
+    {
+      "id": "a1-u05-q09",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "there-is-are",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "___ there a hospital in your town? (Apakah ada)",
+      "answer": [
+        "Is"
+      ],
+      "explanation": "Pertanyaan tunggal: Is there…?"
+    },
+    {
+      "id": "a1-u05-q10",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "there-is-are",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "There aren't ___ shops here.",
+      "options": [
+        "some",
+        "any",
+        "a"
+      ],
+      "answer": 1,
+      "explanation": "Negatif → any."
+    },
+    {
+      "id": "a1-u05-q11",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "there-is-are",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "The café is ___ to the bank. (di sebelah)",
+      "answer": [
+        "next"
+      ],
+      "explanation": "next to = di sebelah."
+    },
+    {
+      "id": "a1-u05-q12",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "there-is-are",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Ada banyak toko di jalan ini.\"",
+      "words": [
+        "there",
+        "are",
+        "many",
+        "shops",
+        "on",
+        "this",
+        "street",
+        "is"
+      ],
+      "answer": "There are many shops on this street.",
+      "explanation": "On untuk jalan."
+    },
+    {
+      "id": "a1-u05-q13",
+      "level": "A1",
+      "module": "practice",
+      "topic": "there-is-are",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Apakah ada bank di dekat sini?",
+      "answer": [
+        "Is there a bank near here",
+        "Is there a bank nearby"
+      ]
+    },
+    {
+      "id": "a1-u05-q14",
+      "level": "A1",
+      "module": "practice",
+      "topic": "there-is-are",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Stasiun itu dekat taman.\"",
+      "words": [
+        "the",
+        "station",
+        "is",
+        "near",
+        "the",
+        "park",
+        "next"
+      ],
+      "answer": "The station is near the park."
+    },
+    {
+      "id": "a1-u05-q15",
+      "level": "A1",
+      "module": "practice",
+      "topic": "there-is-are",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Ketik apa yang kamu dengar",
+      "audio": "There is a hospital in my town.",
+      "answer": [
+        "There is a hospital in my town",
+        "There's a hospital in my town"
+      ]
+    },
+    {
+      "id": "a1-u05-q16",
+      "level": "A1",
+      "module": "practice",
+      "topic": "there-is-are",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "Excuse me, is there a bank near here?",
+      "target": "Excuse me, is there a bank near here?"
+    },
+    {
+      "id": "a1-u05-q17",
+      "level": "A1",
+      "module": "practice",
+      "topic": "there-is-are",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih kalimat yang benar.",
+      "options": [
+        "There is two parks.",
+        "There are two parks.",
+        "There are a park."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "a1-u05-q18",
+      "level": "A1",
+      "module": "practice",
+      "topic": "there-is-are",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Tidak ada sekolah di jalan ini.",
+      "answer": [
+        "There is no school on this street",
+        "There isn't a school on this street",
+        "There is not a school on this street"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,362 @@
+{
+  "id": "a2-u05",
+  "level": "A2",
+  "order": 5,
+  "title": "Health & Advice",
+  "titleId": "Kesehatan & Saran",
+  "vocab": [
+    {
+      "word": "headache",
+      "meaning": "sakit kepala",
+      "example": "I have a terrible headache."
+    },
+    {
+      "word": "fever",
+      "meaning": "demam",
+      "example": "The child has a fever."
+    },
+    {
+      "word": "medicine",
+      "meaning": "obat",
+      "example": "Take this medicine twice a day."
+    },
+    {
+      "word": "rest",
+      "meaning": "istirahat",
+      "example": "You need some rest."
+    },
+    {
+      "word": "cough",
+      "meaning": "batuk",
+      "example": "He has a bad cough."
+    },
+    {
+      "word": "exercise",
+      "meaning": "olahraga",
+      "example": "Exercise is good for your heart."
+    },
+    {
+      "word": "healthy",
+      "meaning": "sehat",
+      "example": "She eats healthy food."
+    },
+    {
+      "word": "doctor",
+      "meaning": "dokter",
+      "example": "You should see a doctor."
+    }
+  ],
+  "grammar": {
+    "topic": "should-must",
+    "title": "Should / shouldn't / must / have to",
+    "explanation": "Kata kerja modal + kata kerja dasar (tanpa to, tanpa -s):\n\n• should → saran (sebaiknya): You should rest.\n• shouldn't → saran jangan: You shouldn't eat so much sugar.\n• must → kewajiban kuat / aturan: You must wear a seatbelt.\n• have to / has to → keharusan karena keadaan: I have to work tomorrow.\n• don't have to → tidak perlu (boleh tidak): You don't have to come.\n\nPertanyaan: Should I…? / Do I have to…?",
+    "examples": [
+      "You should see a doctor.",
+      "You shouldn't drink cold water.",
+      "You must take this medicine.",
+      "She has to stay in bed."
+    ]
+  },
+  "questions": [
+    {
+      "id": "a2-u05-q01",
+      "level": "A2",
+      "module": "vocab",
+      "topic": "a2-vocab-health",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Apa arti \"headache\"?",
+      "options": [
+        "sakit perut",
+        "sakit kepala",
+        "sakit gigi",
+        "batuk"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "a2-u05-q02",
+      "level": "A2",
+      "module": "vocab",
+      "topic": "a2-vocab-health",
+      "exam": null,
+      "skill": null,
+      "type": "match",
+      "prompt": "Pasangkan kata bahasa Inggris dengan artinya",
+      "pairs": [
+        [
+          "fever",
+          "demam"
+        ],
+        [
+          "medicine",
+          "obat"
+        ],
+        [
+          "rest",
+          "istirahat"
+        ],
+        [
+          "cough",
+          "batuk"
+        ]
+      ]
+    },
+    {
+      "id": "a2-u05-q03",
+      "level": "A2",
+      "module": "vocab",
+      "topic": "a2-vocab-health",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Bahasa Inggris dari \"sehat\" adalah…",
+      "options": [
+        "healthy",
+        "sick",
+        "tired"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "a2-u05-q04",
+      "level": "A2",
+      "module": "vocab",
+      "topic": "a2-vocab-health",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih yang kamu dengar",
+      "audio": "You should see a doctor.",
+      "answer": 0,
+      "options": [
+        "You should see a doctor.",
+        "You should be a doctor.",
+        "You must see a doctor."
+      ]
+    },
+    {
+      "id": "a2-u05-q05",
+      "level": "A2",
+      "module": "vocab",
+      "topic": "a2-vocab-health",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Anak itu demam.",
+      "answer": [
+        "The child has a fever",
+        "The kid has a fever",
+        "That child has a fever"
+      ]
+    },
+    {
+      "id": "a2-u05-q06",
+      "level": "A2",
+      "module": "vocab",
+      "topic": "a2-vocab-health",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Olahraga dalam bahasa Inggris adalah…",
+      "options": [
+        "exercise",
+        "medicine",
+        "rest"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "a2-u05-q07",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "should-must",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "You have a fever. You ___ stay at home.",
+      "options": [
+        "should",
+        "shouldn't",
+        "don't have to"
+      ],
+      "answer": 0,
+      "explanation": "Saran → should."
+    },
+    {
+      "id": "a2-u05-q08",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "should-must",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "You ___ eat so much sugar. It's bad for you.",
+      "options": [
+        "should",
+        "shouldn't",
+        "must"
+      ],
+      "answer": 1,
+      "explanation": "Saran jangan → shouldn't."
+    },
+    {
+      "id": "a2-u05-q09",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "should-must",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "She ___ to take medicine every day. (harus)",
+      "answer": [
+        "has"
+      ],
+      "explanation": "She → has to."
+    },
+    {
+      "id": "a2-u05-q10",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "should-must",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "It's Sunday. I ___ go to work.",
+      "options": [
+        "must",
+        "don't have to",
+        "have to"
+      ],
+      "answer": 1,
+      "explanation": "Tidak perlu → don't have to."
+    },
+    {
+      "id": "a2-u05-q11",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "should-must",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "You should ___ (rest) more.",
+      "answer": [
+        "rest"
+      ],
+      "explanation": "Setelah modal pakai kata kerja dasar."
+    },
+    {
+      "id": "a2-u05-q12",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "should-must",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Apakah saya harus minum obat ini?\"",
+      "words": [
+        "do",
+        "I",
+        "have",
+        "to",
+        "take",
+        "this",
+        "medicine",
+        "has"
+      ],
+      "answer": "Do I have to take this medicine?"
+    },
+    {
+      "id": "a2-u05-q13",
+      "level": "A2",
+      "module": "practice",
+      "topic": "should-must",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Kamu sebaiknya istirahat.",
+      "answer": [
+        "You should rest",
+        "You should take a rest",
+        "You should get some rest"
+      ]
+    },
+    {
+      "id": "a2-u05-q14",
+      "level": "A2",
+      "module": "practice",
+      "topic": "should-must",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Dia (laki-laki) batuknya parah.\"",
+      "words": [
+        "he",
+        "has",
+        "a",
+        "bad",
+        "cough",
+        "have"
+      ],
+      "answer": "He has a bad cough."
+    },
+    {
+      "id": "a2-u05-q15",
+      "level": "A2",
+      "module": "practice",
+      "topic": "should-must",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Ketik apa yang kamu dengar",
+      "audio": "Take this medicine twice a day.",
+      "answer": [
+        "Take this medicine twice a day"
+      ]
+    },
+    {
+      "id": "a2-u05-q16",
+      "level": "A2",
+      "module": "practice",
+      "topic": "should-must",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "You should drink more water.",
+      "target": "You should drink more water."
+    },
+    {
+      "id": "a2-u05-q17",
+      "level": "A2",
+      "module": "practice",
+      "topic": "should-must",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih kalimat yang benar.",
+      "options": [
+        "You should to rest.",
+        "You should rest.",
+        "You should resting."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "a2-u05-q18",
+      "level": "A2",
+      "module": "practice",
+      "topic": "should-must",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Kamu tidak boleh merokok di sini.",
+      "answer": [
+        "You must not smoke here",
+        "You mustn't smoke here",
+        "You can't smoke here",
+        "You cannot smoke here"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+# CLAUDE.md
+
+Panduan proyek untuk Claude Code. Baca file ini sebelum mengerjakan apa pun di repo ini.
+
+## Ringkasan proyek
+
+Aplikasi belajar bahasa Inggris ala Duolingo, **untuk dipakai sendiri** (internal, satu pengguna).
+Berbasis website, dipasang di HP sebagai **PWA** (Add to Home Screen), bisa dipakai offline.
+
+Tujuan belajar: naik bertahap dari **A1 sampai C2 (CEFR)**, dengan target awal **B2 / IELTS ~6.0–6.5**
+untuk persiapan kuliah di luar negeri. Ada persiapan **IELTS** dan **TOEFL iBT (skala baru 1–6, sejak Jan 2026)**.
+
+Bahasa UI: **Indonesia**. Konten soal: Inggris, dengan penjelasan dalam bahasa Indonesia.
+
+## Aturan wajib
+
+1. **Semua harus gratis.** Jangan menambahkan layanan, API, atau library berbayar. Jangan pakai API yang butuh kartu kredit.
+   Kalau sebuah fitur butuh layanan berbayar, tanyakan dulu dan tawarkan alternatif gratis.
+2. **Tanpa sistem energi / nyawa.** Belajar tidak boleh dibatasi. Salah menjawab tidak menghukum, cukup masuk antrian ulang.
+3. **Tanpa backend wajib.** Progres disimpan lokal di perangkat (IndexedDB). Sinkronisasi cloud bersifat opsional (Supabase/Firebase free tier) dan tidak boleh jadi syarat aplikasi berjalan.
+4. **Mobile-first.** Desain untuk layar HP ±390px. Touch target minimal 44px.
+5. **Konten = data, bukan kode.** Soal disimpan sebagai file JSON di `src/content/`. Jangan menulis soal hardcode di komponen.
+
+## Tech stack
+
+| Bagian | Pilihan |
+|---|---|
+| Framework | React + Vite + TypeScript |
+| PWA | `vite-plugin-pwa` (manifest + service worker, offline) |
+| Styling | Tailwind CSS |
+| State | Zustand |
+| Penyimpanan lokal | IndexedDB via `idb-keyval` atau Dexie |
+| Routing | React Router |
+| Suara (TTS) | Web Speech API `speechSynthesis` (lang `en-US` / `en-GB`) |
+| Speaking (STT) | Web Speech API `SpeechRecognition` (Chrome Android), dengan fallback kalau tidak didukung |
+| Kamus | Free Dictionary API `https://api.dictionaryapi.dev` (tanpa API key; cache hasilnya) |
+| Hosting | Vercel / Netlify / Cloudflare Pages / GitHub Pages (static, free) |
+
+## Perintah
+
+```bash
+npm install
+npm run dev       # server lokal
+npm run build     # build produksi
+npm run preview   # cek hasil build (termasuk PWA)
+npm run lint
+npm run test      # Vitest
+npm run validate:content   # cek semua JSON soal sesuai schema
+```
+
+## Struktur folder
+
+```
+src/
+  app/            # routing, layout, provider
+  features/
+    home/         # peta belajar (level → unit → lesson)
+    lesson/       # engine soal, layar soal, feedback
+    result/       # layar hasil pelajaran
+    review/       # menu "Ulang" (spaced repetition)
+    vocab/        # Vocab Bank + flashcard
+    grammar/      # Grammar Book + latihan per topik
+    placement/    # tes penempatan
+    exam/         # Exam Prep IELTS & TOEFL
+    profile/      # statistik, streak, pengaturan
+  components/     # UI umum (Button, ProgressBar, Chip, ...)
+  content/
+    a1/           # unit-01-greetings.json, ...
+    a2/
+    b1/ b2/ c1/ c2/
+    exam/ielts/ exam/toefl/
+    schema.ts     # tipe + validasi (zod)
+  lib/
+    srs.ts        # algoritma spaced repetition (SM-2)
+    storage.ts    # wrapper IndexedDB
+    speech.ts     # TTS & STT
+    scoring.ts    # XP, akurasi, streak
+public/
+  icons/          # ikon PWA 192 & 512
+```
+
+## Struktur konten
+
+```
+Level (A1–C2)
+ └─ Unit (topik)
+     └─ Lesson (5–10 soal campuran)
+         ├─ vocab     → kata-kata unit
+         ├─ grammar   → satu aturan per unit
+         └─ practice  → soal campuran
+```
+
+Menu terpisah: **Vocab Bank**, **Grammar Book**, **Ujian Naik Level**, **Exam Prep** (IELTS/TOEFL, terbuka mulai B1), **Placement Test** di awal.
+
+Lesson tidak ditulis manual: dibentuk otomatis dari `questions` unit, dikelompokkan per `module` (vocab → grammar → practice), maks. 10 soal per lesson (`src/lib/lessons.ts`). Id lesson = `<unitId>-l<n>`.
+
+### Format file unit
+
+```json
+{
+  "id": "a1-u01",
+  "level": "A1",
+  "order": 1,
+  "title": "Greetings & Introductions",
+  "titleId": "Salam & Perkenalan",
+  "vocab": [
+    { "word": "hello", "meaning": "halo", "example": "Hello, I'm Rina." }
+  ],
+  "grammar": {
+    "topic": "to-be",
+    "title": "To be: am / is / are",
+    "explanation": "I → am, he/she/it → is, you/we/they → are.",
+    "examples": ["I am a developer.", "She is my friend."]
+  },
+  "questions": []
+}
+```
+
+### Format soal
+
+```json
+{
+  "id": "a1-u01-q01",
+  "level": "A1",
+  "module": "vocab | grammar | practice | exam",
+  "topic": "to-be",
+  "exam": null,
+  "skill": null,
+  "type": "choice | translate | arrange | fill | listen | speak | match",
+  "prompt": "I ___ a developer.",
+  "options": ["am", "is", "are"],
+  "answer": 0,
+  "explanation": "Subjek I selalu memakai am."
+}
+```
+
+Aturan per `type`:
+- `choice` → `options` + `answer` (index).
+- `translate` / `fill` → `answer` berupa **array** jawaban yang diterima. Bandingkan setelah normalisasi (huruf kecil, trim, hapus tanda baca akhir, `I'm` = `I am`).
+- `arrange` → `words` (array kata acak, boleh ada pengecoh) + `answer` (string kalimat benar).
+- `listen` → `audio` (teks yang dibacakan TTS) + `answer`.
+- `speak` → `target` (kalimat yang diucapkan); nilai dengan kemiripan teks hasil STT, toleran terhadap kesalahan kecil.
+- `match` → `pairs` (array `[en, id]`).
+- Soal ujian memakai `exam: "ielts" | "toefl"` dan `skill: "listening" | "reading" | "writing" | "speaking"`.
+
+`id` harus unik dan stabil. Jangan mengganti `id` soal yang sudah ada, karena progres SRS tersimpan berdasarkan `id`.
+
+## Logika belajar
+
+- **XP**: benar = +10 per soal, bonus selesai lesson = +5. Tidak ada pengurangan XP.
+- **Streak**: bertambah jika target harian XP tercapai hari itu (default 30 XP, bisa diatur).
+- **Spaced repetition (SM-2)**: setiap soal/kata yang salah masuk antrian menu "Ulang". Simpan `ease`, `interval`, `due` per `id`.
+- **Naik level**: unit terbuka berurutan; level berikutnya terbuka setelah lulus Ujian Level (≥80%).
+- **Placement test**: 20–30 soal A1–C1, menentukan level awal.
+- **Writing/Speaking IELTS/TOEFL**: tanpa AI berbayar. Tampilkan rubrik untuk menilai sendiri + contoh jawaban per band.
+
+## Desain
+
+Mockup ada di canvas Claude Design "Aplikasi Belajar Bahasa Inggris – UI/UX": Beranda (peta belajar), Layar Soal, Hasil.
+
+- Font: **Nunito** (700–900 untuk judul).
+- Warna: hijau utama `#2F9E44` (gelap `#1F7A35`), oranye streak/aksi `#F08C00`, biru audio `#1C7ED6`, latar `#F6F7F2`, teks `#1E2A22`, abu teks sekunder `#5B6B60`, garis `#E3E7DF`.
+- Feedback benar: latar `#D3F9D8`. Feedback salah: latar `#FFE3E3`, tombol `#E03131`.
+- Tombol "3D": `box-shadow: 0 4px 0 <warna lebih gelap>`, radius 16px.
+- Ikon: SVG garis (mis. Lucide). Jangan pakai emoji sebagai ikon.
+- Navigasi bawah: Belajar, Ulang, Kamus, Profil.
+
+## Roadmap
+
+1. [x] Setup project (Vite + React + TS + Tailwind + PWA), deploy pertama (workflow GitHub Pages siap; aktifkan Pages di Settings)
+2. [x] Engine soal: `choice`, `translate`, `arrange`, `fill`, `listen`
+3. [x] Konten **A1** dan **A2** (vocab + grammar + practice)
+4. [x] XP, streak, target harian, simpan progres di IndexedDB
+5. [x] Menu Ulang (SRS), Vocab Bank, Grammar Book
+6. [x] Placement test + Ujian Naik Level
+7. [ ] Konten B1–B2 + Exam Prep IELTS Listening & Reading
+8. [ ] IELTS Writing/Speaking, TOEFL
+9. [ ] Konten C1–C2
+
+## Konvensi kerja
+
+- Commit kecil dan jelas, pesan commit dalam bahasa Inggris.
+- Setiap menambah konten, jalankan `npm run validate:content`.
+- Komponen ditulis sebagai function component + hooks, file `PascalCase.tsx`.
+- Teks UI dalam bahasa Indonesia, kumpulkan di satu tempat (`src/app/strings.ts`) agar mudah diubah.
+- Uji di layar HP (DevTools mode mobile) sebelum menganggap fitur selesai.

@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+body {
+  @apply bg-bg text-ink font-sans antialiased;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-y: none;
+}
+.btn3d { box-shadow: 0 4px 0 var(--shadow); transition: transform .06s, box-shadow .06s; }
+.btn3d:active:not(:disabled) { transform: translateY(4px); box-shadow: 0 0 0 var(--shadow); }
+svg { flex-shrink: 0; }
+.pb-safe { padding-bottom: env(safe-area-inset-bottom); }
+.pt-safe { padding-top: env(safe-area-inset-top); }
+@keyframes pop { 0% { transform: scale(.9); opacity: 0 } 100% { transform: scale(1); opacity: 1 } }
+.animate-pop { animation: pop .18s ease-out; }
+@keyframes slideup { from { transform: translateY(100%) } to { transform: translateY(0) } }
+.animate-slideup { animation: slideup .2s ease-out; }

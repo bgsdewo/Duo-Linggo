@@ -1,0 +1,358 @@
+{
+  "id": "a1-u03",
+  "level": "A1",
+  "order": 3,
+  "title": "Daily Routine",
+  "titleId": "Rutinitas Harian",
+  "vocab": [
+    {
+      "word": "wake up",
+      "meaning": "bangun tidur",
+      "example": "I wake up at six."
+    },
+    {
+      "word": "breakfast",
+      "meaning": "sarapan",
+      "example": "We have breakfast at seven."
+    },
+    {
+      "word": "go to work",
+      "meaning": "berangkat kerja",
+      "example": "She goes to work by bus."
+    },
+    {
+      "word": "every day",
+      "meaning": "setiap hari",
+      "example": "I study English every day."
+    },
+    {
+      "word": "usually",
+      "meaning": "biasanya",
+      "example": "He usually drinks coffee."
+    },
+    {
+      "word": "always",
+      "meaning": "selalu",
+      "example": "They always walk to school."
+    },
+    {
+      "word": "never",
+      "meaning": "tidak pernah",
+      "example": "I never eat meat."
+    },
+    {
+      "word": "sleep",
+      "meaning": "tidur",
+      "example": "The baby sleeps a lot."
+    }
+  ],
+  "grammar": {
+    "topic": "present-simple",
+    "title": "Present simple: kebiasaan & fakta",
+    "explanation": "Present simple dipakai untuk kebiasaan, rutinitas, dan fakta.\n\n• I / you / we / they + kata kerja dasar → I work.\n• he / she / it + kata kerja + -s/-es → She works. He watches.\n\nNegatif: do not (don't) / does not (doesn't) + kata kerja dasar → She doesn't work.\nPertanyaan: Do / Does + subjek + kata kerja dasar → Does he work?\n\nKata keterangan frekuensi (always, usually, never) diletakkan sebelum kata kerja utama.",
+    "examples": [
+      "I wake up at six.",
+      "She goes to work by bus.",
+      "He doesn't drink tea.",
+      "Do you like coffee?"
+    ]
+  },
+  "questions": [
+    {
+      "id": "a1-u03-q01",
+      "level": "A1",
+      "module": "vocab",
+      "topic": "a1-vocab-daily-routine",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Apa arti \"breakfast\"?",
+      "options": [
+        "makan siang",
+        "sarapan",
+        "makan malam",
+        "camilan"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "a1-u03-q02",
+      "level": "A1",
+      "module": "vocab",
+      "topic": "a1-vocab-daily-routine",
+      "exam": null,
+      "skill": null,
+      "type": "match",
+      "prompt": "Pasangkan kata bahasa Inggris dengan artinya",
+      "pairs": [
+        [
+          "always",
+          "selalu"
+        ],
+        [
+          "never",
+          "tidak pernah"
+        ],
+        [
+          "usually",
+          "biasanya"
+        ],
+        [
+          "every day",
+          "setiap hari"
+        ]
+      ]
+    },
+    {
+      "id": "a1-u03-q03",
+      "level": "A1",
+      "module": "vocab",
+      "topic": "a1-vocab-daily-routine",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih yang kamu dengar",
+      "audio": "I wake up at six.",
+      "answer": 2,
+      "options": [
+        "I wake up at seven.",
+        "I get up at six.",
+        "I wake up at six."
+      ]
+    },
+    {
+      "id": "a1-u03-q04",
+      "level": "A1",
+      "module": "vocab",
+      "topic": "a1-vocab-daily-routine",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Bahasa Inggris dari \"tidur\" adalah…",
+      "options": [
+        "sleep",
+        "wake up",
+        "walk",
+        "eat"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "a1-u03-q05",
+      "level": "A1",
+      "module": "vocab",
+      "topic": "a1-vocab-daily-routine",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Saya belajar bahasa Inggris setiap hari.",
+      "answer": [
+        "I study English every day",
+        "I learn English every day",
+        "Every day I study English"
+      ]
+    },
+    {
+      "id": "a1-u03-q06",
+      "level": "A1",
+      "module": "vocab",
+      "topic": "a1-vocab-daily-routine",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Kegiatan pertama di pagi hari biasanya…",
+      "options": [
+        "go to bed",
+        "wake up",
+        "have dinner"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "a1-u03-q07",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "present-simple",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "She ___ to work by bus.",
+      "options": [
+        "go",
+        "goes",
+        "going"
+      ],
+      "answer": 1,
+      "explanation": "He/she/it + -es untuk go → goes."
+    },
+    {
+      "id": "a1-u03-q08",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "present-simple",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "They ___ coffee every morning.",
+      "options": [
+        "drinks",
+        "drink",
+        "drinking"
+      ],
+      "answer": 1,
+      "explanation": "They memakai kata kerja dasar."
+    },
+    {
+      "id": "a1-u03-q09",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "present-simple",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "He ___ (watch) TV every night.",
+      "answer": [
+        "watches"
+      ],
+      "explanation": "Kata kerja berakhiran -ch → tambah -es."
+    },
+    {
+      "id": "a1-u03-q10",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "present-simple",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "I ___ eat meat.",
+      "options": [
+        "doesn't",
+        "don't",
+        "not"
+      ],
+      "answer": 1,
+      "explanation": "I → don't + kata kerja dasar."
+    },
+    {
+      "id": "a1-u03-q11",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "present-simple",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "___ she like music? (Apakah)",
+      "answer": [
+        "Does"
+      ],
+      "explanation": "Pertanyaan untuk she: Does."
+    },
+    {
+      "id": "a1-u03-q12",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "present-simple",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Dia (laki-laki) selalu berjalan ke kantor.\"",
+      "words": [
+        "he",
+        "always",
+        "walks",
+        "to",
+        "work",
+        "walk"
+      ],
+      "answer": "He always walks to work.",
+      "explanation": "Always sebelum kata kerja; he + walks."
+    },
+    {
+      "id": "a1-u03-q13",
+      "level": "A1",
+      "module": "practice",
+      "topic": "present-simple",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Dia (perempuan) tidak minum teh.",
+      "answer": [
+        "She does not drink tea",
+        "She doesn't drink tea"
+      ]
+    },
+    {
+      "id": "a1-u03-q14",
+      "level": "A1",
+      "module": "practice",
+      "topic": "present-simple",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Kami sarapan jam tujuh.\"",
+      "words": [
+        "we",
+        "have",
+        "breakfast",
+        "at",
+        "seven",
+        "has"
+      ],
+      "answer": "We have breakfast at seven."
+    },
+    {
+      "id": "a1-u03-q15",
+      "level": "A1",
+      "module": "practice",
+      "topic": "present-simple",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Ketik apa yang kamu dengar",
+      "audio": "He usually drinks coffee.",
+      "answer": [
+        "He usually drinks coffee"
+      ]
+    },
+    {
+      "id": "a1-u03-q16",
+      "level": "A1",
+      "module": "practice",
+      "topic": "present-simple",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "I usually wake up at six.",
+      "target": "I usually wake up at six."
+    },
+    {
+      "id": "a1-u03-q17",
+      "level": "A1",
+      "module": "practice",
+      "topic": "present-simple",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih kalimat yang benar.",
+      "options": [
+        "She never eat meat.",
+        "She never eats meat.",
+        "She eats never meat."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "a1-u03-q18",
+      "level": "A1",
+      "module": "practice",
+      "topic": "present-simple",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Apakah kamu bekerja setiap hari?",
+      "answer": [
+        "Do you work every day"
+      ]
+    }
+  ]
+}

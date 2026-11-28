@@ -1,0 +1,358 @@
+{
+  "id": "a2-u01",
+  "level": "A2",
+  "order": 1,
+  "title": "Last Weekend",
+  "titleId": "Akhir Pekan Lalu",
+  "vocab": [
+    {
+      "word": "yesterday",
+      "meaning": "kemarin",
+      "example": "I visited my aunt yesterday."
+    },
+    {
+      "word": "last week",
+      "meaning": "minggu lalu",
+      "example": "We went to Bali last week."
+    },
+    {
+      "word": "ago",
+      "meaning": "yang lalu",
+      "example": "She moved here two years ago."
+    },
+    {
+      "word": "visit",
+      "meaning": "mengunjungi",
+      "example": "They visited the museum."
+    },
+    {
+      "word": "buy",
+      "meaning": "membeli",
+      "example": "I bought a new phone."
+    },
+    {
+      "word": "see",
+      "meaning": "melihat",
+      "example": "We saw a good film."
+    },
+    {
+      "word": "tired",
+      "meaning": "lelah",
+      "example": "I was tired after work."
+    },
+    {
+      "word": "weekend",
+      "meaning": "akhir pekan",
+      "example": "What did you do at the weekend?"
+    }
+  ],
+  "grammar": {
+    "topic": "past-simple",
+    "title": "Past simple: regular & irregular",
+    "explanation": "Past simple dipakai untuk kejadian yang sudah selesai di masa lalu (yesterday, last week, two days ago).\n\n• Regular: kata kerja + -ed → work → worked, visit → visited, stop → stopped.\n• Irregular: bentuk khusus → go → went, see → saw, buy → bought, have → had, eat → ate.\n• To be: I/he/she/it → was, you/we/they → were.\n\nNegatif: did not (didn't) + kata kerja dasar → I didn't go.\nPertanyaan: Did + subjek + kata kerja dasar → Did you see it?",
+    "examples": [
+      "I visited my aunt yesterday.",
+      "We went to Bali last week.",
+      "She didn't buy anything.",
+      "Did you see the film?"
+    ]
+  },
+  "questions": [
+    {
+      "id": "a2-u01-q01",
+      "level": "A2",
+      "module": "vocab",
+      "topic": "a2-vocab-past-weekend",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Apa arti \"yesterday\"?",
+      "options": [
+        "besok",
+        "hari ini",
+        "kemarin",
+        "lusa"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "a2-u01-q02",
+      "level": "A2",
+      "module": "vocab",
+      "topic": "a2-vocab-past-weekend",
+      "exam": null,
+      "skill": null,
+      "type": "match",
+      "prompt": "Pasangkan kata bahasa Inggris dengan artinya",
+      "pairs": [
+        [
+          "visit",
+          "mengunjungi"
+        ],
+        [
+          "buy",
+          "membeli"
+        ],
+        [
+          "tired",
+          "lelah"
+        ],
+        [
+          "weekend",
+          "akhir pekan"
+        ]
+      ]
+    },
+    {
+      "id": "a2-u01-q03",
+      "level": "A2",
+      "module": "vocab",
+      "topic": "a2-vocab-past-weekend",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"Two years ago\" artinya…",
+      "options": [
+        "dua tahun lagi",
+        "dua tahun yang lalu",
+        "selama dua tahun"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "a2-u01-q04",
+      "level": "A2",
+      "module": "vocab",
+      "topic": "a2-vocab-past-weekend",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih yang kamu dengar",
+      "audio": "We went to Bali last week.",
+      "answer": 1,
+      "options": [
+        "We go to Bali every week.",
+        "We went to Bali last week.",
+        "We want to go to Bali."
+      ]
+    },
+    {
+      "id": "a2-u01-q05",
+      "level": "A2",
+      "module": "vocab",
+      "topic": "a2-vocab-past-weekend",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Saya lelah setelah bekerja.",
+      "answer": [
+        "I was tired after work",
+        "I was tired after working"
+      ]
+    },
+    {
+      "id": "a2-u01-q06",
+      "level": "A2",
+      "module": "vocab",
+      "topic": "a2-vocab-past-weekend",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Bahasa Inggris dari \"minggu lalu\" adalah…",
+      "options": [
+        "next week",
+        "last week",
+        "this week"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "a2-u01-q07",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "past-simple",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "I ___ my grandmother yesterday.",
+      "options": [
+        "visit",
+        "visited",
+        "visiting"
+      ],
+      "answer": 1,
+      "explanation": "Regular verb + -ed."
+    },
+    {
+      "id": "a2-u01-q08",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "past-simple",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "She ___ to the market last Sunday.",
+      "options": [
+        "goes",
+        "went",
+        "go"
+      ],
+      "answer": 1,
+      "explanation": "Go → went (irregular)."
+    },
+    {
+      "id": "a2-u01-q09",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "past-simple",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "We ___ (see) a great film last night.",
+      "answer": [
+        "saw"
+      ],
+      "explanation": "See → saw."
+    },
+    {
+      "id": "a2-u01-q10",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "past-simple",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "They ___ at home yesterday.",
+      "options": [
+        "was",
+        "were",
+        "are"
+      ],
+      "answer": 1,
+      "explanation": "They → were."
+    },
+    {
+      "id": "a2-u01-q11",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "past-simple",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "I didn't ___ (buy) anything.",
+      "answer": [
+        "buy"
+      ],
+      "explanation": "Setelah didn't pakai kata kerja dasar."
+    },
+    {
+      "id": "a2-u01-q12",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "past-simple",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Apakah kamu makan siang?\"",
+      "words": [
+        "did",
+        "you",
+        "have",
+        "lunch",
+        "had"
+      ],
+      "answer": "Did you have lunch?",
+      "explanation": "Did + subjek + kata kerja dasar."
+    },
+    {
+      "id": "a2-u01-q13",
+      "level": "A2",
+      "module": "practice",
+      "topic": "past-simple",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Kami pergi ke pantai kemarin.",
+      "answer": [
+        "We went to the beach yesterday",
+        "Yesterday we went to the beach"
+      ]
+    },
+    {
+      "id": "a2-u01-q14",
+      "level": "A2",
+      "module": "practice",
+      "topic": "past-simple",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Dia (perempuan) tidak datang ke pesta.\"",
+      "words": [
+        "she",
+        "didn't",
+        "come",
+        "to",
+        "the",
+        "party",
+        "came"
+      ],
+      "answer": "She didn't come to the party."
+    },
+    {
+      "id": "a2-u01-q15",
+      "level": "A2",
+      "module": "practice",
+      "topic": "past-simple",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Ketik apa yang kamu dengar",
+      "audio": "I bought a new phone.",
+      "answer": [
+        "I bought a new phone"
+      ]
+    },
+    {
+      "id": "a2-u01-q16",
+      "level": "A2",
+      "module": "practice",
+      "topic": "past-simple",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "Last weekend I visited my friends.",
+      "target": "Last weekend I visited my friends."
+    },
+    {
+      "id": "a2-u01-q17",
+      "level": "A2",
+      "module": "practice",
+      "topic": "past-simple",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih kalimat yang benar.",
+      "options": [
+        "Did you went home?",
+        "Did you go home?",
+        "Do you went home?"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "a2-u01-q18",
+      "level": "A2",
+      "module": "practice",
+      "topic": "past-simple",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Apa yang kamu lakukan akhir pekan lalu?",
+      "answer": [
+        "What did you do last weekend",
+        "What did you do at the weekend",
+        "What did you do on the weekend"
+      ]
+    }
+  ]
+}

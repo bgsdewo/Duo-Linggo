@@ -1,0 +1,405 @@
+{
+  "id": "placement",
+  "questions": [
+    {
+      "id": "placement-q01",
+      "level": "A1",
+      "module": "exam",
+      "topic": "placement",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "She ___ a doctor.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "placement-q02",
+      "level": "A1",
+      "module": "exam",
+      "topic": "placement",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "I ___ coffee every morning.",
+      "options": [
+        "drink",
+        "drinks",
+        "drinking"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "placement-q03",
+      "level": "A1",
+      "module": "exam",
+      "topic": "placement",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "There ___ two books on the table.",
+      "options": [
+        "is",
+        "are",
+        "be"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "placement-q04",
+      "level": "A1",
+      "module": "exam",
+      "topic": "placement",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "This is ___ apple.",
+      "options": [
+        "a",
+        "an",
+        "the some"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "placement-q05",
+      "level": "A1",
+      "module": "exam",
+      "topic": "placement",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "___ name is Tom. He is my brother.",
+      "options": [
+        "Her",
+        "His",
+        "Their"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "placement-q06",
+      "level": "A2",
+      "module": "exam",
+      "topic": "placement",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "We ___ to the cinema last night.",
+      "options": [
+        "go",
+        "went",
+        "gone"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "placement-q07",
+      "level": "A2",
+      "module": "exam",
+      "topic": "placement",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "My house is ___ than yours.",
+      "options": [
+        "big",
+        "bigger",
+        "biggest"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "placement-q08",
+      "level": "A2",
+      "module": "exam",
+      "topic": "placement",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Look at the sky! It ___ rain.",
+      "options": [
+        "is going to",
+        "goes",
+        "rained"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "placement-q09",
+      "level": "A2",
+      "module": "exam",
+      "topic": "placement",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Have you ever ___ to Singapore?",
+      "options": [
+        "be",
+        "was",
+        "been"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "placement-q10",
+      "level": "A2",
+      "module": "exam",
+      "topic": "placement",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "You look ill. You ___ see a doctor.",
+      "options": [
+        "should",
+        "mustn't",
+        "don't have to"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "placement-q11",
+      "level": "B1",
+      "module": "exam",
+      "topic": "placement",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "If it ___ tomorrow, we will stay at home.",
+      "options": [
+        "rains",
+        "will rain",
+        "rained"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "placement-q12",
+      "level": "B1",
+      "module": "exam",
+      "topic": "placement",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "I ___ TV when the phone rang.",
+      "options": [
+        "watched",
+        "was watching",
+        "have watched"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "placement-q13",
+      "level": "B1",
+      "module": "exam",
+      "topic": "placement",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "This bridge ___ in 1990.",
+      "options": [
+        "built",
+        "was built",
+        "has built"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "placement-q14",
+      "level": "B1",
+      "module": "exam",
+      "topic": "placement",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "She asked me where I ___.",
+      "options": [
+        "live",
+        "lived",
+        "am living"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "placement-q15",
+      "level": "B1",
+      "module": "exam",
+      "topic": "placement",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "I'm not used to ___ up so early.",
+      "options": [
+        "get",
+        "getting",
+        "got"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "placement-q16",
+      "level": "B2",
+      "module": "exam",
+      "topic": "placement",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "If I ___ more time, I would have finished the report.",
+      "options": [
+        "had",
+        "had had",
+        "have had"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "placement-q17",
+      "level": "B2",
+      "module": "exam",
+      "topic": "placement",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "By the time we arrived, the film ___.",
+      "options": [
+        "already started",
+        "had already started",
+        "has already started"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "placement-q18",
+      "level": "B2",
+      "module": "exam",
+      "topic": "placement",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "She denied ___ the money.",
+      "options": [
+        "to take",
+        "taking",
+        "take"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "placement-q19",
+      "level": "B2",
+      "module": "exam",
+      "topic": "placement",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "The results were ___ than we had expected.",
+      "options": [
+        "far better",
+        "very better",
+        "more good"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "placement-q20",
+      "level": "B2",
+      "module": "exam",
+      "topic": "placement",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Choose the closest meaning: \"The plan was put off.\"",
+      "options": [
+        "cancelled",
+        "postponed",
+        "approved"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "placement-q21",
+      "level": "C1",
+      "module": "exam",
+      "topic": "placement",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Not only ___ late, but he also forgot the documents.",
+      "options": [
+        "he arrived",
+        "did he arrive",
+        "he did arrive"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "placement-q22",
+      "level": "C1",
+      "module": "exam",
+      "topic": "placement",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Had I known about the delay, I ___ a later train.",
+      "options": [
+        "would take",
+        "would have taken",
+        "had taken"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "placement-q23",
+      "level": "C1",
+      "module": "exam",
+      "topic": "placement",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "The committee insisted that the proposal ___ revised.",
+      "options": [
+        "is",
+        "be",
+        "was being"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "placement-q24",
+      "level": "C1",
+      "module": "exam",
+      "topic": "placement",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Choose the closest meaning: \"Her argument was cogent.\"",
+      "options": [
+        "convincing",
+        "confusing",
+        "emotional"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "placement-q25",
+      "level": "C1",
+      "module": "exam",
+      "topic": "placement",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "The new policy is likely to ___ widespread criticism.",
+      "options": [
+        "draw",
+        "pull",
+        "take"
+      ],
+      "answer": 0
+    }
+  ]
+}

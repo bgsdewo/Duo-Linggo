@@ -1,0 +1,362 @@
+{
+  "id": "a2-u02",
+  "level": "A2",
+  "order": 2,
+  "title": "Future Plans",
+  "titleId": "Rencana ke Depan",
+  "vocab": [
+    {
+      "word": "tomorrow",
+      "meaning": "besok",
+      "example": "I am going to call her tomorrow."
+    },
+    {
+      "word": "next year",
+      "meaning": "tahun depan",
+      "example": "He is going to study abroad next year."
+    },
+    {
+      "word": "plan",
+      "meaning": "rencana",
+      "example": "What are your plans for the holiday?"
+    },
+    {
+      "word": "travel",
+      "meaning": "bepergian",
+      "example": "We love to travel."
+    },
+    {
+      "word": "save money",
+      "meaning": "menabung",
+      "example": "I am saving money for a laptop."
+    },
+    {
+      "word": "abroad",
+      "meaning": "luar negeri",
+      "example": "She wants to study abroad."
+    },
+    {
+      "word": "apply",
+      "meaning": "mendaftar / melamar",
+      "example": "I am going to apply for a scholarship."
+    },
+    {
+      "word": "soon",
+      "meaning": "segera",
+      "example": "The train will arrive soon."
+    }
+  ],
+  "grammar": {
+    "topic": "going-to-will",
+    "title": "Be going to vs will",
+    "explanation": "• be going to + kata kerja dasar → rencana yang sudah diputuskan.\n  I am going to study abroad next year.\n• will + kata kerja dasar → keputusan spontan, janji, atau prediksi.\n  I'm thirsty. I'll get some water. / It will rain tomorrow.\n\nNegatif: I'm not going to… / I won't (will not)…\nPertanyaan: Are you going to…? / Will you…?",
+    "examples": [
+      "I am going to apply for a scholarship.",
+      "She is going to travel to Japan.",
+      "I'll help you.",
+      "It won't be easy."
+    ]
+  },
+  "questions": [
+    {
+      "id": "a2-u02-q01",
+      "level": "A2",
+      "module": "vocab",
+      "topic": "a2-vocab-plans",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Apa arti \"abroad\"?",
+      "options": [
+        "dalam negeri",
+        "luar negeri",
+        "di rumah",
+        "di kota"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "a2-u02-q02",
+      "level": "A2",
+      "module": "vocab",
+      "topic": "a2-vocab-plans",
+      "exam": null,
+      "skill": null,
+      "type": "match",
+      "prompt": "Pasangkan kata bahasa Inggris dengan artinya",
+      "pairs": [
+        [
+          "tomorrow",
+          "besok"
+        ],
+        [
+          "plan",
+          "rencana"
+        ],
+        [
+          "travel",
+          "bepergian"
+        ],
+        [
+          "soon",
+          "segera"
+        ]
+      ]
+    },
+    {
+      "id": "a2-u02-q03",
+      "level": "A2",
+      "module": "vocab",
+      "topic": "a2-vocab-plans",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"Save money\" artinya…",
+      "options": [
+        "membelanjakan uang",
+        "menabung",
+        "meminjam uang"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "a2-u02-q04",
+      "level": "A2",
+      "module": "vocab",
+      "topic": "a2-vocab-plans",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih yang kamu dengar",
+      "audio": "He is going to study abroad next year.",
+      "answer": 0,
+      "options": [
+        "He is going to study abroad next year.",
+        "He is studying abroad this year.",
+        "He was going to study abroad."
+      ]
+    },
+    {
+      "id": "a2-u02-q05",
+      "level": "A2",
+      "module": "vocab",
+      "topic": "a2-vocab-plans",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Saya akan mendaftar beasiswa.",
+      "answer": [
+        "I am going to apply for a scholarship",
+        "I will apply for a scholarship",
+        "I'll apply for a scholarship"
+      ]
+    },
+    {
+      "id": "a2-u02-q06",
+      "level": "A2",
+      "module": "vocab",
+      "topic": "a2-vocab-plans",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Bahasa Inggris dari \"tahun depan\" adalah…",
+      "options": [
+        "last year",
+        "next year",
+        "this year"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "a2-u02-q07",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "going-to-will",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "I ___ going to visit Japan next year.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": 0,
+      "explanation": "I + am going to."
+    },
+    {
+      "id": "a2-u02-q08",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "going-to-will",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Look at those clouds! It ___ rain.",
+      "options": [
+        "is going to",
+        "goes to",
+        "going"
+      ],
+      "answer": 0,
+      "explanation": "Prediksi dengan bukti nyata → going to."
+    },
+    {
+      "id": "a2-u02-q09",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "going-to-will",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"The phone is ringing.\" \"I ___ answer it.\"",
+      "options": [
+        "'ll",
+        "am going to",
+        "will to"
+      ],
+      "answer": 0,
+      "explanation": "Keputusan spontan → will."
+    },
+    {
+      "id": "a2-u02-q10",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "going-to-will",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "She is going ___ learn French.",
+      "answer": [
+        "to"
+      ],
+      "explanation": "be going to + kata kerja dasar."
+    },
+    {
+      "id": "a2-u02-q11",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "going-to-will",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "I promise I ___ be late. (tidak akan)",
+      "answer": [
+        "won't",
+        "will not"
+      ],
+      "explanation": "Janji negatif → won't."
+    },
+    {
+      "id": "a2-u02-q12",
+      "level": "A2",
+      "module": "grammar",
+      "topic": "going-to-will",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Apakah kamu akan bepergian musim panas ini?\"",
+      "words": [
+        "are",
+        "you",
+        "going",
+        "to",
+        "travel",
+        "this",
+        "summer",
+        "will"
+      ],
+      "answer": "Are you going to travel this summer?"
+    },
+    {
+      "id": "a2-u02-q13",
+      "level": "A2",
+      "module": "practice",
+      "topic": "going-to-will",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Mereka akan menabung untuk liburan.",
+      "answer": [
+        "They are going to save money for the holiday",
+        "They will save money for the holiday",
+        "They're going to save money for the holiday",
+        "They are going to save money for a holiday"
+      ]
+    },
+    {
+      "id": "a2-u02-q14",
+      "level": "A2",
+      "module": "practice",
+      "topic": "going-to-will",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Saya akan membantumu.\"",
+      "words": [
+        "I",
+        "will",
+        "help",
+        "you",
+        "helps"
+      ],
+      "answer": "I will help you."
+    },
+    {
+      "id": "a2-u02-q15",
+      "level": "A2",
+      "module": "practice",
+      "topic": "going-to-will",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Ketik apa yang kamu dengar",
+      "audio": "The train will arrive soon.",
+      "answer": [
+        "The train will arrive soon"
+      ]
+    },
+    {
+      "id": "a2-u02-q16",
+      "level": "A2",
+      "module": "practice",
+      "topic": "going-to-will",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "Next year I am going to study abroad.",
+      "target": "Next year I am going to study abroad."
+    },
+    {
+      "id": "a2-u02-q17",
+      "level": "A2",
+      "module": "practice",
+      "topic": "going-to-will",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih kalimat yang benar.",
+      "options": [
+        "She is going to travels.",
+        "She is going to travel.",
+        "She going to travel."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "a2-u02-q18",
+      "level": "A2",
+      "module": "practice",
+      "topic": "going-to-will",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Apa rencanamu untuk besok?",
+      "answer": [
+        "What are your plans for tomorrow",
+        "What is your plan for tomorrow",
+        "What's your plan for tomorrow"
+      ]
+    }
+  ]
+}

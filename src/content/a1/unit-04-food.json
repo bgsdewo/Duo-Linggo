@@ -1,0 +1,360 @@
+{
+  "id": "a1-u04",
+  "level": "A1",
+  "order": 4,
+  "title": "Food & Drink",
+  "titleId": "Makanan & Minuman",
+  "vocab": [
+    {
+      "word": "rice",
+      "meaning": "nasi",
+      "example": "I eat rice every day."
+    },
+    {
+      "word": "water",
+      "meaning": "air",
+      "example": "Can I have some water?"
+    },
+    {
+      "word": "apple",
+      "meaning": "apel",
+      "example": "She eats an apple."
+    },
+    {
+      "word": "egg",
+      "meaning": "telur",
+      "example": "I want two eggs."
+    },
+    {
+      "word": "bread",
+      "meaning": "roti",
+      "example": "We need some bread."
+    },
+    {
+      "word": "hungry",
+      "meaning": "lapar",
+      "example": "I am very hungry."
+    },
+    {
+      "word": "delicious",
+      "meaning": "lezat",
+      "example": "This soup is delicious."
+    },
+    {
+      "word": "vegetables",
+      "meaning": "sayuran",
+      "example": "Vegetables are good for you."
+    }
+  ],
+  "grammar": {
+    "topic": "articles-some-any",
+    "title": "a / an / some / any",
+    "explanation": "Benda yang bisa dihitung (countable) memakai a/an untuk satu buah:\n• a + bunyi konsonan → a banana, a book, a university\n• an + bunyi vokal → an apple, an orange, an hour\n\nBenda tak terhitung (uncountable: water, rice, bread) tidak memakai a/an.\n• some → kalimat positif: I have some water.\n• any → kalimat negatif & pertanyaan: I don't have any rice. Do you have any eggs?",
+    "examples": [
+      "I eat an apple every day.",
+      "She wants a banana.",
+      "We need some bread.",
+      "Do you have any eggs?"
+    ]
+  },
+  "questions": [
+    {
+      "id": "a1-u04-q01",
+      "level": "A1",
+      "module": "vocab",
+      "topic": "a1-vocab-food",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Apa arti \"hungry\"?",
+      "options": [
+        "haus",
+        "lapar",
+        "kenyang",
+        "lelah"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "a1-u04-q02",
+      "level": "A1",
+      "module": "vocab",
+      "topic": "a1-vocab-food",
+      "exam": null,
+      "skill": null,
+      "type": "match",
+      "prompt": "Pasangkan kata bahasa Inggris dengan artinya",
+      "pairs": [
+        [
+          "rice",
+          "nasi"
+        ],
+        [
+          "water",
+          "air"
+        ],
+        [
+          "bread",
+          "roti"
+        ],
+        [
+          "egg",
+          "telur"
+        ]
+      ]
+    },
+    {
+      "id": "a1-u04-q03",
+      "level": "A1",
+      "module": "vocab",
+      "topic": "a1-vocab-food",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Bahasa Inggris dari \"lezat\" adalah…",
+      "options": [
+        "delicious",
+        "hungry",
+        "healthy",
+        "sweet"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "a1-u04-q04",
+      "level": "A1",
+      "module": "vocab",
+      "topic": "a1-vocab-food",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih yang kamu dengar",
+      "audio": "Can I have some water?",
+      "answer": 1,
+      "options": [
+        "Can I have some milk?",
+        "Can I have some water?",
+        "Can I have the water?"
+      ]
+    },
+    {
+      "id": "a1-u04-q05",
+      "level": "A1",
+      "module": "vocab",
+      "topic": "a1-vocab-food",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Saya sangat lapar.",
+      "answer": [
+        "I am very hungry",
+        "I'm very hungry"
+      ]
+    },
+    {
+      "id": "a1-u04-q06",
+      "level": "A1",
+      "module": "vocab",
+      "topic": "a1-vocab-food",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Mana yang termasuk sayuran?",
+      "options": [
+        "apple",
+        "carrot",
+        "egg",
+        "bread"
+      ],
+      "answer": 1,
+      "explanation": "Carrot (wortel) adalah sayuran."
+    },
+    {
+      "id": "a1-u04-q07",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "articles-some-any",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "She eats ___ apple.",
+      "options": [
+        "a",
+        "an",
+        "some"
+      ],
+      "answer": 1,
+      "explanation": "Apple diawali bunyi vokal → an."
+    },
+    {
+      "id": "a1-u04-q08",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "articles-some-any",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "I want ___ banana.",
+      "options": [
+        "a",
+        "an",
+        "any"
+      ],
+      "answer": 0,
+      "explanation": "Banana diawali bunyi konsonan → a."
+    },
+    {
+      "id": "a1-u04-q09",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "articles-some-any",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "We need ___ bread.",
+      "options": [
+        "a",
+        "an",
+        "some"
+      ],
+      "answer": 2,
+      "explanation": "Bread tak terhitung; kalimat positif → some."
+    },
+    {
+      "id": "a1-u04-q10",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "articles-some-any",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "Do you have ___ eggs? (pertanyaan)",
+      "answer": [
+        "any"
+      ],
+      "explanation": "Pertanyaan → any."
+    },
+    {
+      "id": "a1-u04-q11",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "articles-some-any",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "I don't have ___ rice.",
+      "answer": [
+        "any"
+      ],
+      "explanation": "Kalimat negatif → any."
+    },
+    {
+      "id": "a1-u04-q12",
+      "level": "A1",
+      "module": "grammar",
+      "topic": "articles-some-any",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Dia (laki-laki) makan sebutir telur.\"",
+      "words": [
+        "he",
+        "eats",
+        "an",
+        "egg",
+        "a"
+      ],
+      "answer": "He eats an egg.",
+      "explanation": "Egg diawali vokal → an."
+    },
+    {
+      "id": "a1-u04-q13",
+      "level": "A1",
+      "module": "practice",
+      "topic": "articles-some-any",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Sup ini lezat.",
+      "answer": [
+        "This soup is delicious",
+        "The soup is delicious"
+      ]
+    },
+    {
+      "id": "a1-u04-q14",
+      "level": "A1",
+      "module": "practice",
+      "topic": "articles-some-any",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Boleh saya minta air?\"",
+      "words": [
+        "can",
+        "I",
+        "have",
+        "some",
+        "water",
+        "any"
+      ],
+      "answer": "Can I have some water?",
+      "explanation": "Permintaan sopan memakai some."
+    },
+    {
+      "id": "a1-u04-q15",
+      "level": "A1",
+      "module": "practice",
+      "topic": "articles-some-any",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Ketik apa yang kamu dengar",
+      "audio": "I want two eggs.",
+      "answer": [
+        "I want two eggs"
+      ]
+    },
+    {
+      "id": "a1-u04-q16",
+      "level": "A1",
+      "module": "practice",
+      "topic": "articles-some-any",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "Can I have some water, please?",
+      "target": "Can I have some water, please?"
+    },
+    {
+      "id": "a1-u04-q17",
+      "level": "A1",
+      "module": "practice",
+      "topic": "articles-some-any",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih kalimat yang benar.",
+      "options": [
+        "I have a water.",
+        "I have some water.",
+        "I have an water."
+      ],
+      "answer": 1,
+      "explanation": "Water tak terhitung → some, bukan a/an."
+    },
+    {
+      "id": "a1-u04-q18",
+      "level": "A1",
+      "module": "practice",
+      "topic": "articles-some-any",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Sayuran baik untukmu.",
+      "answer": [
+        "Vegetables are good for you"
+      ]
+    }
+  ]
+}
