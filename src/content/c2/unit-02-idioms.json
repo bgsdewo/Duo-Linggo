@@ -1,0 +1,371 @@
+{
+  "id": "c2-u02",
+  "level": "C2",
+  "order": 2,
+  "title": "Idiomatic English",
+  "titleId": "Idiom & Ungkapan",
+  "vocab": [
+    {
+      "word": "a blessing in disguise",
+      "meaning": "hikmah di balik musibah",
+      "example": "Losing that job was a blessing in disguise."
+    },
+    {
+      "word": "cut corners",
+      "meaning": "mengambil jalan pintas (asal-asalan)",
+      "example": "The builders cut corners to save money."
+    },
+    {
+      "word": "the tip of the iceberg",
+      "meaning": "puncak gunung es (masalah kecil yang terlihat)",
+      "example": "These complaints are just the tip of the iceberg."
+    },
+    {
+      "word": "beat around the bush",
+      "meaning": "berbelit-belit",
+      "example": "Stop beating around the bush and tell me."
+    },
+    {
+      "word": "a double-edged sword",
+      "meaning": "pedang bermata dua",
+      "example": "Social media is a double-edged sword."
+    },
+    {
+      "word": "get the ball rolling",
+      "meaning": "memulai",
+      "example": "Let's get the ball rolling with a quick survey."
+    },
+    {
+      "word": "on the fence",
+      "meaning": "ragu / belum memutuskan",
+      "example": "I'm still on the fence about the offer."
+    },
+    {
+      "word": "hit the nail on the head",
+      "meaning": "tepat sasaran",
+      "example": "You hit the nail on the head with that comment."
+    }
+  ],
+  "grammar": {
+    "topic": "idioms",
+    "title": "Idiom & fixed expressions",
+    "explanation": "Penutur C2 memakai idiom secara alami dan tepat — bukan ditempel paksa.\n\nTips memakai idiom:\n• Perhatikan register: kebanyakan idiom cocok untuk Speaking dan tulisan semi-formal, jarang untuk esai akademik formal.\n• Bentuknya tetap: \"hit the nail on the head\" (bukan \"hit a nail on its head\").\n• Sesuaikan tense dan subjek: She hit the nail on the head. / They're cutting corners.\n• Pahami konotasi: \"cut corners\" negatif; \"get the ball rolling\" netral/positif.\n\nDi IELTS Speaking, idiom yang tepat menaikkan skor Lexical Resource; idiom yang salah konteks justru menurunkannya.",
+    "examples": [
+      "Losing that job turned out to be a blessing in disguise.",
+      "Social media is a double-edged sword for teenagers.",
+      "I'm still on the fence about studying in Australia.",
+      "You hit the nail on the head — the real problem is funding."
+    ]
+  },
+  "questions": [
+    {
+      "id": "c2-u02-q01",
+      "level": "C2",
+      "module": "vocab",
+      "topic": "c2-vocab-idioms",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"A blessing in disguise\" artinya…",
+      "options": [
+        "hikmah di balik musibah",
+        "hadiah yang dibungkus",
+        "berkah palsu",
+        "penyamaran"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "c2-u02-q02",
+      "level": "C2",
+      "module": "vocab",
+      "topic": "c2-vocab-idioms",
+      "exam": null,
+      "skill": null,
+      "type": "match",
+      "prompt": "Pasangkan kata bahasa Inggris dengan artinya",
+      "pairs": [
+        [
+          "cut corners",
+          "jalan pintas asal-asalan"
+        ],
+        [
+          "on the fence",
+          "ragu"
+        ],
+        [
+          "get the ball rolling",
+          "memulai"
+        ],
+        [
+          "beat around the bush",
+          "berbelit-belit"
+        ]
+      ]
+    },
+    {
+      "id": "c2-u02-q03",
+      "level": "C2",
+      "module": "vocab",
+      "topic": "c2-vocab-idioms",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"These complaints are just the tip of the iceberg\" berarti…",
+      "options": [
+        "keluhannya sudah selesai",
+        "masalah sebenarnya jauh lebih besar",
+        "keluhannya tidak penting"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "c2-u02-q04",
+      "level": "C2",
+      "module": "vocab",
+      "topic": "c2-vocab-idioms",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih yang kamu dengar",
+      "audio": "Social media is a double-edged sword.",
+      "answer": 0,
+      "options": [
+        "Social media is a double-edged sword.",
+        "Social media is a double-headed sword.",
+        "Social media is a two-way street."
+      ]
+    },
+    {
+      "id": "c2-u02-q05",
+      "level": "C2",
+      "module": "vocab",
+      "topic": "c2-vocab-idioms",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Kamu tepat sasaran dengan komentar itu.",
+      "answer": [
+        "You hit the nail on the head with that comment"
+      ]
+    },
+    {
+      "id": "c2-u02-q06",
+      "level": "C2",
+      "module": "vocab",
+      "topic": "c2-vocab-idioms",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Idiom mana yang berkonotasi negatif?",
+      "options": [
+        "get the ball rolling",
+        "cut corners",
+        "hit the nail on the head"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "c2-u02-q07",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "idioms",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Stop ___ around the bush and tell me what happened.",
+      "options": [
+        "beating",
+        "hitting",
+        "cutting"
+      ],
+      "answer": 0,
+      "explanation": "beat around the bush."
+    },
+    {
+      "id": "c2-u02-q08",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "idioms",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "I'm still on the ___ about the job offer.",
+      "options": [
+        "wall",
+        "fence",
+        "edge"
+      ],
+      "answer": 1,
+      "explanation": "on the fence = ragu."
+    },
+    {
+      "id": "c2-u02-q09",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "idioms",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "Let's get the ___ rolling with a quick survey.",
+      "answer": [
+        "ball"
+      ],
+      "explanation": "get the ball rolling."
+    },
+    {
+      "id": "c2-u02-q10",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "idioms",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "The company was fined because it had ___ corners on safety.",
+      "options": [
+        "cut",
+        "cutting",
+        "cuts"
+      ],
+      "answer": 0,
+      "explanation": "had + V3: cut (V3 = cut)."
+    },
+    {
+      "id": "c2-u02-q11",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "idioms",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Konteks mana yang PALING tidak cocok untuk idiom \"a piece of cake\"?",
+      "options": [
+        "Ngobrol dengan teman",
+        "IELTS Speaking Part 1",
+        "Esai akademik formal IELTS Writing Task 2"
+      ],
+      "answer": 2,
+      "explanation": "Idiom santai sebaiknya dihindari di esai akademik formal."
+    },
+    {
+      "id": "c2-u02-q12",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "idioms",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Kehilangan pekerjaan itu ternyata hikmah.\"",
+      "words": [
+        "losing",
+        "that",
+        "job",
+        "turned",
+        "out",
+        "to",
+        "be",
+        "a",
+        "blessing",
+        "in",
+        "disguise",
+        "lose"
+      ],
+      "answer": "Losing that job turned out to be a blessing in disguise."
+    },
+    {
+      "id": "c2-u02-q13",
+      "level": "C2",
+      "module": "practice",
+      "topic": "idioms",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Saya masih ragu tentang kuliah di Australia.",
+      "answer": [
+        "I am still on the fence about studying in Australia",
+        "I'm still on the fence about studying in Australia"
+      ]
+    },
+    {
+      "id": "c2-u02-q14",
+      "level": "C2",
+      "module": "practice",
+      "topic": "idioms",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Para pekerja bangunan mengambil jalan pintas untuk menghemat uang.\"",
+      "words": [
+        "the",
+        "builders",
+        "cut",
+        "corners",
+        "to",
+        "save",
+        "money",
+        "corner"
+      ],
+      "answer": "The builders cut corners to save money."
+    },
+    {
+      "id": "c2-u02-q15",
+      "level": "C2",
+      "module": "practice",
+      "topic": "idioms",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Ketik apa yang kamu dengar",
+      "audio": "These complaints are just the tip of the iceberg.",
+      "answer": [
+        "These complaints are just the tip of the iceberg",
+        "These complaints are only the tip of the iceberg"
+      ]
+    },
+    {
+      "id": "c2-u02-q16",
+      "level": "C2",
+      "module": "practice",
+      "topic": "idioms",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "Moving abroad was a double-edged sword for me.",
+      "target": "Moving abroad was a double-edged sword for me."
+    },
+    {
+      "id": "c2-u02-q17",
+      "level": "C2",
+      "module": "practice",
+      "topic": "idioms",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih penggunaan idiom yang benar.",
+      "options": [
+        "He hit a nail on its head.",
+        "He hit the nail on the head.",
+        "He hit the nails on the heads."
+      ],
+      "answer": 1,
+      "explanation": "Bentuk idiom tetap."
+    },
+    {
+      "id": "c2-u02-q18",
+      "level": "C2",
+      "module": "practice",
+      "topic": "idioms",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Mari kita mulai dengan perkenalan singkat.",
+      "answer": [
+        "Let's get the ball rolling with a quick introduction",
+        "Let's get the ball rolling with a short introduction",
+        "Let us get the ball rolling with a quick introduction",
+        "Let's start with a quick introduction",
+        "Let's start with a short introduction"
+      ]
+    }
+  ]
+}

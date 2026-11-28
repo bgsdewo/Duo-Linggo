@@ -65,7 +65,7 @@ export function SpeakQuestion({ question, locked, onResponse }: QProps) {
       ) : (
         <p className="rounded-2xl bg-white p-4 text-center font-semibold text-muted">{t.lesson.speakUnsupported}</p>
       )}
-      {(!supported || state === 'error' || state === 'heard') && !locked && (
+      {!locked && state !== 'listening' && (
         <Button variant="outline" block onClick={() => onResponse({ kind: 'speech', value: heard, selfConfirmed: true })}>
           {t.lesson.speakSelfOk}
         </Button>

@@ -1,0 +1,371 @@
+{
+  "id": "c1-u04",
+  "level": "C1",
+  "order": 4,
+  "title": "Persuasion & Debate",
+  "titleId": "Persuasi & Debat",
+  "vocab": [
+    {
+      "word": "compelling",
+      "meaning": "meyakinkan",
+      "example": "She made a compelling case for reform."
+    },
+    {
+      "word": "counterargument",
+      "meaning": "argumen tandingan",
+      "example": "A good essay addresses the main counterargument."
+    },
+    {
+      "word": "concede",
+      "meaning": "mengakui (sebagian)",
+      "example": "I concede that the plan has some benefits."
+    },
+    {
+      "word": "assert",
+      "meaning": "menegaskan",
+      "example": "The author asserts that tourism harms local culture."
+    },
+    {
+      "word": "flawed",
+      "meaning": "cacat / bermasalah",
+      "example": "The argument is flawed because it ignores the evidence."
+    },
+    {
+      "word": "nuanced",
+      "meaning": "bernuansa / tidak hitam-putih",
+      "example": "The issue requires a more nuanced discussion."
+    },
+    {
+      "word": "substantiate",
+      "meaning": "membuktikan / memperkuat dengan bukti",
+      "example": "Can you substantiate that claim?"
+    },
+    {
+      "word": "advocate",
+      "meaning": "mendukung / pendukung",
+      "example": "Many experts advocate a four-day week."
+    }
+  ],
+  "grammar": {
+    "topic": "hedging",
+    "title": "Hedging: menyampaikan pendapat dengan hati-hati",
+    "explanation": "Dalam tulisan akademik, klaim yang terlalu mutlak (\"always\", \"proves\") terdengar lemah. Hedging membuat argumen lebih meyakinkan dan akurat.\n\n• Modal: may, might, could → This may lead to higher costs.\n• Kata kerja: tend to, appear to, seem to, suggest → Younger people tend to adapt more quickly.\n• Kata keterangan: arguably, possibly, largely, to some extent → This is arguably the main cause.\n• Ungkapan impersonal: It could be argued that…, It is likely/possible that…, There is some evidence that…\n• Kuantor: many/some (bukan all), often (bukan always).\n\nBandingkan: \"Social media causes depression.\" → \"Excessive social media use may contribute to depression in some teenagers.\"",
+    "examples": [
+      "It could be argued that the policy has been largely successful.",
+      "Younger employees tend to adapt more quickly to new technology.",
+      "There is some evidence that the plan may reduce congestion.",
+      "This is arguably the most important factor."
+    ]
+  },
+  "questions": [
+    {
+      "id": "c1-u04-q01",
+      "level": "C1",
+      "module": "vocab",
+      "topic": "c1-vocab-debate",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Apa arti \"compelling\"?",
+      "options": [
+        "membosankan",
+        "meyakinkan",
+        "memaksa secara fisik",
+        "meragukan"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "c1-u04-q02",
+      "level": "C1",
+      "module": "vocab",
+      "topic": "c1-vocab-debate",
+      "exam": null,
+      "skill": null,
+      "type": "match",
+      "prompt": "Pasangkan kata bahasa Inggris dengan artinya",
+      "pairs": [
+        [
+          "concede",
+          "mengakui sebagian"
+        ],
+        [
+          "assert",
+          "menegaskan"
+        ],
+        [
+          "flawed",
+          "cacat"
+        ],
+        [
+          "advocate",
+          "mendukung"
+        ]
+      ]
+    },
+    {
+      "id": "c1-u04-q03",
+      "level": "C1",
+      "module": "vocab",
+      "topic": "c1-vocab-debate",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"Can you substantiate that claim?\" artinya…",
+      "options": [
+        "Bisakah kamu membuktikan klaim itu?",
+        "Bisakah kamu mengulangi klaim itu?",
+        "Bisakah kamu menarik klaim itu?"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "c1-u04-q04",
+      "level": "C1",
+      "module": "vocab",
+      "topic": "c1-vocab-debate",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih yang kamu dengar",
+      "audio": "The issue requires a more nuanced discussion.",
+      "answer": 1,
+      "options": [
+        "The issue requires a more natural discussion.",
+        "The issue requires a more nuanced discussion.",
+        "This issue required a nuanced decision."
+      ]
+    },
+    {
+      "id": "c1-u04-q05",
+      "level": "C1",
+      "module": "vocab",
+      "topic": "c1-vocab-debate",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Saya mengakui bahwa rencana itu memiliki beberapa manfaat.",
+      "answer": [
+        "I concede that the plan has some benefits",
+        "I admit that the plan has some benefits",
+        "I acknowledge that the plan has some benefits"
+      ]
+    },
+    {
+      "id": "c1-u04-q06",
+      "level": "C1",
+      "module": "vocab",
+      "topic": "c1-vocab-debate",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Argumen tandingan dalam esai disebut…",
+      "options": [
+        "thesis",
+        "counterargument",
+        "conclusion"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "c1-u04-q07",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "hedging",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih versi yang paling \"hedged\" (hati-hati):",
+      "options": [
+        "Social media causes depression.",
+        "Social media always causes depression.",
+        "Excessive social media use may contribute to depression."
+      ],
+      "answer": 2
+    },
+    {
+      "id": "c1-u04-q08",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "hedging",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Younger employees ___ adapt more quickly to new technology.",
+      "options": [
+        "tend to",
+        "are sure to",
+        "must"
+      ],
+      "answer": 0,
+      "explanation": "tend to = cenderung."
+    },
+    {
+      "id": "c1-u04-q09",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "hedging",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "It ___ be argued that the policy has been largely successful. (modal)",
+      "answer": [
+        "could",
+        "can",
+        "may",
+        "might"
+      ],
+      "explanation": "It could be argued that…"
+    },
+    {
+      "id": "c1-u04-q10",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "hedging",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "This is ___ the most important factor.",
+      "options": [
+        "arguably",
+        "definitely always",
+        "absolutely proven"
+      ],
+      "answer": 0,
+      "explanation": "arguably = bisa dikatakan."
+    },
+    {
+      "id": "c1-u04-q11",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "hedging",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "There is some evidence ___ the plan may reduce congestion.",
+      "answer": [
+        "that"
+      ],
+      "explanation": "evidence that + kalimat."
+    },
+    {
+      "id": "c1-u04-q12",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "hedging",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Kebijakan ini tampaknya berhasil sampai batas tertentu.\"",
+      "words": [
+        "the",
+        "policy",
+        "appears",
+        "to",
+        "have",
+        "succeeded",
+        "to",
+        "some",
+        "extent",
+        "appear"
+      ],
+      "answer": "The policy appears to have succeeded to some extent."
+    },
+    {
+      "id": "c1-u04-q13",
+      "level": "C1",
+      "module": "practice",
+      "topic": "hedging",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Banyak ahli mendukung minggu kerja empat hari.",
+      "answer": [
+        "Many experts advocate a four-day week",
+        "Many experts advocate a four-day working week",
+        "Many experts support a four-day week",
+        "Many experts support a four-day working week"
+      ]
+    },
+    {
+      "id": "c1-u04-q14",
+      "level": "C1",
+      "module": "practice",
+      "topic": "hedging",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Argumennya cacat karena mengabaikan bukti.\"",
+      "words": [
+        "the",
+        "argument",
+        "is",
+        "flawed",
+        "because",
+        "it",
+        "ignores",
+        "the",
+        "evidence",
+        "ignore"
+      ],
+      "answer": "The argument is flawed because it ignores the evidence."
+    },
+    {
+      "id": "c1-u04-q15",
+      "level": "C1",
+      "module": "practice",
+      "topic": "hedging",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Ketik apa yang kamu dengar",
+      "audio": "It could be argued that the policy has been largely successful.",
+      "answer": [
+        "It could be argued that the policy has been largely successful"
+      ]
+    },
+    {
+      "id": "c1-u04-q16",
+      "level": "C1",
+      "module": "practice",
+      "topic": "hedging",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "There is some evidence that this approach may be more effective.",
+      "target": "There is some evidence that this approach may be more effective."
+    },
+    {
+      "id": "c1-u04-q17",
+      "level": "C1",
+      "module": "practice",
+      "topic": "hedging",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Kalimat mana yang paling cocok untuk esai akademik?",
+      "options": [
+        "Everybody knows that cities are terrible places to live.",
+        "It is often argued that cities offer fewer opportunities for relaxation.",
+        "Cities are 100% bad for your health."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "c1-u04-q18",
+      "level": "C1",
+      "module": "practice",
+      "topic": "hedging",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Dia membuat argumen yang meyakinkan untuk reformasi.",
+      "answer": [
+        "She made a compelling case for reform",
+        "He made a compelling case for reform",
+        "She made a compelling argument for reform",
+        "He made a compelling argument for reform"
+      ]
+    }
+  ]
+}

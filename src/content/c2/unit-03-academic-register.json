@@ -1,0 +1,361 @@
+{
+  "id": "c2-u03",
+  "level": "C2",
+  "order": 3,
+  "title": "Academic Register",
+  "titleId": "Ragam Bahasa Akademik",
+  "vocab": [
+    {
+      "word": "proliferation",
+      "meaning": "penyebaran pesat",
+      "example": "The proliferation of smartphones changed communication."
+    },
+    {
+      "word": "discrepancy",
+      "meaning": "ketidaksesuaian",
+      "example": "There is a discrepancy between the two reports."
+    },
+    {
+      "word": "mitigate",
+      "meaning": "mengurangi (dampak buruk)",
+      "example": "Trees can mitigate the effects of urban heat."
+    },
+    {
+      "word": "salient",
+      "meaning": "menonjol / utama",
+      "example": "The salient features of the data are summarised below."
+    },
+    {
+      "word": "ubiquitous",
+      "meaning": "ada di mana-mana",
+      "example": "Smartphones have become ubiquitous."
+    },
+    {
+      "word": "exacerbate",
+      "meaning": "memperparah",
+      "example": "The drought exacerbated food shortages."
+    },
+    {
+      "word": "paradigm",
+      "meaning": "paradigma",
+      "example": "The discovery led to a paradigm shift in physics."
+    },
+    {
+      "word": "empirical",
+      "meaning": "empiris (berdasarkan bukti/observasi)",
+      "example": "The theory lacks empirical support."
+    }
+  ],
+  "grammar": {
+    "topic": "nominalisation",
+    "title": "Nominalisation",
+    "explanation": "Nominalisasi = mengubah kata kerja/sifat menjadi kata benda. Ini ciri utama tulisan akademik: lebih padat, objektif, dan formal.\n\n• Prices increased rapidly. → The rapid increase in prices…\n• Because the government intervened… → Government intervention…\n• We analysed the data and found… → Analysis of the data revealed…\n• The city expanded, so pollution rose. → The expansion of the city led to a rise in pollution.\n\nPola umum: kata kerja → -tion, -ment, -ance, -ure, -al (decide → decision, develop → development, rely → reliance, fail → failure, approve → approval).\nKata sifat → -ness, -ity (aware → awareness, complex → complexity).\n\nJangan berlebihan: terlalu banyak nominalisasi membuat kalimat sulit dibaca.",
+    "examples": [
+      "The rapid expansion of cities has led to a rise in pollution.",
+      "Government intervention prevented the collapse of the bank.",
+      "Analysis of the data revealed a significant discrepancy.",
+      "Public awareness of the issue has grown considerably."
+    ]
+  },
+  "questions": [
+    {
+      "id": "c2-u03-q01",
+      "level": "C2",
+      "module": "vocab",
+      "topic": "c2-vocab-academic-register",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Apa arti \"ubiquitous\"?",
+      "options": [
+        "langka",
+        "ada di mana-mana",
+        "mahal",
+        "kuno"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "c2-u03-q02",
+      "level": "C2",
+      "module": "vocab",
+      "topic": "c2-vocab-academic-register",
+      "exam": null,
+      "skill": null,
+      "type": "match",
+      "prompt": "Pasangkan kata bahasa Inggris dengan artinya",
+      "pairs": [
+        [
+          "mitigate",
+          "mengurangi dampak"
+        ],
+        [
+          "exacerbate",
+          "memperparah"
+        ],
+        [
+          "discrepancy",
+          "ketidaksesuaian"
+        ],
+        [
+          "empirical",
+          "empiris"
+        ]
+      ]
+    },
+    {
+      "id": "c2-u03-q03",
+      "level": "C2",
+      "module": "vocab",
+      "topic": "c2-vocab-academic-register",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"The salient features\" adalah ciri-ciri yang…",
+      "options": [
+        "tersembunyi",
+        "paling menonjol",
+        "paling baru"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "c2-u03-q04",
+      "level": "C2",
+      "module": "vocab",
+      "topic": "c2-vocab-academic-register",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih yang kamu dengar",
+      "audio": "The theory lacks empirical support.",
+      "answer": 1,
+      "options": [
+        "The theory lacks imperial support.",
+        "The theory lacks empirical support.",
+        "The theories lack empirical support."
+      ]
+    },
+    {
+      "id": "c2-u03-q05",
+      "level": "C2",
+      "module": "vocab",
+      "topic": "c2-vocab-academic-register",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Kekeringan itu memperparah kekurangan pangan.",
+      "answer": [
+        "The drought exacerbated food shortages",
+        "The drought exacerbated the food shortages",
+        "The drought worsened food shortages"
+      ]
+    },
+    {
+      "id": "c2-u03-q06",
+      "level": "C2",
+      "module": "vocab",
+      "topic": "c2-vocab-academic-register",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Lawan kata \"exacerbate\" adalah…",
+      "options": [
+        "mitigate",
+        "proliferate",
+        "validate"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "c2-u03-q07",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "nominalisation",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Prices increased rapidly. → The rapid ___ in prices…",
+      "options": [
+        "increasing",
+        "increase",
+        "increased"
+      ],
+      "answer": 1,
+      "explanation": "Kata kerja → kata benda: increase."
+    },
+    {
+      "id": "c2-u03-q08",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "nominalisation",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "The government intervened. → Government ___ prevented the collapse.",
+      "answer": [
+        "intervention"
+      ],
+      "explanation": "intervene → intervention."
+    },
+    {
+      "id": "c2-u03-q09",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "nominalisation",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Nominalisasi dari \"fail\" adalah…",
+      "options": [
+        "failness",
+        "failure",
+        "failment"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "c2-u03-q10",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "nominalisation",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "People are more aware. → Public ___ has grown. (aware → kata benda)",
+      "answer": [
+        "awareness"
+      ],
+      "explanation": "aware → awareness."
+    },
+    {
+      "id": "c2-u03-q11",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "nominalisation",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Kalimat mana yang paling akademik?",
+      "options": [
+        "Because cities got bigger, pollution went up.",
+        "The expansion of cities has led to a rise in pollution.",
+        "Cities got bigger and so there's more pollution."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "c2-u03-q12",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "nominalisation",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Analisis data mengungkap ketidaksesuaian yang signifikan.\"",
+      "words": [
+        "analysis",
+        "of",
+        "the",
+        "data",
+        "revealed",
+        "a",
+        "significant",
+        "discrepancy",
+        "analyse"
+      ],
+      "answer": "Analysis of the data revealed a significant discrepancy."
+    },
+    {
+      "id": "c2-u03-q13",
+      "level": "C2",
+      "module": "practice",
+      "topic": "nominalisation",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Ponsel pintar telah menjadi ada di mana-mana.",
+      "answer": [
+        "Smartphones have become ubiquitous"
+      ]
+    },
+    {
+      "id": "c2-u03-q14",
+      "level": "C2",
+      "module": "practice",
+      "topic": "nominalisation",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Pohon dapat mengurangi dampak panas perkotaan.\"",
+      "words": [
+        "trees",
+        "can",
+        "mitigate",
+        "the",
+        "effects",
+        "of",
+        "urban",
+        "heat",
+        "affects"
+      ],
+      "answer": "Trees can mitigate the effects of urban heat."
+    },
+    {
+      "id": "c2-u03-q15",
+      "level": "C2",
+      "module": "practice",
+      "topic": "nominalisation",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Ketik apa yang kamu dengar",
+      "audio": "The rapid expansion of cities has led to a rise in pollution.",
+      "answer": [
+        "The rapid expansion of cities has led to a rise in pollution"
+      ]
+    },
+    {
+      "id": "c2-u03-q16",
+      "level": "C2",
+      "module": "practice",
+      "topic": "nominalisation",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "The proliferation of smartphones has transformed the way we communicate.",
+      "target": "The proliferation of smartphones has transformed the way we communicate."
+    },
+    {
+      "id": "c2-u03-q17",
+      "level": "C2",
+      "module": "practice",
+      "topic": "nominalisation",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"The company decided to close the factory\" → versi nominalisasi:",
+      "options": [
+        "The company's decision to close the factory…",
+        "The company decisioned the factory…",
+        "The deciding company closed…"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "c2-u03-q18",
+      "level": "C2",
+      "module": "practice",
+      "topic": "nominalisation",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Penemuan itu menyebabkan pergeseran paradigma dalam fisika.",
+      "answer": [
+        "The discovery led to a paradigm shift in physics",
+        "The discovery caused a paradigm shift in physics",
+        "The discovery resulted in a paradigm shift in physics"
+      ]
+    }
+  ]
+}

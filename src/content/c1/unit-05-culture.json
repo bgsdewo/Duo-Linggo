@@ -1,0 +1,367 @@
+{
+  "id": "c1-u05",
+  "level": "C1",
+  "order": 5,
+  "title": "Culture & Identity",
+  "titleId": "Budaya & Identitas",
+  "vocab": [
+    {
+      "word": "heritage",
+      "meaning": "warisan budaya",
+      "example": "The temple is part of our national heritage."
+    },
+    {
+      "word": "assimilate",
+      "meaning": "berasimilasi / membaur",
+      "example": "Immigrants often assimilate within a generation."
+    },
+    {
+      "word": "diverse",
+      "meaning": "beragam",
+      "example": "Jakarta is a culturally diverse city."
+    },
+    {
+      "word": "stereotype",
+      "meaning": "stereotip",
+      "example": "We should challenge cultural stereotypes."
+    },
+    {
+      "word": "tradition",
+      "meaning": "tradisi",
+      "example": "The festival is a centuries-old tradition."
+    },
+    {
+      "word": "belong",
+      "meaning": "merasa memiliki / menjadi bagian",
+      "example": "Many expats struggle to feel they belong."
+    },
+    {
+      "word": "globalisation",
+      "meaning": "globalisasi",
+      "example": "Globalisation has changed local cultures."
+    },
+    {
+      "word": "preserve",
+      "meaning": "melestarikan",
+      "example": "Communities work hard to preserve their language."
+    }
+  ],
+  "grammar": {
+    "topic": "participle-clauses",
+    "title": "Participle clauses",
+    "explanation": "Participle clause meringkas dua klausa dengan subjek yang SAMA, membuat tulisan lebih padat dan formal.\n\n• Present participle (-ing) → aktif / bersamaan / sebab:\n  Living abroad, she learned to appreciate her own culture. (= Because she lived abroad…)\n• Perfect participle (Having + V3) → selesai lebih dulu:\n  Having moved to Canada, he had to learn French.\n• Past participle (V3) → makna pasif:\n  Built in the 9th century, Borobudur is a UNESCO site. (= It was built…)\n• Negatif: Not knowing the language, they felt isolated.\n\nHati-hati \"dangling participle\": Walking down the street, the temple appeared. ✗ (seolah-olah kuilnya berjalan).",
+    "examples": [
+      "Living abroad, she learned to appreciate her own culture.",
+      "Having moved to Canada, he had to learn French.",
+      "Built in the 9th century, Borobudur attracts millions of visitors.",
+      "Not knowing the language, they felt isolated at first."
+    ]
+  },
+  "questions": [
+    {
+      "id": "c1-u05-q01",
+      "level": "C1",
+      "module": "vocab",
+      "topic": "c1-vocab-culture",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Apa arti \"heritage\"?",
+      "options": [
+        "warisan budaya",
+        "harta pribadi",
+        "teknologi",
+        "turisme"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "c1-u05-q02",
+      "level": "C1",
+      "module": "vocab",
+      "topic": "c1-vocab-culture",
+      "exam": null,
+      "skill": null,
+      "type": "match",
+      "prompt": "Pasangkan kata bahasa Inggris dengan artinya",
+      "pairs": [
+        [
+          "diverse",
+          "beragam"
+        ],
+        [
+          "stereotype",
+          "stereotip"
+        ],
+        [
+          "preserve",
+          "melestarikan"
+        ],
+        [
+          "tradition",
+          "tradisi"
+        ]
+      ]
+    },
+    {
+      "id": "c1-u05-q03",
+      "level": "C1",
+      "module": "vocab",
+      "topic": "c1-vocab-culture",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"Immigrants often assimilate\" artinya para imigran sering…",
+      "options": [
+        "pulang kampung",
+        "membaur dengan budaya setempat",
+        "menolak budaya setempat"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "c1-u05-q04",
+      "level": "C1",
+      "module": "vocab",
+      "topic": "c1-vocab-culture",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih yang kamu dengar",
+      "audio": "Many expats struggle to feel they belong.",
+      "answer": 0,
+      "options": [
+        "Many expats struggle to feel they belong.",
+        "Many experts struggle to feel they belong.",
+        "Many expats struggled to find their bags."
+      ]
+    },
+    {
+      "id": "c1-u05-q05",
+      "level": "C1",
+      "module": "vocab",
+      "topic": "c1-vocab-culture",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Jakarta adalah kota yang beragam secara budaya.",
+      "answer": [
+        "Jakarta is a culturally diverse city"
+      ]
+    },
+    {
+      "id": "c1-u05-q06",
+      "level": "C1",
+      "module": "vocab",
+      "topic": "c1-vocab-culture",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Sinonim terdekat \"preserve\" adalah…",
+      "options": [
+        "protect",
+        "change",
+        "export"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "c1-u05-q07",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "participle-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "___ abroad, she learned to appreciate her own culture.",
+      "options": [
+        "Living",
+        "Lived",
+        "Having live"
+      ],
+      "answer": 0,
+      "explanation": "Aktif, bersamaan → -ing."
+    },
+    {
+      "id": "c1-u05-q08",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "participle-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "___ to Canada, he had to learn French.",
+      "options": [
+        "Moving had",
+        "Having moved",
+        "Moved"
+      ],
+      "answer": 1,
+      "explanation": "Selesai lebih dulu → Having + V3."
+    },
+    {
+      "id": "c1-u05-q09",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "participle-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "___ in the 9th century, Borobudur attracts millions of visitors.",
+      "options": [
+        "Building",
+        "Built",
+        "Having built"
+      ],
+      "answer": 1,
+      "explanation": "Makna pasif → V3."
+    },
+    {
+      "id": "c1-u05-q10",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "participle-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "___ knowing the language, they felt isolated at first. (negatif)",
+      "answer": [
+        "Not"
+      ],
+      "explanation": "Negatif: Not + -ing."
+    },
+    {
+      "id": "c1-u05-q11",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "participle-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Mana yang merupakan dangling participle (salah)?",
+      "options": [
+        "Walking down the street, I saw the temple.",
+        "Walking down the street, the temple appeared.",
+        "Having visited the temple, we went home."
+      ],
+      "answer": 1,
+      "explanation": "Kuil tidak bisa berjalan — subjek tidak cocok."
+    },
+    {
+      "id": "c1-u05-q12",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "participle-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Setelah menyelesaikan studinya, dia kembali ke Indonesia.\"",
+      "words": [
+        "having",
+        "finished",
+        "her",
+        "studies",
+        "she",
+        "returned",
+        "to",
+        "Indonesia",
+        "finish"
+      ],
+      "answer": "Having finished her studies, she returned to Indonesia."
+    },
+    {
+      "id": "c1-u05-q13",
+      "level": "C1",
+      "module": "practice",
+      "topic": "participle-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Kita harus menantang stereotip budaya.",
+      "answer": [
+        "We should challenge cultural stereotypes",
+        "We must challenge cultural stereotypes",
+        "We need to challenge cultural stereotypes"
+      ]
+    },
+    {
+      "id": "c1-u05-q14",
+      "level": "C1",
+      "module": "practice",
+      "topic": "participle-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Masyarakat bekerja keras untuk melestarikan bahasa mereka.\"",
+      "words": [
+        "communities",
+        "work",
+        "hard",
+        "to",
+        "preserve",
+        "their",
+        "language",
+        "preserving"
+      ],
+      "answer": "Communities work hard to preserve their language."
+    },
+    {
+      "id": "c1-u05-q15",
+      "level": "C1",
+      "module": "practice",
+      "topic": "participle-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Ketik apa yang kamu dengar",
+      "audio": "Built in the 9th century, Borobudur attracts millions of visitors.",
+      "answer": [
+        "Built in the 9th century, Borobudur attracts millions of visitors",
+        "Built in the ninth century, Borobudur attracts millions of visitors"
+      ]
+    },
+    {
+      "id": "c1-u05-q16",
+      "level": "C1",
+      "module": "practice",
+      "topic": "participle-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "Having lived abroad for years, she finally felt that she belonged.",
+      "target": "Having lived abroad for years, she finally felt that she belonged."
+    },
+    {
+      "id": "c1-u05-q17",
+      "level": "C1",
+      "module": "practice",
+      "topic": "participle-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih kalimat yang benar.",
+      "options": [
+        "Having finished the report, it was sent to the manager.",
+        "Having finished the report, she sent it to the manager.",
+        "Finished the report, she sent it."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "c1-u05-q18",
+      "level": "C1",
+      "module": "practice",
+      "topic": "participle-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Globalisasi telah mengubah budaya lokal.",
+      "answer": [
+        "Globalisation has changed local cultures",
+        "Globalization has changed local cultures",
+        "Globalisation has changed local culture",
+        "Globalization has changed local culture"
+      ]
+    }
+  ]
+}

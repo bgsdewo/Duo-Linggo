@@ -1,0 +1,364 @@
+{
+  "id": "c1-u03",
+  "level": "C1",
+  "order": 3,
+  "title": "Science & Ethics",
+  "titleId": "Sains & Etika",
+  "vocab": [
+    {
+      "word": "controversial",
+      "meaning": "kontroversial",
+      "example": "Genetic editing remains highly controversial."
+    },
+    {
+      "word": "consent",
+      "meaning": "persetujuan",
+      "example": "Participants must give informed consent."
+    },
+    {
+      "word": "breakthrough",
+      "meaning": "terobosan",
+      "example": "The vaccine was a major breakthrough."
+    },
+    {
+      "word": "implications",
+      "meaning": "implikasi",
+      "example": "We must consider the ethical implications."
+    },
+    {
+      "word": "regulate",
+      "meaning": "mengatur",
+      "example": "Governments need to regulate artificial intelligence."
+    },
+    {
+      "word": "privacy",
+      "meaning": "privasi",
+      "example": "Data privacy is a growing concern."
+    },
+    {
+      "word": "accountable",
+      "meaning": "bertanggung jawab (dapat dimintai pertanggungjawaban)",
+      "example": "Companies should be held accountable for misuse."
+    },
+    {
+      "word": "unprecedented",
+      "meaning": "belum pernah terjadi sebelumnya",
+      "example": "The pace of change is unprecedented."
+    }
+  ],
+  "grammar": {
+    "topic": "cleft-sentences",
+    "title": "Cleft sentences (kalimat penekanan)",
+    "explanation": "Cleft sentence memecah kalimat menjadi dua bagian untuk menekankan satu informasi.\n\n1. It-cleft: It + is/was + bagian yang ditekankan + that/who …\n   Scientists discovered the virus in 1983. → It was in 1983 that scientists discovered the virus.\n   It is the lack of regulation that worries me.\n2. What-cleft: What + kalimat + is/was …\n   We need stricter rules. → What we need is stricter rules.\n   What surprised me was the speed of the change.\n3. All / The thing / The reason …: All I want is clear information. The reason (why) I object is privacy.\n\nCleft sangat berguna di IELTS Speaking & Writing untuk menunjukkan ragam struktur.",
+    "examples": [
+      "It was in 1983 that the virus was first identified.",
+      "What worries many people is the lack of regulation.",
+      "It is companies, not users, who should be held accountable.",
+      "All we need is a clear set of rules."
+    ]
+  },
+  "questions": [
+    {
+      "id": "c1-u03-q01",
+      "level": "C1",
+      "module": "vocab",
+      "topic": "c1-vocab-science-ethics",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Apa arti \"breakthrough\"?",
+      "options": [
+        "kegagalan",
+        "terobosan",
+        "penundaan",
+        "kontroversi"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "c1-u03-q02",
+      "level": "C1",
+      "module": "vocab",
+      "topic": "c1-vocab-science-ethics",
+      "exam": null,
+      "skill": null,
+      "type": "match",
+      "prompt": "Pasangkan kata bahasa Inggris dengan artinya",
+      "pairs": [
+        [
+          "consent",
+          "persetujuan"
+        ],
+        [
+          "privacy",
+          "privasi"
+        ],
+        [
+          "regulate",
+          "mengatur"
+        ],
+        [
+          "implications",
+          "implikasi"
+        ]
+      ]
+    },
+    {
+      "id": "c1-u03-q03",
+      "level": "C1",
+      "module": "vocab",
+      "topic": "c1-vocab-science-ethics",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"Unprecedented\" artinya…",
+      "options": [
+        "sudah biasa",
+        "belum pernah terjadi sebelumnya",
+        "dapat diprediksi"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "c1-u03-q04",
+      "level": "C1",
+      "module": "vocab",
+      "topic": "c1-vocab-science-ethics",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih yang kamu dengar",
+      "audio": "Participants must give informed consent.",
+      "answer": 2,
+      "options": [
+        "Participants must give informed comments.",
+        "Participants may give informed consent.",
+        "Participants must give informed consent."
+      ]
+    },
+    {
+      "id": "c1-u03-q05",
+      "level": "C1",
+      "module": "vocab",
+      "topic": "c1-vocab-science-ethics",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Privasi data adalah kekhawatiran yang semakin besar.",
+      "answer": [
+        "Data privacy is a growing concern",
+        "Data privacy is an increasing concern",
+        "Data privacy is a growing worry"
+      ]
+    },
+    {
+      "id": "c1-u03-q06",
+      "level": "C1",
+      "module": "vocab",
+      "topic": "c1-vocab-science-ethics",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"Companies should be held accountable\" berarti perusahaan harus…",
+      "options": [
+        "dibebaskan dari aturan",
+        "dimintai pertanggungjawaban",
+        "dihitung pajaknya"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "c1-u03-q07",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "cleft-sentences",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "___ worries many people is the lack of regulation.",
+      "options": [
+        "That",
+        "What",
+        "It"
+      ],
+      "answer": 1,
+      "explanation": "What-cleft: What + kalimat + is…"
+    },
+    {
+      "id": "c1-u03-q08",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "cleft-sentences",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "It was in 1983 ___ the virus was first identified.",
+      "options": [
+        "which",
+        "that",
+        "when it"
+      ],
+      "answer": 1,
+      "explanation": "It-cleft: It was … that …"
+    },
+    {
+      "id": "c1-u03-q09",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "cleft-sentences",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "___ we need is a clear set of rules. (Yang)",
+      "answer": [
+        "What",
+        "All"
+      ],
+      "explanation": "What/All we need is …"
+    },
+    {
+      "id": "c1-u03-q10",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "cleft-sentences",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "It is companies, not users, ___ should be held accountable.",
+      "options": [
+        "who",
+        "which",
+        "what"
+      ],
+      "answer": 0,
+      "explanation": "Penekanan pada orang/organisasi → who (atau that)."
+    },
+    {
+      "id": "c1-u03-q11",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "cleft-sentences",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "What surprised me ___ the speed of the change. (to be, lampau)",
+      "answer": [
+        "was"
+      ],
+      "explanation": "What-cleft + was."
+    },
+    {
+      "id": "c1-u03-q12",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "cleft-sentences",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Yang paling penting adalah persetujuan pasien.\"",
+      "words": [
+        "what",
+        "matters",
+        "most",
+        "is",
+        "patient",
+        "consent",
+        "which"
+      ],
+      "answer": "What matters most is patient consent."
+    },
+    {
+      "id": "c1-u03-q13",
+      "level": "C1",
+      "module": "practice",
+      "topic": "cleft-sentences",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Kita harus mempertimbangkan implikasi etisnya.",
+      "answer": [
+        "We must consider the ethical implications",
+        "We have to consider the ethical implications",
+        "We need to consider the ethical implications",
+        "We should consider the ethical implications"
+      ]
+    },
+    {
+      "id": "c1-u03-q14",
+      "level": "C1",
+      "module": "practice",
+      "topic": "cleft-sentences",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Laju perubahannya belum pernah terjadi sebelumnya.\"",
+      "words": [
+        "the",
+        "pace",
+        "of",
+        "change",
+        "is",
+        "unprecedented",
+        "precedent"
+      ],
+      "answer": "The pace of change is unprecedented."
+    },
+    {
+      "id": "c1-u03-q15",
+      "level": "C1",
+      "module": "practice",
+      "topic": "cleft-sentences",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Ketik apa yang kamu dengar",
+      "audio": "What worries many people is the lack of regulation.",
+      "answer": [
+        "What worries many people is the lack of regulation"
+      ]
+    },
+    {
+      "id": "c1-u03-q16",
+      "level": "C1",
+      "module": "practice",
+      "topic": "cleft-sentences",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "It is the lack of regulation that concerns me most.",
+      "target": "It is the lack of regulation that concerns me most."
+    },
+    {
+      "id": "c1-u03-q17",
+      "level": "C1",
+      "module": "practice",
+      "topic": "cleft-sentences",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih kalimat yang benar.",
+      "options": [
+        "What I need it is more time.",
+        "What I need is more time.",
+        "It is what I need more time."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "c1-u03-q18",
+      "level": "C1",
+      "module": "practice",
+      "topic": "cleft-sentences",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Pemerintah perlu mengatur kecerdasan buatan.",
+      "answer": [
+        "Governments need to regulate artificial intelligence",
+        "The government needs to regulate artificial intelligence",
+        "Governments need to regulate AI",
+        "The government needs to regulate AI"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "id": "c2-u01",
+  "level": "C2",
+  "order": 1,
+  "title": "Formal Structures",
+  "titleId": "Struktur Formal",
+  "vocab": [
+    {
+      "word": "imperative",
+      "meaning": "sangat penting / mendesak",
+      "example": "It is imperative that the report be submitted on time."
+    },
+    {
+      "word": "stipulate",
+      "meaning": "menetapkan (dalam aturan/kontrak)",
+      "example": "The contract stipulates that payment be made monthly."
+    },
+    {
+      "word": "prerequisite",
+      "meaning": "prasyarat",
+      "example": "A degree is a prerequisite for the role."
+    },
+    {
+      "word": "waive",
+      "meaning": "membebaskan / mengabaikan (biaya, hak)",
+      "example": "The university agreed to waive the fee."
+    },
+    {
+      "word": "adhere to",
+      "meaning": "mematuhi",
+      "example": "All staff must adhere to the guidelines."
+    },
+    {
+      "word": "in lieu of",
+      "meaning": "sebagai pengganti",
+      "example": "Staff may take leave in lieu of overtime pay."
+    },
+    {
+      "word": "henceforth",
+      "meaning": "mulai sekarang",
+      "example": "Henceforth, all meetings will be held online."
+    },
+    {
+      "word": "discretion",
+      "meaning": "kebijaksanaan / wewenang memutuskan",
+      "example": "Extensions are granted at the lecturer's discretion."
+    }
+  ],
+  "grammar": {
+    "topic": "subjunctive",
+    "title": "Subjunctive & formal conditionals",
+    "explanation": "Struktur sangat formal yang sering muncul di dokumen resmi dan tulisan tingkat lanjut.\n\n1. Mandative subjunctive: kata kerja dasar (tanpa -s, tanpa to) setelah demand, insist, recommend, suggest, require, stipulate, dan setelah It is essential/vital/imperative that…\n   The committee recommends that she resign. (bukan resigns)\n   It is essential that every student be informed. (bukan is)\n2. Inverted conditionals (tanpa if):\n   • Should you need help, contact us. (= If you should need…)\n   • Were I in your position, I would decline. (= If I were…)\n   • Had we known earlier, we would have acted. (= If we had known…)\n3. Were to → kemungkinan kecil di masa depan: If the plan were to fail, …",
+    "examples": [
+      "The board insisted that the CEO step down.",
+      "It is imperative that the data be kept confidential.",
+      "Should you require further information, please contact the office.",
+      "Had we known about the risks, we would never have invested."
+    ]
+  },
+  "questions": [
+    {
+      "id": "c2-u01-q01",
+      "level": "C2",
+      "module": "vocab",
+      "topic": "c2-vocab-formal-structures",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Apa arti \"prerequisite\"?",
+      "options": [
+        "prasyarat",
+        "hadiah",
+        "larangan",
+        "pengecualian"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "c2-u01-q02",
+      "level": "C2",
+      "module": "vocab",
+      "topic": "c2-vocab-formal-structures",
+      "exam": null,
+      "skill": null,
+      "type": "match",
+      "prompt": "Pasangkan kata bahasa Inggris dengan artinya",
+      "pairs": [
+        [
+          "stipulate",
+          "menetapkan"
+        ],
+        [
+          "waive",
+          "membebaskan (biaya)"
+        ],
+        [
+          "henceforth",
+          "mulai sekarang"
+        ],
+        [
+          "in lieu of",
+          "sebagai pengganti"
+        ]
+      ]
+    },
+    {
+      "id": "c2-u01-q03",
+      "level": "C2",
+      "module": "vocab",
+      "topic": "c2-vocab-formal-structures",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"Extensions are granted at the lecturer's discretion\" artinya perpanjangan waktu…",
+      "options": [
+        "selalu diberikan",
+        "tergantung keputusan dosen",
+        "dilarang"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "c2-u01-q04",
+      "level": "C2",
+      "module": "vocab",
+      "topic": "c2-vocab-formal-structures",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih yang kamu dengar",
+      "audio": "All staff must adhere to the guidelines.",
+      "answer": 2,
+      "options": [
+        "All staff must agree to the guidelines.",
+        "All staff should read the guidelines.",
+        "All staff must adhere to the guidelines."
+      ]
+    },
+    {
+      "id": "c2-u01-q05",
+      "level": "C2",
+      "module": "vocab",
+      "topic": "c2-vocab-formal-structures",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Universitas setuju untuk membebaskan biayanya.",
+      "answer": [
+        "The university agreed to waive the fee",
+        "The university agreed to waive the fees"
+      ]
+    },
+    {
+      "id": "c2-u01-q06",
+      "level": "C2",
+      "module": "vocab",
+      "topic": "c2-vocab-formal-structures",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Sinonim terdekat \"imperative\" (adj.) adalah…",
+      "options": [
+        "optional",
+        "essential",
+        "impolite"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "c2-u01-q07",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "subjunctive",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "The committee recommends that she ___.",
+      "options": [
+        "resigns",
+        "resign",
+        "will resign"
+      ],
+      "answer": 1,
+      "explanation": "Subjunctive: kata kerja dasar setelah recommend that."
+    },
+    {
+      "id": "c2-u01-q08",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "subjunctive",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "It is essential that every student ___ informed.",
+      "options": [
+        "is",
+        "be",
+        "will be"
+      ],
+      "answer": 1,
+      "explanation": "It is essential that + be."
+    },
+    {
+      "id": "c2-u01-q09",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "subjunctive",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "___ you require further information, please contact us.",
+      "options": [
+        "If",
+        "Should",
+        "Would"
+      ],
+      "answer": 1,
+      "explanation": "Inversi: Should you… = If you…"
+    },
+    {
+      "id": "c2-u01-q10",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "subjunctive",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "___ I in your position, I would decline the offer. (to be)",
+      "answer": [
+        "Were"
+      ],
+      "explanation": "Were I… = If I were…"
+    },
+    {
+      "id": "c2-u01-q11",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "subjunctive",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "___ we known about the risks, we would never have invested.",
+      "answer": [
+        "Had"
+      ],
+      "explanation": "Had we known = If we had known."
+    },
+    {
+      "id": "c2-u01-q12",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "subjunctive",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Dewan bersikeras agar CEO mundur.\"",
+      "words": [
+        "the",
+        "board",
+        "insisted",
+        "that",
+        "the",
+        "CEO",
+        "step",
+        "down",
+        "steps"
+      ],
+      "answer": "The board insisted that the CEO step down."
+    },
+    {
+      "id": "c2-u01-q13",
+      "level": "C2",
+      "module": "practice",
+      "topic": "subjunctive",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Sangat penting bahwa data itu dijaga kerahasiaannya.",
+      "answer": [
+        "It is imperative that the data be kept confidential",
+        "It is essential that the data be kept confidential",
+        "It is vital that the data be kept confidential"
+      ]
+    },
+    {
+      "id": "c2-u01-q14",
+      "level": "C2",
+      "module": "practice",
+      "topic": "subjunctive",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Mulai sekarang, semua rapat diadakan daring.\"",
+      "words": [
+        "henceforth",
+        "all",
+        "meetings",
+        "will",
+        "be",
+        "held",
+        "online",
+        "hold"
+      ],
+      "answer": "Henceforth, all meetings will be held online."
+    },
+    {
+      "id": "c2-u01-q15",
+      "level": "C2",
+      "module": "practice",
+      "topic": "subjunctive",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Ketik apa yang kamu dengar",
+      "audio": "Should you require further information, please contact the office.",
+      "answer": [
+        "Should you require further information, please contact the office",
+        "Should you require further information please contact the office"
+      ]
+    },
+    {
+      "id": "c2-u01-q16",
+      "level": "C2",
+      "module": "practice",
+      "topic": "subjunctive",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "Were I in your position, I would accept the offer.",
+      "target": "Were I in your position, I would accept the offer."
+    },
+    {
+      "id": "c2-u01-q17",
+      "level": "C2",
+      "module": "practice",
+      "topic": "subjunctive",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih kalimat yang benar.",
+      "options": [
+        "The contract stipulates that payment is be made monthly.",
+        "The contract stipulates that payment be made monthly.",
+        "The contract stipulates that payment to be made monthly."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "c2-u01-q18",
+      "level": "C2",
+      "module": "practice",
+      "topic": "subjunctive",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Gelar sarjana adalah prasyarat untuk posisi itu.",
+      "answer": [
+        "A degree is a prerequisite for the role",
+        "A degree is a prerequisite for the position",
+        "A bachelor's degree is a prerequisite for the role",
+        "A bachelor's degree is a prerequisite for the position"
+      ]
+    }
+  ]
+}

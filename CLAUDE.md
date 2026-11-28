@@ -187,7 +187,7 @@ Mockup ada di canvas Claude Design "Aplikasi Belajar Bahasa Inggris – UI/UX": 
 6. [x] Placement test + Ujian Naik Level
 7. [x] Konten B1–B2 + Exam Prep IELTS Listening & Reading
 8. [x] IELTS Writing/Speaking, TOEFL
-9. [ ] Konten C1–C2
+9. [x] Konten C1–C2
 
 ## Konvensi kerja
 

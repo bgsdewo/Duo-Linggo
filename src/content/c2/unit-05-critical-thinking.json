@@ -1,0 +1,377 @@
+{
+  "id": "c2-u05",
+  "level": "C2",
+  "order": 5,
+  "title": "Critical Thinking",
+  "titleId": "Berpikir Kritis",
+  "vocab": [
+    {
+      "word": "fallacy",
+      "meaning": "kekeliruan logika",
+      "example": "That argument is based on a common fallacy."
+    },
+    {
+      "word": "premise",
+      "meaning": "premis / dasar pemikiran",
+      "example": "The premise of the argument is false."
+    },
+    {
+      "word": "bias",
+      "meaning": "bias",
+      "example": "Confirmation bias affects how we read the news."
+    },
+    {
+      "word": "correlation",
+      "meaning": "korelasi",
+      "example": "Correlation does not imply causation."
+    },
+    {
+      "word": "causation",
+      "meaning": "hubungan sebab-akibat",
+      "example": "The study failed to prove causation."
+    },
+    {
+      "word": "scrutinise",
+      "meaning": "meneliti dengan cermat",
+      "example": "Reviewers will scrutinise every claim."
+    },
+    {
+      "word": "tenuous",
+      "meaning": "lemah / tipis (hubungan)",
+      "example": "The link between the two events is tenuous."
+    },
+    {
+      "word": "inference",
+      "meaning": "kesimpulan (yang ditarik)",
+      "example": "What inference can we draw from the data?"
+    }
+  ],
+  "grammar": {
+    "topic": "advanced-concession",
+    "title": "Advanced concession & contrast",
+    "explanation": "Alat kontras tingkat lanjut untuk argumen yang matang:\n\n• albeit + kata sifat/frasa (= although it is): The plan was successful, albeit expensive.\n• notwithstanding + kata benda (formal = despite): Notwithstanding the risks, they proceeded.\n• be that as it may (= meskipun begitu): The data are limited. Be that as it may, the trend is clear.\n• much as + klausa (= although): Much as I admire his work, I disagree with him.\n• adjective + as/though + subject + verb: Tempting as it is, we must not generalise.\n• insofar as / inasmuch as (= sejauh / karena): The theory is useful insofar as it explains the data.\n• whereas / while → membandingkan dua fakta yang kontras.",
+    "examples": [
+      "The reform was effective, albeit slow to take effect.",
+      "Notwithstanding these limitations, the study offers valuable insights.",
+      "Much as I respect her research, I find the conclusion unconvincing.",
+      "Tempting as it may be, we should not generalise from one case."
+    ]
+  },
+  "questions": [
+    {
+      "id": "c2-u05-q01",
+      "level": "C2",
+      "module": "vocab",
+      "topic": "c2-vocab-critical-thinking",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Apa arti \"tenuous\" dalam \"a tenuous link\"?",
+      "options": [
+        "kuat",
+        "lemah / tipis",
+        "resmi",
+        "langsung"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "c2-u05-q02",
+      "level": "C2",
+      "module": "vocab",
+      "topic": "c2-vocab-critical-thinking",
+      "exam": null,
+      "skill": null,
+      "type": "match",
+      "prompt": "Pasangkan kata bahasa Inggris dengan artinya",
+      "pairs": [
+        [
+          "fallacy",
+          "kekeliruan logika"
+        ],
+        [
+          "premise",
+          "premis"
+        ],
+        [
+          "inference",
+          "kesimpulan"
+        ],
+        [
+          "scrutinise",
+          "meneliti cermat"
+        ]
+      ]
+    },
+    {
+      "id": "c2-u05-q03",
+      "level": "C2",
+      "module": "vocab",
+      "topic": "c2-vocab-critical-thinking",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"Correlation does not imply causation\" berarti…",
+      "options": [
+        "dua hal yang berkaitan belum tentu sebab-akibat",
+        "korelasi selalu membuktikan sebab",
+        "sebab-akibat tidak penting"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "c2-u05-q04",
+      "level": "C2",
+      "module": "vocab",
+      "topic": "c2-vocab-critical-thinking",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih yang kamu dengar",
+      "audio": "Reviewers will scrutinise every claim.",
+      "answer": 0,
+      "options": [
+        "Reviewers will scrutinise every claim.",
+        "Reviewers will summarise every claim.",
+        "Reviewers would scrutinise each claim."
+      ]
+    },
+    {
+      "id": "c2-u05-q05",
+      "level": "C2",
+      "module": "vocab",
+      "topic": "c2-vocab-critical-thinking",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Bias konfirmasi memengaruhi cara kita membaca berita.",
+      "answer": [
+        "Confirmation bias affects how we read the news",
+        "Confirmation bias influences how we read the news",
+        "Confirmation bias affects the way we read the news",
+        "Confirmation bias influences the way we read the news"
+      ]
+    },
+    {
+      "id": "c2-u05-q06",
+      "level": "C2",
+      "module": "vocab",
+      "topic": "c2-vocab-critical-thinking",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Sinonim terdekat \"inference\" adalah…",
+      "options": [
+        "conclusion",
+        "question",
+        "summary"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "c2-u05-q07",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "advanced-concession",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "The plan was successful, ___ expensive.",
+      "options": [
+        "albeit",
+        "despite",
+        "whereas"
+      ],
+      "answer": 0,
+      "explanation": "albeit + kata sifat."
+    },
+    {
+      "id": "c2-u05-q08",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "advanced-concession",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "___ these limitations, the study offers valuable insights.",
+      "options": [
+        "Albeit",
+        "Notwithstanding",
+        "Much as"
+      ],
+      "answer": 1,
+      "explanation": "Notwithstanding + kata benda."
+    },
+    {
+      "id": "c2-u05-q09",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "advanced-concession",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "___ I admire his work, I disagree with his conclusion.",
+      "options": [
+        "Much as",
+        "Notwithstanding",
+        "Albeit"
+      ],
+      "answer": 0,
+      "explanation": "Much as + klausa = although."
+    },
+    {
+      "id": "c2-u05-q10",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "advanced-concession",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "Tempting ___ it may be, we should not generalise from one case.",
+      "answer": [
+        "as",
+        "though"
+      ],
+      "explanation": "Adj + as/though + subjek + kata kerja."
+    },
+    {
+      "id": "c2-u05-q11",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "advanced-concession",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "The theory is useful ___ it explains the data.",
+      "options": [
+        "insofar as",
+        "albeit",
+        "notwithstanding"
+      ],
+      "answer": 0,
+      "explanation": "insofar as = sejauh."
+    },
+    {
+      "id": "c2-u05-q12",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "advanced-concession",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Meskipun begitu, trennya jelas.\"",
+      "words": [
+        "be",
+        "that",
+        "as",
+        "it",
+        "may",
+        "the",
+        "trend",
+        "is",
+        "clear",
+        "although"
+      ],
+      "answer": "Be that as it may, the trend is clear."
+    },
+    {
+      "id": "c2-u05-q13",
+      "level": "C2",
+      "module": "practice",
+      "topic": "advanced-concession",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Premis argumen itu salah.",
+      "answer": [
+        "The premise of the argument is false",
+        "The premise of the argument is wrong",
+        "The argument's premise is false",
+        "The argument's premise is wrong"
+      ]
+    },
+    {
+      "id": "c2-u05-q14",
+      "level": "C2",
+      "module": "practice",
+      "topic": "advanced-concession",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Hubungan antara dua peristiwa itu lemah.\"",
+      "words": [
+        "the",
+        "link",
+        "between",
+        "the",
+        "two",
+        "events",
+        "is",
+        "tenuous",
+        "tension"
+      ],
+      "answer": "The link between the two events is tenuous."
+    },
+    {
+      "id": "c2-u05-q15",
+      "level": "C2",
+      "module": "practice",
+      "topic": "advanced-concession",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Ketik apa yang kamu dengar",
+      "audio": "Much as I respect her research, I find the conclusion unconvincing.",
+      "answer": [
+        "Much as I respect her research, I find the conclusion unconvincing",
+        "Much as I respect her research I find the conclusion unconvincing"
+      ]
+    },
+    {
+      "id": "c2-u05-q16",
+      "level": "C2",
+      "module": "practice",
+      "topic": "advanced-concession",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "Correlation does not necessarily imply causation.",
+      "target": "Correlation does not necessarily imply causation."
+    },
+    {
+      "id": "c2-u05-q17",
+      "level": "C2",
+      "module": "practice",
+      "topic": "advanced-concession",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih kalimat yang benar.",
+      "options": [
+        "Albeit it was expensive, the plan worked.",
+        "The plan worked, albeit at a high cost.",
+        "The plan worked, albeit of the cost."
+      ],
+      "answer": 1,
+      "explanation": "albeit diikuti frasa, bukan klausa lengkap."
+    },
+    {
+      "id": "c2-u05-q18",
+      "level": "C2",
+      "module": "practice",
+      "topic": "advanced-concession",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Kesimpulan apa yang dapat kita tarik dari data ini?",
+      "answer": [
+        "What inference can we draw from the data",
+        "What inference can we draw from this data",
+        "What conclusion can we draw from the data",
+        "What conclusion can we draw from this data",
+        "What inference can we draw from these data",
+        "What conclusion can we draw from these data"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,366 @@
+{
+  "id": "c1-u01",
+  "level": "C1",
+  "order": 1,
+  "title": "Research & Academia",
+  "titleId": "Riset & Dunia Akademik",
+  "vocab": [
+    {
+      "word": "hypothesis",
+      "meaning": "hipotesis",
+      "example": "The data did not support our original hypothesis."
+    },
+    {
+      "word": "methodology",
+      "meaning": "metodologi",
+      "example": "The methodology section explains how the data were collected."
+    },
+    {
+      "word": "findings",
+      "meaning": "temuan",
+      "example": "The findings were published in a leading journal."
+    },
+    {
+      "word": "rigorous",
+      "meaning": "ketat / cermat",
+      "example": "The study followed a rigorous review process."
+    },
+    {
+      "word": "peer review",
+      "meaning": "telaah sejawat",
+      "example": "All articles undergo peer review before publication."
+    },
+    {
+      "word": "replicate",
+      "meaning": "mereplikasi / mengulang",
+      "example": "Other scientists failed to replicate the results."
+    },
+    {
+      "word": "plausible",
+      "meaning": "masuk akal",
+      "example": "It is a plausible explanation, but it needs more evidence."
+    },
+    {
+      "word": "undermine",
+      "meaning": "melemahkan",
+      "example": "A small sample size may undermine the conclusions."
+    }
+  ],
+  "grammar": {
+    "topic": "inversion",
+    "title": "Inversion for emphasis",
+    "explanation": "Dalam gaya formal/akademik, kata keterangan negatif atau terbatas bisa diletakkan di awal kalimat untuk penekanan. Setelahnya, urutan subjek–kata kerja dibalik seperti kalimat tanya.\n\n• Never / Rarely / Seldom + auxiliary + subjek: Rarely have such results been observed.\n• Not only … but (also): Not only did the study confirm the theory, but it also revealed a new effect.\n• Hardly / Scarcely … when; No sooner … than: No sooner had we started than the equipment failed.\n• Only then / Only after / Only when: Only after the data were checked did the error become clear.\n• Under no circumstances / On no account: Under no circumstances should the data be altered.\n\nJika kalimat aslinya tanpa auxiliary (present/past simple), tambahkan do/does/did.",
+    "examples": [
+      "Rarely have such consistent results been observed.",
+      "Not only did the study confirm the theory, but it also revealed a new effect.",
+      "No sooner had the paper been published than it was criticised.",
+      "Under no circumstances should participants be identified."
+    ]
+  },
+  "questions": [
+    {
+      "id": "c1-u01-q01",
+      "level": "C1",
+      "module": "vocab",
+      "topic": "c1-vocab-research",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Apa arti \"rigorous\"?",
+      "options": [
+        "santai",
+        "ketat / cermat",
+        "mahal",
+        "cepat"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "c1-u01-q02",
+      "level": "C1",
+      "module": "vocab",
+      "topic": "c1-vocab-research",
+      "exam": null,
+      "skill": null,
+      "type": "match",
+      "prompt": "Pasangkan kata bahasa Inggris dengan artinya",
+      "pairs": [
+        [
+          "hypothesis",
+          "hipotesis"
+        ],
+        [
+          "findings",
+          "temuan"
+        ],
+        [
+          "replicate",
+          "mereplikasi"
+        ],
+        [
+          "undermine",
+          "melemahkan"
+        ]
+      ]
+    },
+    {
+      "id": "c1-u01-q03",
+      "level": "C1",
+      "module": "vocab",
+      "topic": "c1-vocab-research",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"A plausible explanation\" adalah penjelasan yang…",
+      "options": [
+        "masuk akal",
+        "pasti benar",
+        "tidak relevan"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "c1-u01-q04",
+      "level": "C1",
+      "module": "vocab",
+      "topic": "c1-vocab-research",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih yang kamu dengar",
+      "audio": "All articles undergo peer review before publication.",
+      "answer": 1,
+      "options": [
+        "All articles undergo peer review after publication.",
+        "All articles undergo peer review before publication.",
+        "All articles are reviewed by their authors."
+      ]
+    },
+    {
+      "id": "c1-u01-q05",
+      "level": "C1",
+      "module": "vocab",
+      "topic": "c1-vocab-research",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Temuan itu diterbitkan di jurnal terkemuka.",
+      "answer": [
+        "The findings were published in a leading journal",
+        "The findings were published in a prominent journal",
+        "The findings were published in a top journal"
+      ]
+    },
+    {
+      "id": "c1-u01-q06",
+      "level": "C1",
+      "module": "vocab",
+      "topic": "c1-vocab-research",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Bagian yang menjelaskan cara data dikumpulkan disebut…",
+      "options": [
+        "abstract",
+        "methodology",
+        "acknowledgements"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "c1-u01-q07",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "inversion",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Rarely ___ such consistent results.",
+      "options": [
+        "we have seen",
+        "have we seen",
+        "we saw"
+      ],
+      "answer": 1,
+      "explanation": "Rarely di awal → inversi: have we seen."
+    },
+    {
+      "id": "c1-u01-q08",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "inversion",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Not only ___ the theory, but it also revealed a new effect.",
+      "options": [
+        "the study confirmed",
+        "did the study confirm",
+        "the study did confirm"
+      ],
+      "answer": 1,
+      "explanation": "Not only + did + subjek + kata kerja dasar."
+    },
+    {
+      "id": "c1-u01-q09",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "inversion",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "No sooner ___ the paper been published than it was criticised. (auxiliary)",
+      "answer": [
+        "had"
+      ],
+      "explanation": "No sooner had … than."
+    },
+    {
+      "id": "c1-u01-q10",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "inversion",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Only after the data were checked ___ clear.",
+      "options": [
+        "the error became",
+        "did the error become",
+        "became the error"
+      ],
+      "answer": 1,
+      "explanation": "Only after … → inversi di klausa utama."
+    },
+    {
+      "id": "c1-u01-q11",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "inversion",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "Under no circumstances ___ participants be identified. (modal: sebaiknya/harus)",
+      "answer": [
+        "should"
+      ],
+      "explanation": "Under no circumstances should …"
+    },
+    {
+      "id": "c1-u01-q12",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "inversion",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Jarang sekali hasil seperti itu ditiru.\"",
+      "words": [
+        "seldom",
+        "have",
+        "such",
+        "results",
+        "been",
+        "replicated",
+        "has"
+      ],
+      "answer": "Seldom have such results been replicated."
+    },
+    {
+      "id": "c1-u01-q13",
+      "level": "C1",
+      "module": "practice",
+      "topic": "inversion",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Ukuran sampel yang kecil dapat melemahkan kesimpulan.",
+      "answer": [
+        "A small sample size may undermine the conclusions",
+        "A small sample size can undermine the conclusions",
+        "A small sample may undermine the conclusions",
+        "A small sample can undermine the conclusions"
+      ]
+    },
+    {
+      "id": "c1-u01-q14",
+      "level": "C1",
+      "module": "practice",
+      "topic": "inversion",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Ilmuwan lain gagal mereplikasi hasilnya.\"",
+      "words": [
+        "other",
+        "scientists",
+        "failed",
+        "to",
+        "replicate",
+        "the",
+        "results",
+        "replicating"
+      ],
+      "answer": "Other scientists failed to replicate the results."
+    },
+    {
+      "id": "c1-u01-q15",
+      "level": "C1",
+      "module": "practice",
+      "topic": "inversion",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Ketik apa yang kamu dengar",
+      "audio": "Not only did the study confirm the theory, but it also revealed a new effect.",
+      "answer": [
+        "Not only did the study confirm the theory, but it also revealed a new effect",
+        "Not only did the study confirm the theory but it also revealed a new effect"
+      ]
+    },
+    {
+      "id": "c1-u01-q16",
+      "level": "C1",
+      "module": "practice",
+      "topic": "inversion",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "Rarely have such consistent results been observed.",
+      "target": "Rarely have such consistent results been observed."
+    },
+    {
+      "id": "c1-u01-q17",
+      "level": "C1",
+      "module": "practice",
+      "topic": "inversion",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih kalimat yang benar.",
+      "options": [
+        "Hardly I had arrived when it started.",
+        "Hardly had I arrived when it started.",
+        "Hardly had I arrived than it started."
+      ],
+      "answer": 1,
+      "explanation": "Hardly … when (bukan than)."
+    },
+    {
+      "id": "c1-u01-q18",
+      "level": "C1",
+      "module": "practice",
+      "topic": "inversion",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Data tersebut tidak mendukung hipotesis awal kami.",
+      "answer": [
+        "The data did not support our original hypothesis",
+        "The data didn't support our original hypothesis",
+        "The data did not support our initial hypothesis",
+        "The data didn't support our initial hypothesis"
+      ]
+    }
+  ]
+}

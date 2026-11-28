@@ -1,0 +1,369 @@
+{
+  "id": "c2-u04",
+  "level": "C2",
+  "order": 4,
+  "title": "Style & Cohesion",
+  "titleId": "Gaya & Kohesi",
+  "vocab": [
+    {
+      "word": "eloquent",
+      "meaning": "fasih / pandai berkata-kata",
+      "example": "She gave an eloquent speech."
+    },
+    {
+      "word": "concise",
+      "meaning": "ringkas",
+      "example": "Keep your answers clear and concise."
+    },
+    {
+      "word": "verbose",
+      "meaning": "bertele-tele",
+      "example": "The report was verbose and repetitive."
+    },
+    {
+      "word": "ambiguous",
+      "meaning": "ambigu",
+      "example": "The instructions were ambiguous."
+    },
+    {
+      "word": "coherent",
+      "meaning": "runtut / koheren",
+      "example": "The essay presents a coherent argument."
+    },
+    {
+      "word": "redundant",
+      "meaning": "berlebihan / tidak perlu",
+      "example": "Remove any redundant words."
+    },
+    {
+      "word": "articulate",
+      "meaning": "mengungkapkan dengan jelas",
+      "example": "He struggled to articulate his ideas."
+    },
+    {
+      "word": "succinct",
+      "meaning": "singkat dan padat",
+      "example": "Her summary was succinct and accurate."
+    }
+  ],
+  "grammar": {
+    "topic": "ellipsis-substitution",
+    "title": "Ellipsis & substitution",
+    "explanation": "Penutur mahir menghindari pengulangan dengan menghilangkan (ellipsis) atau mengganti (substitution) bagian kalimat.\n\nSubstitution:\n• one/ones → kata benda: I need a new laptop; this one is too slow.\n• do so / do → kata kerja: She promised to help and did so immediately.\n• so / not → klausa: \"Will it rain?\" \"I hope so / I hope not.\" \"I'm afraid not.\"\n• If so / If not: Is the deadline fixed? If so, we must hurry.\n\nEllipsis:\n• Setelah auxiliary: She can speak French, but I can't. (speak French dihilangkan)\n• Setelah to: I didn't want to go, but I had to.\n• Dalam klausa bertingkat: Some students chose physics, others chemistry.",
+    "examples": [
+      "I need a new laptop; this one is far too slow.",
+      "She promised to review the draft and did so the same day.",
+      "\"Will the results be published?\" \"I expect so.\"",
+      "Some students chose physics, others chemistry."
+    ]
+  },
+  "questions": [
+    {
+      "id": "c2-u04-q01",
+      "level": "C2",
+      "module": "vocab",
+      "topic": "c2-vocab-style",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Apa arti \"concise\"?",
+      "options": [
+        "ringkas",
+        "bertele-tele",
+        "membingungkan",
+        "kasar"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "c2-u04-q02",
+      "level": "C2",
+      "module": "vocab",
+      "topic": "c2-vocab-style",
+      "exam": null,
+      "skill": null,
+      "type": "match",
+      "prompt": "Pasangkan kata bahasa Inggris dengan artinya",
+      "pairs": [
+        [
+          "verbose",
+          "bertele-tele"
+        ],
+        [
+          "ambiguous",
+          "ambigu"
+        ],
+        [
+          "redundant",
+          "berlebihan"
+        ],
+        [
+          "eloquent",
+          "fasih"
+        ]
+      ]
+    },
+    {
+      "id": "c2-u04-q03",
+      "level": "C2",
+      "module": "vocab",
+      "topic": "c2-vocab-style",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Lawan kata \"verbose\" adalah…",
+      "options": [
+        "succinct",
+        "coherent",
+        "ambiguous"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "c2-u04-q04",
+      "level": "C2",
+      "module": "vocab",
+      "topic": "c2-vocab-style",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih yang kamu dengar",
+      "audio": "The instructions were ambiguous.",
+      "answer": 2,
+      "options": [
+        "The instructions were ambitious.",
+        "The instruction was ambiguous.",
+        "The instructions were ambiguous."
+      ]
+    },
+    {
+      "id": "c2-u04-q05",
+      "level": "C2",
+      "module": "vocab",
+      "topic": "c2-vocab-style",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Hapus kata-kata yang berlebihan.",
+      "answer": [
+        "Remove any redundant words",
+        "Remove redundant words",
+        "Remove all redundant words",
+        "Delete any redundant words",
+        "Delete redundant words"
+      ]
+    },
+    {
+      "id": "c2-u04-q06",
+      "level": "C2",
+      "module": "vocab",
+      "topic": "c2-vocab-style",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"He struggled to articulate his ideas\" artinya dia kesulitan…",
+      "options": [
+        "menulis cepat",
+        "mengungkapkan idenya dengan jelas",
+        "mengingat idenya"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "c2-u04-q07",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "ellipsis-substitution",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "I need a new laptop; this ___ is far too slow.",
+      "options": [
+        "one",
+        "it",
+        "ones"
+      ],
+      "answer": 0,
+      "explanation": "Substitusi kata benda tunggal → one."
+    },
+    {
+      "id": "c2-u04-q08",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "ellipsis-substitution",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"Will the results be published?\" \"I expect ___.\"",
+      "options": [
+        "it",
+        "so",
+        "that"
+      ],
+      "answer": 1,
+      "explanation": "I expect so / I hope so."
+    },
+    {
+      "id": "c2-u04-q09",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "ellipsis-substitution",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"Is it going to rain?\" \"I hope ___.\"",
+      "options": [
+        "not",
+        "no",
+        "don't"
+      ],
+      "answer": 0,
+      "explanation": "I hope not = semoga tidak."
+    },
+    {
+      "id": "c2-u04-q10",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "ellipsis-substitution",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "She promised to review the draft and did ___ the same day.",
+      "answer": [
+        "so"
+      ],
+      "explanation": "do so = melakukannya."
+    },
+    {
+      "id": "c2-u04-q11",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "ellipsis-substitution",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "I didn't want to go, but I had ___. (ellipsis)",
+      "answer": [
+        "to"
+      ],
+      "explanation": "Ellipsis setelah to."
+    },
+    {
+      "id": "c2-u04-q12",
+      "level": "C2",
+      "module": "grammar",
+      "topic": "ellipsis-substitution",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Apakah tenggatnya tetap? Jika ya, kita harus bergegas.\"",
+      "words": [
+        "is",
+        "the",
+        "deadline",
+        "fixed",
+        "if",
+        "so",
+        "we",
+        "must",
+        "hurry",
+        "it"
+      ],
+      "answer": "Is the deadline fixed? If so, we must hurry."
+    },
+    {
+      "id": "c2-u04-q13",
+      "level": "C2",
+      "module": "practice",
+      "topic": "ellipsis-substitution",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Ringkasannya singkat dan akurat.",
+      "answer": [
+        "Her summary was succinct and accurate",
+        "His summary was succinct and accurate",
+        "The summary was succinct and accurate",
+        "The summary is succinct and accurate"
+      ]
+    },
+    {
+      "id": "c2-u04-q14",
+      "level": "C2",
+      "module": "practice",
+      "topic": "ellipsis-substitution",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Esai itu menyajikan argumen yang runtut.\"",
+      "words": [
+        "the",
+        "essay",
+        "presents",
+        "a",
+        "coherent",
+        "argument",
+        "coherence"
+      ],
+      "answer": "The essay presents a coherent argument."
+    },
+    {
+      "id": "c2-u04-q15",
+      "level": "C2",
+      "module": "practice",
+      "topic": "ellipsis-substitution",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Ketik apa yang kamu dengar",
+      "audio": "Some students chose physics, others chemistry.",
+      "answer": [
+        "Some students chose physics, others chemistry",
+        "Some students chose physics others chemistry"
+      ]
+    },
+    {
+      "id": "c2-u04-q16",
+      "level": "C2",
+      "module": "practice",
+      "topic": "ellipsis-substitution",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "She can speak French fluently, but I can't.",
+      "target": "She can speak French fluently, but I can't."
+    },
+    {
+      "id": "c2-u04-q17",
+      "level": "C2",
+      "module": "practice",
+      "topic": "ellipsis-substitution",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih kalimat yang paling alami.",
+      "options": [
+        "I like the red shirt more than the blue shirt.",
+        "I like the red shirt more than the blue one.",
+        "I like the red shirt more than the blue it."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "c2-u04-q18",
+      "level": "C2",
+      "module": "practice",
+      "topic": "ellipsis-substitution",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Dia memberikan pidato yang fasih.",
+      "answer": [
+        "She gave an eloquent speech",
+        "He gave an eloquent speech",
+        "She delivered an eloquent speech",
+        "He delivered an eloquent speech"
+      ]
+    }
+  ]
+}

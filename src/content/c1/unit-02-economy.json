@@ -1,0 +1,362 @@
+{
+  "id": "c1-u02",
+  "level": "C1",
+  "order": 2,
+  "title": "The Global Economy",
+  "titleId": "Ekonomi Global",
+  "vocab": [
+    {
+      "word": "inflation",
+      "meaning": "inflasi",
+      "example": "Inflation reduced people's purchasing power."
+    },
+    {
+      "word": "recession",
+      "meaning": "resesi",
+      "example": "The country entered a recession in 2020."
+    },
+    {
+      "word": "subsidy",
+      "meaning": "subsidi",
+      "example": "The government cut fuel subsidies."
+    },
+    {
+      "word": "fluctuate",
+      "meaning": "berfluktuasi",
+      "example": "Exchange rates fluctuate daily."
+    },
+    {
+      "word": "consumer",
+      "meaning": "konsumen",
+      "example": "Consumers are spending less on luxury goods."
+    },
+    {
+      "word": "trade-off",
+      "meaning": "kompromi / pertukaran",
+      "example": "There is a trade-off between growth and stability."
+    },
+    {
+      "word": "sustainable",
+      "meaning": "berkelanjutan",
+      "example": "The company aims for sustainable growth."
+    },
+    {
+      "word": "volatile",
+      "meaning": "tidak stabil / mudah bergejolak",
+      "example": "Oil prices remain highly volatile."
+    }
+  ],
+  "grammar": {
+    "topic": "passive-reporting",
+    "title": "Passive reporting structures",
+    "explanation": "Untuk menyampaikan pendapat umum secara objektif (sangat berguna di esai IELTS):\n\n1. It + is/was + said/believed/thought/expected + that + kalimat\n   It is believed that inflation will rise.\n2. Subjek + is/was + said/believed… + to + infinitive\n   Inflation is believed to be rising. (sedang)\n   The company is thought to have lost millions. (sudah terjadi → to have + V3)\n   The economy is expected to recover next year. (masa depan)\n\nKata kerja umum: say, believe, think, expect, report, estimate, consider, know, claim.",
+    "examples": [
+      "It is expected that interest rates will fall.",
+      "The economy is expected to recover next year.",
+      "The company is reported to have lost millions.",
+      "Prices are thought to be rising faster than wages."
+    ]
+  },
+  "questions": [
+    {
+      "id": "c1-u02-q01",
+      "level": "C1",
+      "module": "vocab",
+      "topic": "c1-vocab-economy",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Apa arti \"volatile\" dalam konteks harga?",
+      "options": [
+        "stabil",
+        "mudah bergejolak",
+        "murah",
+        "tetap"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "c1-u02-q02",
+      "level": "C1",
+      "module": "vocab",
+      "topic": "c1-vocab-economy",
+      "exam": null,
+      "skill": null,
+      "type": "match",
+      "prompt": "Pasangkan kata bahasa Inggris dengan artinya",
+      "pairs": [
+        [
+          "inflation",
+          "inflasi"
+        ],
+        [
+          "recession",
+          "resesi"
+        ],
+        [
+          "subsidy",
+          "subsidi"
+        ],
+        [
+          "consumer",
+          "konsumen"
+        ]
+      ]
+    },
+    {
+      "id": "c1-u02-q03",
+      "level": "C1",
+      "module": "vocab",
+      "topic": "c1-vocab-economy",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"There is a trade-off between growth and stability\" artinya…",
+      "options": [
+        "Pertumbuhan dan stabilitas selalu naik bersama.",
+        "Meningkatkan satu berarti mengorbankan yang lain.",
+        "Keduanya tidak penting."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "c1-u02-q04",
+      "level": "C1",
+      "module": "vocab",
+      "topic": "c1-vocab-economy",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih yang kamu dengar",
+      "audio": "Exchange rates fluctuate daily.",
+      "answer": 0,
+      "options": [
+        "Exchange rates fluctuate daily.",
+        "Exchange rates fluctuated lately.",
+        "Interest rates fluctuate daily."
+      ]
+    },
+    {
+      "id": "c1-u02-q05",
+      "level": "C1",
+      "module": "vocab",
+      "topic": "c1-vocab-economy",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Perusahaan itu bertujuan untuk pertumbuhan yang berkelanjutan.",
+      "answer": [
+        "The company aims for sustainable growth",
+        "The company aims to achieve sustainable growth",
+        "The company is aiming for sustainable growth"
+      ]
+    },
+    {
+      "id": "c1-u02-q06",
+      "level": "C1",
+      "module": "vocab",
+      "topic": "c1-vocab-economy",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Sinonim terdekat \"fluctuate\" adalah…",
+      "options": [
+        "vary",
+        "increase",
+        "collapse"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "c1-u02-q07",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "passive-reporting",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "It ___ that interest rates will fall.",
+      "options": [
+        "expects",
+        "is expected",
+        "is expecting"
+      ],
+      "answer": 1,
+      "explanation": "It + is + V3 + that."
+    },
+    {
+      "id": "c1-u02-q08",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "passive-reporting",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "The economy is expected ___ next year.",
+      "options": [
+        "recovering",
+        "to recover",
+        "recovered"
+      ],
+      "answer": 1,
+      "explanation": "Masa depan → to + infinitive."
+    },
+    {
+      "id": "c1-u02-q09",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "passive-reporting",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "The company is reported ___ millions last year.",
+      "options": [
+        "to lose",
+        "to have lost",
+        "losing"
+      ],
+      "answer": 1,
+      "explanation": "Kejadian lampau → to have + V3."
+    },
+    {
+      "id": "c1-u02-q10",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "passive-reporting",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "Prices are thought ___ be rising faster than wages.",
+      "answer": [
+        "to"
+      ],
+      "explanation": "be thought + to."
+    },
+    {
+      "id": "c1-u02-q11",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "passive-reporting",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "It ___ believed that the crisis began in the housing market. (to be)",
+      "answer": [
+        "is"
+      ],
+      "explanation": "It is believed that…"
+    },
+    {
+      "id": "c1-u02-q12",
+      "level": "C1",
+      "module": "grammar",
+      "topic": "passive-reporting",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Resesi diperkirakan akan berakhir segera.\"",
+      "words": [
+        "the",
+        "recession",
+        "is",
+        "expected",
+        "to",
+        "end",
+        "soon",
+        "ending"
+      ],
+      "answer": "The recession is expected to end soon."
+    },
+    {
+      "id": "c1-u02-q13",
+      "level": "C1",
+      "module": "practice",
+      "topic": "passive-reporting",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Diyakini bahwa inflasi akan naik.",
+      "answer": [
+        "It is believed that inflation will rise",
+        "It is believed that inflation will increase",
+        "Inflation is believed to be rising",
+        "It is believed inflation will rise"
+      ]
+    },
+    {
+      "id": "c1-u02-q14",
+      "level": "C1",
+      "module": "practice",
+      "topic": "passive-reporting",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Harga minyak tetap sangat tidak stabil.\"",
+      "words": [
+        "oil",
+        "prices",
+        "remain",
+        "highly",
+        "volatile",
+        "high"
+      ],
+      "answer": "Oil prices remain highly volatile."
+    },
+    {
+      "id": "c1-u02-q15",
+      "level": "C1",
+      "module": "practice",
+      "topic": "passive-reporting",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Ketik apa yang kamu dengar",
+      "audio": "The company is reported to have lost millions.",
+      "answer": [
+        "The company is reported to have lost millions"
+      ]
+    },
+    {
+      "id": "c1-u02-q16",
+      "level": "C1",
+      "module": "practice",
+      "topic": "passive-reporting",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "It is widely believed that the economy will recover next year.",
+      "target": "It is widely believed that the economy will recover next year."
+    },
+    {
+      "id": "c1-u02-q17",
+      "level": "C1",
+      "module": "practice",
+      "topic": "passive-reporting",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih kalimat yang benar.",
+      "options": [
+        "He is said to have resigned yesterday.",
+        "He is said to resigned yesterday.",
+        "It is said him to have resigned."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "c1-u02-q18",
+      "level": "C1",
+      "module": "practice",
+      "topic": "passive-reporting",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Pemerintah memotong subsidi bahan bakar.",
+      "answer": [
+        "The government cut fuel subsidies",
+        "The government has cut fuel subsidies",
+        "The government reduced fuel subsidies"
+      ]
+    }
+  ]
+}
