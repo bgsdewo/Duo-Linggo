@@ -55,6 +55,18 @@ export const t = {
     speakSelfOk: 'Saya sudah mengucapkannya',
     speakRetry: 'Coba lagi',
     speakError: 'Suara tidak tertangkap. Coba lagi atau nilai sendiri.',
+    speakListeningHint: 'Ucapkan kalimatnya, lalu ketuk lagi untuk selesai.',
+    speakStop: 'Mendengarkan… ketuk untuk selesai',
+    speakErrors: {
+      'no-speech': 'Suaramu belum terdengar. Dekatkan HP ke mulut, bicara lebih jelas, lalu ketuk tombolnya lagi untuk selesai.',
+      'not-allowed': 'Akses mikrofon ditolak. Izinkan mikrofon untuk situs ini di pengaturan browser, lalu coba lagi.',
+      service: 'Pengenalan suara tidak aktif. Di iPhone: buka Pengaturan → Umum → Papan Ketik → nyalakan "Aktifkan Dikte", lalu coba lagi. Jika tetap gagal di aplikasi dari Layar Utama, buka situsnya lewat Safari.',
+      audio: 'Mikrofon tidak bisa dipakai (mungkin sedang dipakai aplikasi lain). Tutup aplikasi lain lalu coba lagi.',
+      network: 'Pengenalan suara butuh koneksi internet. Periksa koneksi lalu coba lagi.',
+      unsupported: 'Pengenalan suara tidak didukung di browser ini.',
+      other: 'Pengenalan suara gagal. Coba lagi, atau nilai sendiri.',
+    },
+    speakIosTip: 'Tips iPhone: pastikan "Aktifkan Dikte" menyala (Pengaturan → Umum → Papan Ketik) dan mode senyap tidak memengaruhi mikrofon.',
     typeLabel: {
       choice: 'Pilih jawaban yang benar',
       translate: 'Terjemahkan kalimat ini',

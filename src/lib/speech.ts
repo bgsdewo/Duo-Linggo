@@ -74,15 +74,22 @@ export function speakScript(script: string, opts: { lang?: Accent; rate?: number
 }
 
 // Minimal typing for SpeechRecognition (not in TS DOM lib everywhere)
+interface RecognitionResultLike {
+  isFinal: boolean;
+  length: number;
+  [i: number]: { transcript: string };
+}
 interface RecognitionLike {
   lang: string;
+  continuous: boolean;
   interimResults: boolean;
   maxAlternatives: number;
-  onresult: ((e: { results: ArrayLike<ArrayLike<{ transcript: string }>> }) => void) | null;
+  onresult: ((e: { resultIndex: number; results: ArrayLike<RecognitionResultLike> }) => void) | null;
   onerror: ((e: { error: string }) => void) | null;
   onend: (() => void) | null;
   start(): void;
   stop(): void;
+  abort(): void;
 }
 
 function getRecognitionCtor(): (new () => RecognitionLike) | null {
@@ -95,31 +102,88 @@ export function sttSupported(): boolean {
   return getRecognitionCtor() !== null;
 }
 
-/** Listen once. Resolves with the best transcripts (may be several alternatives). */
-export function listenOnce(lang: Accent = 'en-US'): { promise: Promise<string[]>; stop: () => void } {
+export function isIOS(): boolean {
+  if (typeof navigator === 'undefined') return false;
+  return /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+}
+
+export type SttError = 'no-speech' | 'not-allowed' | 'service' | 'audio' | 'network' | 'unsupported' | 'other';
+
+export class SpeechError extends Error {
+  constructor(public code: SttError) {
+    super(code);
+  }
+}
+
+const ERROR_MAP: Record<string, SttError> = {
+  'no-speech': 'no-speech',
+  'not-allowed': 'not-allowed',
+  'service-not-allowed': 'service',
+  'audio-capture': 'audio',
+  network: 'network',
+  'language-not-supported': 'service',
+};
+
+/**
+ * Listen once (tap to start, tap again or pause to finish). Resolves with transcript alternatives.
+ * Uses interim results too: iOS Safari often never marks a result as final, so the last interim
+ * transcript is used when recognition ends. `onPartial` receives the live transcript.
+ */
+export function listenOnce(lang: Accent = 'en-US', onPartial?: (text: string) => void): { promise: Promise<string[]>; stop: () => void } {
   const Ctor = getRecognitionCtor();
-  if (!Ctor) return { promise: Promise.reject(new Error('unsupported')), stop: () => {} };
+  if (!Ctor) return { promise: Promise.reject(new SpeechError('unsupported')), stop: () => {} };
+  stopSpeaking(); // TTS and recognition fight over the audio session on iOS
   const rec = new Ctor();
   rec.lang = lang;
-  rec.interimResults = false;
+  rec.continuous = false;
+  rec.interimResults = true;
   rec.maxAlternatives = 3;
+  let finalAlts: string[] = [];
+  let finalText = '';
+  let interim = '';
+  let settled = false;
+  const timer: { id?: ReturnType<typeof setTimeout> } = {};
+
   const promise = new Promise<string[]>((resolve, reject) => {
-    let done = false;
+    const finish = (fn: () => void) => {
+      if (settled) return;
+      settled = true;
+      clearTimeout(timer.id);
+      fn();
+    };
     rec.onresult = (e) => {
-      done = true;
-      const first = e.results[0];
-      const alts: string[] = [];
-      for (let i = 0; i < first.length; i++) alts.push(first[i].transcript);
-      resolve(alts);
+      interim = '';
+      for (let i = e.resultIndex; i < e.results.length; i++) {
+        const r = e.results[i];
+        if (r.isFinal) {
+          finalText = `${finalText} ${r[0].transcript}`.trim();
+          finalAlts = [];
+          for (let a = 0; a < r.length; a++) finalAlts.push(r[a].transcript.trim());
+        } else interim += r[0].transcript;
+      }
+      onPartial?.(`${finalText} ${interim}`.trim());
     };
     rec.onerror = (e) => {
-      done = true;
-      reject(new Error(e.error));
+      if (e.error === 'aborted') return; // handled by onend
+      // keep what was already heard instead of failing (e.g. "no-speech" after a pause)
+      if ((finalText || interim) && e.error === 'no-speech') return;
+      finish(() => reject(new SpeechError(ERROR_MAP[e.error] ?? 'other')));
     };
     rec.onend = () => {
-      if (!done) resolve([]);
+      const heard = `${finalText} ${interim}`.trim();
+      finish(() => {
+        if (!heard) return reject(new SpeechError('no-speech'));
+        // several alternatives only make sense for a single final result
+        resolve(finalAlts.length && finalText === finalAlts[0] ? [...new Set([...finalAlts, heard])] : [heard]);
+      });
     };
   });
-  rec.start();
+  try {
+    rec.start();
+  } catch {
+    return { promise: Promise.reject(new SpeechError('other')), stop: () => {} };
+  }
+  // never listen forever (some browsers don't end on silence)
+  timer.id = setTimeout(() => rec.stop(), 15000);
   return { promise, stop: () => rec.stop() };
 }
