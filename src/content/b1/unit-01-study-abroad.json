@@ -1,0 +1,369 @@
+{
+  "id": "b1-u01",
+  "level": "B1",
+  "order": 1,
+  "title": "Studying Abroad",
+  "titleId": "Kuliah di Luar Negeri",
+  "vocab": [
+    {
+      "word": "scholarship",
+      "meaning": "beasiswa",
+      "example": "She got a full scholarship to study in Australia."
+    },
+    {
+      "word": "application",
+      "meaning": "pendaftaran / lamaran",
+      "example": "The application deadline is in March."
+    },
+    {
+      "word": "deadline",
+      "meaning": "batas waktu",
+      "example": "Don't miss the deadline."
+    },
+    {
+      "word": "requirement",
+      "meaning": "persyaratan",
+      "example": "An IELTS score of 6.5 is a requirement."
+    },
+    {
+      "word": "accommodation",
+      "meaning": "tempat tinggal",
+      "example": "The university offers student accommodation."
+    },
+    {
+      "word": "tuition fee",
+      "meaning": "biaya kuliah",
+      "example": "Tuition fees are high in the UK."
+    },
+    {
+      "word": "degree",
+      "meaning": "gelar",
+      "example": "He has a degree in engineering."
+    },
+    {
+      "word": "enrol",
+      "meaning": "mendaftar (resmi)",
+      "example": "You must enrol before the semester starts."
+    }
+  ],
+  "grammar": {
+    "topic": "first-conditional",
+    "title": "First conditional: if + present, will",
+    "explanation": "First conditional dipakai untuk situasi yang mungkin terjadi di masa depan beserta akibatnya.\n\nPola: If + present simple, will + kata kerja dasar\n• If I get the scholarship, I will study in Melbourne.\n• You will miss the deadline if you don't hurry.\n\nCatatan penting:\n• Setelah if TIDAK memakai will: If it rains ✓ (bukan If it will rain ✗).\n• unless = if … not → Unless you apply, you won't get it.\n• Bisa juga memakai can / may / might di bagian akibat: If you practise, you might pass.",
+    "examples": [
+      "If I get a good IELTS score, I will apply to Oxford.",
+      "If you don't submit it today, you will miss the deadline.",
+      "Unless you enrol, you can't attend classes.",
+      "What will you do if you don't get the scholarship?"
+    ]
+  },
+  "questions": [
+    {
+      "id": "b1-u01-q01",
+      "level": "B1",
+      "module": "vocab",
+      "topic": "b1-vocab-study-abroad",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Apa arti \"scholarship\"?",
+      "options": [
+        "beasiswa",
+        "gelar",
+        "asrama",
+        "ujian"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "b1-u01-q02",
+      "level": "B1",
+      "module": "vocab",
+      "topic": "b1-vocab-study-abroad",
+      "exam": null,
+      "skill": null,
+      "type": "match",
+      "prompt": "Pasangkan kata bahasa Inggris dengan artinya",
+      "pairs": [
+        [
+          "deadline",
+          "batas waktu"
+        ],
+        [
+          "requirement",
+          "persyaratan"
+        ],
+        [
+          "degree",
+          "gelar"
+        ],
+        [
+          "tuition fee",
+          "biaya kuliah"
+        ]
+      ]
+    },
+    {
+      "id": "b1-u01-q03",
+      "level": "B1",
+      "module": "vocab",
+      "topic": "b1-vocab-study-abroad",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Tempat tinggal mahasiswa di kampus disebut student…",
+      "options": [
+        "accommodation",
+        "application",
+        "enrolment"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "b1-u01-q04",
+      "level": "B1",
+      "module": "vocab",
+      "topic": "b1-vocab-study-abroad",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih yang kamu dengar",
+      "audio": "The application deadline is in March.",
+      "answer": 1,
+      "options": [
+        "The application deadline is in May.",
+        "The application deadline is in March.",
+        "The applications are due in March."
+      ]
+    },
+    {
+      "id": "b1-u01-q05",
+      "level": "B1",
+      "module": "vocab",
+      "topic": "b1-vocab-study-abroad",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Biaya kuliah di Inggris mahal.",
+      "answer": [
+        "Tuition fees in the UK are expensive",
+        "Tuition fees are expensive in the UK",
+        "Tuition fees are high in the UK",
+        "Tuition fees in the UK are high",
+        "Tuition is expensive in the UK"
+      ]
+    },
+    {
+      "id": "b1-u01-q06",
+      "level": "B1",
+      "module": "vocab",
+      "topic": "b1-vocab-study-abroad",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"Enrol\" paling dekat artinya dengan…",
+      "options": [
+        "register officially",
+        "graduate",
+        "pay a fee"
+      ],
+      "answer": 0,
+      "explanation": "Enrol = mendaftar resmi sebagai mahasiswa."
+    },
+    {
+      "id": "b1-u01-q07",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "first-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "If I ___ the scholarship, I will study in Melbourne.",
+      "options": [
+        "get",
+        "will get",
+        "got"
+      ],
+      "answer": 0,
+      "explanation": "Setelah if pakai present simple, bukan will."
+    },
+    {
+      "id": "b1-u01-q08",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "first-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "If you don't hurry, you ___ the deadline.",
+      "options": [
+        "miss",
+        "will miss",
+        "missed"
+      ],
+      "answer": 1,
+      "explanation": "Bagian akibat memakai will."
+    },
+    {
+      "id": "b1-u01-q09",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "first-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "Unless you ___ (apply) soon, the places will be full.",
+      "answer": [
+        "apply"
+      ],
+      "explanation": "Unless + present simple."
+    },
+    {
+      "id": "b1-u01-q10",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "first-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "What ___ you do if they reject your application?",
+      "options": [
+        "do",
+        "will",
+        "would"
+      ],
+      "answer": 1,
+      "explanation": "Pertanyaan first conditional: What will you do if…?"
+    },
+    {
+      "id": "b1-u01-q11",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "first-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "If it ___ (rain) tomorrow, we will stay in the library.",
+      "answer": [
+        "rains"
+      ],
+      "explanation": "It + rains (present simple)."
+    },
+    {
+      "id": "b1-u01-q12",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "first-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Jika kamu berlatih setiap hari, kamu akan lulus.\"",
+      "words": [
+        "if",
+        "you",
+        "practise",
+        "every",
+        "day",
+        "you",
+        "will",
+        "pass",
+        "passed"
+      ],
+      "answer": "If you practise every day, you will pass."
+    },
+    {
+      "id": "b1-u01-q13",
+      "level": "B1",
+      "module": "practice",
+      "topic": "first-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Jika saya mendapat skor IELTS yang bagus, saya akan mendaftar ke Oxford.",
+      "answer": [
+        "If I get a good IELTS score, I will apply to Oxford",
+        "If I get a good IELTS score, I'll apply to Oxford",
+        "I will apply to Oxford if I get a good IELTS score"
+      ]
+    },
+    {
+      "id": "b1-u01-q14",
+      "level": "B1",
+      "module": "practice",
+      "topic": "first-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Universitas menyediakan tempat tinggal mahasiswa.\"",
+      "words": [
+        "the",
+        "university",
+        "offers",
+        "student",
+        "accommodation",
+        "offer"
+      ],
+      "answer": "The university offers student accommodation."
+    },
+    {
+      "id": "b1-u01-q15",
+      "level": "B1",
+      "module": "practice",
+      "topic": "first-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Ketik apa yang kamu dengar",
+      "audio": "You must enrol before the semester starts.",
+      "answer": [
+        "You must enrol before the semester starts",
+        "You must enroll before the semester starts"
+      ]
+    },
+    {
+      "id": "b1-u01-q16",
+      "level": "B1",
+      "module": "practice",
+      "topic": "first-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "If I get the scholarship, I will study abroad.",
+      "target": "If I get the scholarship, I will study abroad."
+    },
+    {
+      "id": "b1-u01-q17",
+      "level": "B1",
+      "module": "practice",
+      "topic": "first-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih kalimat yang benar.",
+      "options": [
+        "If I will pass, I will celebrate.",
+        "If I pass, I will celebrate.",
+        "If I passed, I will celebrate."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "b1-u01-q18",
+      "level": "B1",
+      "module": "practice",
+      "topic": "first-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Kecuali kamu membayar biayanya, kamu tidak bisa mendaftar.",
+      "answer": [
+        "Unless you pay the fee, you cannot enrol",
+        "Unless you pay the fee, you can't enrol",
+        "Unless you pay the fee, you cannot enroll",
+        "Unless you pay the fee, you can't enroll",
+        "Unless you pay the fee, you cannot register",
+        "Unless you pay the fee, you can't register"
+      ]
+    }
+  ]
+}

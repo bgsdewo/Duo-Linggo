@@ -119,3 +119,28 @@ export const placementSchema = z.object({
   questions: z.array(questionSchema).min(20).max(30),
 });
 export type Placement = z.infer<typeof placementSchema>;
+
+/** IELTS / TOEFL practice set: a reading passage or listening script + questions. */
+export const examSetSchema = z
+  .object({
+    id: z.string().regex(/^(ielts|toefl)-[a-z]+-\d{2}$/),
+    exam: z.enum(['ielts', 'toefl']),
+    skill: z.enum(['listening', 'reading']),
+    level: levelSchema,
+    order: z.number().int().positive(),
+    title: z.string().min(1),
+    titleId: z.string().min(1),
+    /** short instruction in Indonesian, e.g. which IELTS part this mimics */
+    intro: z.string().min(1),
+    /** reading: passage text; listening: script read aloud by TTS */
+    text: z.string().min(1),
+    questions: z.array(questionSchema).min(4),
+  })
+  .superRefine((s, ctx) => {
+    s.questions.forEach((q, i) => {
+      if (!q.id.startsWith(s.id + '-')) ctx.addIssue({ code: 'custom', path: ['questions', i, 'id'], message: `id soal harus diawali ${s.id}-` });
+      if (q.exam !== s.exam || q.skill !== s.skill) ctx.addIssue({ code: 'custom', path: ['questions', i], message: 'exam/skill soal harus sama dengan set' });
+      if (q.module !== 'exam') ctx.addIssue({ code: 'custom', path: ['questions', i, 'module'], message: 'module soal ujian harus "exam"' });
+    });
+  });
+export type ExamSet = z.infer<typeof examSetSchema>;

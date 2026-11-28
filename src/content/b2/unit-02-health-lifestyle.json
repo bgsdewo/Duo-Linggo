@@ -1,0 +1,362 @@
+{
+  "id": "b2-u02",
+  "level": "B2",
+  "order": 2,
+  "title": "Health & Lifestyle",
+  "titleId": "Kesehatan & Gaya Hidup",
+  "vocab": [
+    {
+      "word": "sedentary",
+      "meaning": "kurang gerak",
+      "example": "A sedentary lifestyle increases health risks."
+    },
+    {
+      "word": "obesity",
+      "meaning": "obesitas",
+      "example": "Obesity rates are rising worldwide."
+    },
+    {
+      "word": "nutrition",
+      "meaning": "gizi",
+      "example": "Good nutrition is essential for children."
+    },
+    {
+      "word": "prevent",
+      "meaning": "mencegah",
+      "example": "Exercise can prevent many diseases."
+    },
+    {
+      "word": "life expectancy",
+      "meaning": "angka harapan hidup",
+      "example": "Life expectancy has increased."
+    },
+    {
+      "word": "mental health",
+      "meaning": "kesehatan mental",
+      "example": "Mental health is as important as physical health."
+    },
+    {
+      "word": "recover",
+      "meaning": "pulih",
+      "example": "He recovered quickly after the operation."
+    },
+    {
+      "word": "moderation",
+      "meaning": "secukupnya / tidak berlebihan",
+      "example": "You can eat sugar in moderation."
+    }
+  ],
+  "grammar": {
+    "topic": "past-perfect",
+    "title": "Past perfect: had + V3",
+    "explanation": "Past perfect dipakai untuk kejadian yang terjadi SEBELUM kejadian lain di masa lalu (\"sudah … sebelumnya\").\n\nPola: had + past participle (V3) — sama untuk semua subjek.\n• When I arrived, the lecture had already started. (kuliah mulai dulu, baru saya datang)\n• She had never tried yoga before she joined the class.\n\nKata yang sering muncul: already, just, never … before, by the time, after, before.\n• By the time the doctor came, he had recovered.\n\nBandingkan: When I arrived, the lecture started. (mulai tepat saat saya datang)",
+    "examples": [
+      "When I arrived, the class had already started.",
+      "She had never exercised regularly before she turned 30.",
+      "By the time the ambulance came, he had recovered.",
+      "After he had changed his diet, he felt much better."
+    ]
+  },
+  "questions": [
+    {
+      "id": "b2-u02-q01",
+      "level": "B2",
+      "module": "vocab",
+      "topic": "b2-vocab-health-lifestyle",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Apa arti \"sedentary\"?",
+      "options": [
+        "aktif",
+        "kurang gerak",
+        "sehat",
+        "sibuk"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "b2-u02-q02",
+      "level": "B2",
+      "module": "vocab",
+      "topic": "b2-vocab-health-lifestyle",
+      "exam": null,
+      "skill": null,
+      "type": "match",
+      "prompt": "Pasangkan kata bahasa Inggris dengan artinya",
+      "pairs": [
+        [
+          "obesity",
+          "obesitas"
+        ],
+        [
+          "nutrition",
+          "gizi"
+        ],
+        [
+          "prevent",
+          "mencegah"
+        ],
+        [
+          "recover",
+          "pulih"
+        ]
+      ]
+    },
+    {
+      "id": "b2-u02-q03",
+      "level": "B2",
+      "module": "vocab",
+      "topic": "b2-vocab-health-lifestyle",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"Life expectancy\" artinya…",
+      "options": [
+        "angka harapan hidup",
+        "gaya hidup",
+        "asuransi jiwa"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "b2-u02-q04",
+      "level": "B2",
+      "module": "vocab",
+      "topic": "b2-vocab-health-lifestyle",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih yang kamu dengar",
+      "audio": "Mental health is as important as physical health.",
+      "answer": 1,
+      "options": [
+        "Mental health is more important than physical health.",
+        "Mental health is as important as physical health.",
+        "Mental health is as important as public health."
+      ]
+    },
+    {
+      "id": "b2-u02-q05",
+      "level": "B2",
+      "module": "vocab",
+      "topic": "b2-vocab-health-lifestyle",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Kamu boleh makan gula secukupnya.",
+      "answer": [
+        "You can eat sugar in moderation",
+        "You may eat sugar in moderation"
+      ]
+    },
+    {
+      "id": "b2-u02-q06",
+      "level": "B2",
+      "module": "vocab",
+      "topic": "b2-vocab-health-lifestyle",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Sinonim terdekat \"prevent\" adalah…",
+      "options": [
+        "stop from happening",
+        "cure",
+        "cause"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "b2-u02-q07",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "past-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "When I arrived, the class ___ already started.",
+      "options": [
+        "has",
+        "had",
+        "was"
+      ],
+      "answer": 1,
+      "explanation": "Kejadian lebih dulu → had + V3."
+    },
+    {
+      "id": "b2-u02-q08",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "past-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "She ___ never tried yoga before she joined the gym.",
+      "options": [
+        "has",
+        "had",
+        "was"
+      ],
+      "answer": 1,
+      "explanation": "never … before di masa lalu → past perfect."
+    },
+    {
+      "id": "b2-u02-q09",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "past-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "By the time the doctor came, he ___ (recover). (dua kata)",
+      "answer": [
+        "had recovered"
+      ],
+      "explanation": "By the time + past → had + V3."
+    },
+    {
+      "id": "b2-u02-q10",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "past-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "After he ___ his diet, he felt much better.",
+      "options": [
+        "had changed",
+        "has changed",
+        "changes"
+      ],
+      "answer": 0,
+      "explanation": "After + past perfect untuk urutan kejadian."
+    },
+    {
+      "id": "b2-u02-q11",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "past-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "I didn't eat at the party because I ___ already eaten.",
+      "answer": [
+        "had"
+      ],
+      "explanation": "Sudah makan sebelum pesta → had eaten."
+    },
+    {
+      "id": "b2-u02-q12",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "past-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Kami sudah selesai sebelum hujan turun.\"",
+      "words": [
+        "we",
+        "had",
+        "finished",
+        "before",
+        "it",
+        "started",
+        "raining",
+        "has"
+      ],
+      "answer": "We had finished before it started raining."
+    },
+    {
+      "id": "b2-u02-q13",
+      "level": "B2",
+      "module": "practice",
+      "topic": "past-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Gaya hidup kurang gerak meningkatkan risiko kesehatan.",
+      "answer": [
+        "A sedentary lifestyle increases health risks",
+        "Sedentary lifestyles increase health risks",
+        "A sedentary lifestyle increases the risk to health"
+      ]
+    },
+    {
+      "id": "b2-u02-q14",
+      "level": "B2",
+      "module": "practice",
+      "topic": "past-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Angka obesitas meningkat di seluruh dunia.\"",
+      "words": [
+        "obesity",
+        "rates",
+        "are",
+        "rising",
+        "worldwide",
+        "rise"
+      ],
+      "answer": "Obesity rates are rising worldwide."
+    },
+    {
+      "id": "b2-u02-q15",
+      "level": "B2",
+      "module": "practice",
+      "topic": "past-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Ketik apa yang kamu dengar",
+      "audio": "By the time the ambulance came, he had recovered.",
+      "answer": [
+        "By the time the ambulance came, he had recovered",
+        "By the time the ambulance came he had recovered",
+        "By the time the ambulance arrived, he had recovered"
+      ]
+    },
+    {
+      "id": "b2-u02-q16",
+      "level": "B2",
+      "module": "practice",
+      "topic": "past-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "I had never exercised regularly before I started university.",
+      "target": "I had never exercised regularly before I started university."
+    },
+    {
+      "id": "b2-u02-q17",
+      "level": "B2",
+      "module": "practice",
+      "topic": "past-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih kalimat yang benar.",
+      "options": [
+        "When we got there, the film had started already.",
+        "When we got there, the film has started already.",
+        "When we had got there, the film starts."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "b2-u02-q18",
+      "level": "B2",
+      "module": "practice",
+      "topic": "past-perfect",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Olahraga dapat mencegah banyak penyakit.",
+      "answer": [
+        "Exercise can prevent many diseases",
+        "Exercise can prevent a lot of diseases",
+        "Sport can prevent many diseases"
+      ]
+    }
+  ]
+}

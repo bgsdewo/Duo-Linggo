@@ -1,0 +1,361 @@
+{
+  "id": "b1-u04",
+  "level": "B1",
+  "order": 4,
+  "title": "The Environment",
+  "titleId": "Lingkungan",
+  "vocab": [
+    {
+      "word": "pollution",
+      "meaning": "polusi",
+      "example": "Air pollution is a big problem in big cities."
+    },
+    {
+      "word": "recycle",
+      "meaning": "mendaur ulang",
+      "example": "We recycle paper and plastic."
+    },
+    {
+      "word": "waste",
+      "meaning": "sampah / limbah",
+      "example": "We should reduce food waste."
+    },
+    {
+      "word": "climate change",
+      "meaning": "perubahan iklim",
+      "example": "Climate change affects everyone."
+    },
+    {
+      "word": "protect",
+      "meaning": "melindungi",
+      "example": "We must protect the forests."
+    },
+    {
+      "word": "reduce",
+      "meaning": "mengurangi",
+      "example": "Try to reduce your plastic use."
+    },
+    {
+      "word": "energy",
+      "meaning": "energi",
+      "example": "Solar energy is clean."
+    },
+    {
+      "word": "flood",
+      "meaning": "banjir",
+      "example": "The flood destroyed many houses."
+    }
+  ],
+  "grammar": {
+    "topic": "gerund-infinitive",
+    "title": "Gerund (-ing) & infinitive (to + verb)",
+    "explanation": "Beberapa kata kerja diikuti -ing, yang lain diikuti to + kata kerja.\n\n• + -ing: enjoy, avoid, finish, suggest, mind, keep, stop (berhenti melakukan)\n  We should avoid using plastic bags.\n• + to: want, decide, plan, hope, need, agree, refuse, promise\n  They decided to recycle more.\n• Setelah preposisi selalu -ing: interested in recycling, good at saving energy.\n• -ing sebagai subjek: Recycling is important.",
+    "examples": [
+      "We should avoid using plastic bags.",
+      "The government decided to ban plastic straws.",
+      "I'm interested in protecting the environment.",
+      "Recycling helps reduce waste."
+    ]
+  },
+  "questions": [
+    {
+      "id": "b1-u04-q01",
+      "level": "B1",
+      "module": "vocab",
+      "topic": "b1-vocab-environment",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Apa arti \"pollution\"?",
+      "options": [
+        "polusi",
+        "populasi",
+        "politik",
+        "posisi"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "b1-u04-q02",
+      "level": "B1",
+      "module": "vocab",
+      "topic": "b1-vocab-environment",
+      "exam": null,
+      "skill": null,
+      "type": "match",
+      "prompt": "Pasangkan kata bahasa Inggris dengan artinya",
+      "pairs": [
+        [
+          "recycle",
+          "mendaur ulang"
+        ],
+        [
+          "waste",
+          "sampah / limbah"
+        ],
+        [
+          "protect",
+          "melindungi"
+        ],
+        [
+          "flood",
+          "banjir"
+        ]
+      ]
+    },
+    {
+      "id": "b1-u04-q03",
+      "level": "B1",
+      "module": "vocab",
+      "topic": "b1-vocab-environment",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"Reduce\" artinya…",
+      "options": [
+        "menambah",
+        "mengurangi",
+        "mengganti"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "b1-u04-q04",
+      "level": "B1",
+      "module": "vocab",
+      "topic": "b1-vocab-environment",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih yang kamu dengar",
+      "audio": "Climate change affects everyone.",
+      "answer": 1,
+      "options": [
+        "Climate change affects every one of us.",
+        "Climate change affects everyone.",
+        "Climate change effects everyone."
+      ]
+    },
+    {
+      "id": "b1-u04-q05",
+      "level": "B1",
+      "module": "vocab",
+      "topic": "b1-vocab-environment",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Energi surya itu bersih.",
+      "answer": [
+        "Solar energy is clean"
+      ]
+    },
+    {
+      "id": "b1-u04-q06",
+      "level": "B1",
+      "module": "vocab",
+      "topic": "b1-vocab-environment",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Bahasa Inggris dari \"banjir\" adalah…",
+      "options": [
+        "drought",
+        "flood",
+        "storm"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "b1-u04-q07",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "gerund-infinitive",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "We should avoid ___ plastic bags.",
+      "options": [
+        "to use",
+        "using",
+        "use"
+      ],
+      "answer": 1,
+      "explanation": "Avoid + -ing."
+    },
+    {
+      "id": "b1-u04-q08",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "gerund-infinitive",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "The city decided ___ more trees.",
+      "options": [
+        "planting",
+        "to plant",
+        "plant"
+      ],
+      "answer": 1,
+      "explanation": "Decide + to."
+    },
+    {
+      "id": "b1-u04-q09",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "gerund-infinitive",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "I'm interested in ___ (protect) animals.",
+      "answer": [
+        "protecting"
+      ],
+      "explanation": "Setelah preposisi (in) → -ing."
+    },
+    {
+      "id": "b1-u04-q10",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "gerund-infinitive",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "___ is good for the environment.",
+      "options": [
+        "Recycle",
+        "Recycling",
+        "To recycling"
+      ],
+      "answer": 1,
+      "explanation": "-ing sebagai subjek."
+    },
+    {
+      "id": "b1-u04-q11",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "gerund-infinitive",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "They refused ___ (stop) cutting down trees. (pakai to)",
+      "answer": [
+        "to stop"
+      ],
+      "explanation": "Refuse + to + kata kerja."
+    },
+    {
+      "id": "b1-u04-q12",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "gerund-infinitive",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Saya senang bersepeda ke kampus.\"",
+      "words": [
+        "I",
+        "enjoy",
+        "cycling",
+        "to",
+        "campus",
+        "cycle"
+      ],
+      "answer": "I enjoy cycling to campus.",
+      "explanation": "Enjoy + -ing."
+    },
+    {
+      "id": "b1-u04-q13",
+      "level": "B1",
+      "module": "practice",
+      "topic": "gerund-infinitive",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Kita harus melindungi hutan.",
+      "answer": [
+        "We must protect the forests",
+        "We have to protect the forests",
+        "We should protect the forests",
+        "We must protect forests"
+      ]
+    },
+    {
+      "id": "b1-u04-q14",
+      "level": "B1",
+      "module": "practice",
+      "topic": "gerund-infinitive",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Cobalah mengurangi penggunaan plastikmu.\"",
+      "words": [
+        "try",
+        "to",
+        "reduce",
+        "your",
+        "plastic",
+        "use",
+        "reducing"
+      ],
+      "answer": "Try to reduce your plastic use."
+    },
+    {
+      "id": "b1-u04-q15",
+      "level": "B1",
+      "module": "practice",
+      "topic": "gerund-infinitive",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Ketik apa yang kamu dengar",
+      "audio": "We should reduce food waste.",
+      "answer": [
+        "We should reduce food waste"
+      ]
+    },
+    {
+      "id": "b1-u04-q16",
+      "level": "B1",
+      "module": "practice",
+      "topic": "gerund-infinitive",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "Recycling helps reduce pollution.",
+      "target": "Recycling helps reduce pollution."
+    },
+    {
+      "id": "b1-u04-q17",
+      "level": "B1",
+      "module": "practice",
+      "topic": "gerund-infinitive",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih kalimat yang benar.",
+      "options": [
+        "I want stopping using plastic.",
+        "I want to stop using plastic.",
+        "I want to stop to use plastic."
+      ],
+      "answer": 1,
+      "explanation": "want + to; stop + -ing (berhenti melakukan)."
+    },
+    {
+      "id": "b1-u04-q18",
+      "level": "B1",
+      "module": "practice",
+      "topic": "gerund-infinitive",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Banjir itu menghancurkan banyak rumah.",
+      "answer": [
+        "The flood destroyed many houses",
+        "The flood destroyed a lot of houses",
+        "The floods destroyed many houses"
+      ]
+    }
+  ]
+}

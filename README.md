@@ -21,4 +21,6 @@ Build memakai `base: './'` dan HashRouter, jadi juga bisa diunggah apa adanya (`
 
 - Satu unit = satu file JSON di `src/content/<level>/unit-XX-<slug>.json` (format di CLAUDE.md).
 - Lesson dibentuk otomatis dari unit: soal dikelompokkan per `module` (vocab → grammar → practice), maks. 10 soal per lesson.
+- Konten baru ditambahkan sebagai **unit baru**, jangan menyisipkan soal ke unit lama (urutan lesson & progres bisa bergeser).
+- Set Exam Prep IELTS/TOEFL ada di `src/content/exam/` (format di CLAUDE.md).
 - Jalankan `npm run validate:content` setelah mengubah konten. Jangan mengganti `id` soal yang sudah ada.

@@ -1,0 +1,139 @@
+{
+  "id": "ielts-listening-01",
+  "exam": "ielts",
+  "skill": "listening",
+  "level": "B1",
+  "order": 1,
+  "title": "Booking Student Accommodation",
+  "titleId": "Memesan Asrama Mahasiswa",
+  "intro": "Mirip IELTS Listening Part 1: percakapan sehari-hari, isi formulir. Jawaban isian: maksimal dua kata dan/atau angka. Di ujian asli rekaman hanya diputar sekali — coba dengarkan sekali saja dulu.",
+  "text": "Receptionist: Good morning, Riverside Student Housing. How can I help you?\nStudent: Hi, I'd like to book a room for next semester, please.\nReceptionist: Of course. Can I have your name, please?\nStudent: Yes, it's Daniel Hartley.\nReceptionist: Could you spell your surname?\nStudent: Sure. H, A, R, T, L, E, Y.\nReceptionist: Thank you. And which university will you be studying at?\nStudent: Westfield University. I'm starting a master's in engineering.\nReceptionist: Great. We have single rooms and shared rooms. Which would you prefer?\nStudent: A single room, please. How much is that?\nReceptionist: A single room is one hundred and sixty pounds per week. That includes electricity and internet.\nStudent: Does it include meals?\nReceptionist: No, meals aren't included, but every floor has a shared kitchen.\nStudent: That's fine. When can I move in?\nReceptionist: Rooms are available from the fourteenth of September.\nStudent: Perfect. Is there a deposit?\nReceptionist: Yes, you need to pay a deposit of four hundred pounds before you arrive.\nStudent: Okay. And what's the best way to contact you?\nReceptionist: Please email us at bookings at riverside dot com, and we'll send you the contract.\nStudent: Thank you very much.\nReceptionist: You're welcome. Goodbye.",
+  "questions": [
+    {
+      "id": "ielts-listening-01-q01",
+      "level": "B1",
+      "module": "exam",
+      "topic": "ielts-listening",
+      "exam": "ielts",
+      "skill": "listening",
+      "type": "fill",
+      "prompt": "Nama: Daniel ___ (nama belakang)",
+      "answer": [
+        "Hartley"
+      ],
+      "explanation": "Penelepon mengeja: H-A-R-T-L-E-Y."
+    },
+    {
+      "id": "ielts-listening-01-q02",
+      "level": "B1",
+      "module": "exam",
+      "topic": "ielts-listening",
+      "exam": "ielts",
+      "skill": "listening",
+      "type": "fill",
+      "prompt": "Universitas: ___ University",
+      "answer": [
+        "Westfield"
+      ],
+      "explanation": "\"Westfield University.\""
+    },
+    {
+      "id": "ielts-listening-01-q03",
+      "level": "B1",
+      "module": "exam",
+      "topic": "ielts-listening",
+      "exam": "ielts",
+      "skill": "listening",
+      "type": "choice",
+      "prompt": "Tipe kamar yang dipilih:",
+      "options": [
+        "shared room",
+        "single room",
+        "studio flat"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "ielts-listening-01-q04",
+      "level": "B1",
+      "module": "exam",
+      "topic": "ielts-listening",
+      "exam": "ielts",
+      "skill": "listening",
+      "type": "fill",
+      "prompt": "Harga per minggu: £___ (angka)",
+      "answer": [
+        "160",
+        "one hundred and sixty",
+        "one hundred sixty"
+      ],
+      "explanation": "\"one hundred and sixty pounds per week\"."
+    },
+    {
+      "id": "ielts-listening-01-q05",
+      "level": "B1",
+      "module": "exam",
+      "topic": "ielts-listening",
+      "exam": "ielts",
+      "skill": "listening",
+      "type": "choice",
+      "prompt": "Apa yang TIDAK termasuk dalam harga?",
+      "options": [
+        "electricity",
+        "internet",
+        "meals"
+      ],
+      "answer": 2,
+      "explanation": "\"No, meals aren't included\"."
+    },
+    {
+      "id": "ielts-listening-01-q06",
+      "level": "B1",
+      "module": "exam",
+      "topic": "ielts-listening",
+      "exam": "ielts",
+      "skill": "listening",
+      "type": "fill",
+      "prompt": "Bisa pindah mulai tanggal ___ September (angka)",
+      "answer": [
+        "14",
+        "14th",
+        "fourteenth",
+        "the 14th",
+        "the fourteenth"
+      ],
+      "explanation": "\"from the fourteenth of September\"."
+    },
+    {
+      "id": "ielts-listening-01-q07",
+      "level": "B1",
+      "module": "exam",
+      "topic": "ielts-listening",
+      "exam": "ielts",
+      "skill": "listening",
+      "type": "fill",
+      "prompt": "Deposit: £___ (angka)",
+      "answer": [
+        "400",
+        "four hundred"
+      ],
+      "explanation": "\"a deposit of four hundred pounds\"."
+    },
+    {
+      "id": "ielts-listening-01-q08",
+      "level": "B1",
+      "module": "exam",
+      "topic": "ielts-listening",
+      "exam": "ielts",
+      "skill": "listening",
+      "type": "choice",
+      "prompt": "Cara terbaik menghubungi kantor:",
+      "options": [
+        "by phone",
+        "by email",
+        "in person"
+      ],
+      "answer": 1
+    }
+  ]
+}

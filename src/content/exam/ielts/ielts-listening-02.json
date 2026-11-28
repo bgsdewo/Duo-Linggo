@@ -1,0 +1,137 @@
+{
+  "id": "ielts-listening-02",
+  "exam": "ielts",
+  "skill": "listening",
+  "level": "B2",
+  "order": 2,
+  "title": "Lecture: Urban Heat Islands",
+  "titleId": "Kuliah: Pulau Panas Perkotaan",
+  "intro": "Mirip IELTS Listening Part 4: monolog akademik (kuliah). Catat angka dan istilah kunci. Jawaban isian: maksimal dua kata dan/atau angka.",
+  "text": "Lecturer: Good afternoon, everyone. Today I'm going to talk about urban heat islands, which is the name scientists give to cities that are significantly warmer than the countryside around them.\nLecturer: In some large cities, the temperature at night can be up to seven degrees higher than in nearby rural areas.\nLecturer: So what causes this effect? The main reason is the materials we use to build cities. Concrete and asphalt absorb heat during the day and release it slowly at night.\nLecturer: A second cause is the lack of vegetation. Trees and plants cool the air through a process called evapotranspiration, in which water evaporates from leaves.\nLecturer: Thirdly, heat is produced directly by human activity, for example by cars, factories and air conditioning units.\nLecturer: Urban heat islands are not just uncomfortable. They increase energy consumption, because people use more air conditioning, and they can be dangerous for elderly people during heatwaves.\nLecturer: Fortunately, there are solutions. One of the cheapest is to paint roofs white, because light colours reflect sunlight instead of absorbing it.\nLecturer: Another solution is the green roof, which is a roof covered with plants. Singapore, for instance, now requires many new buildings to include green spaces.\nLecturer: Finally, planting more trees along streets can lower the surface temperature of pavements by as much as fifteen degrees.\nLecturer: In next week's lecture, we'll look at how cities measure these temperature differences using satellite data.",
+  "questions": [
+    {
+      "id": "ielts-listening-02-q01",
+      "level": "B2",
+      "module": "exam",
+      "topic": "ielts-listening",
+      "exam": "ielts",
+      "skill": "listening",
+      "type": "fill",
+      "prompt": "At night, some cities can be up to ___ degrees warmer than rural areas. (angka)",
+      "answer": [
+        "7",
+        "seven"
+      ],
+      "explanation": "\"up to seven degrees higher\"."
+    },
+    {
+      "id": "ielts-listening-02-q02",
+      "level": "B2",
+      "module": "exam",
+      "topic": "ielts-listening",
+      "exam": "ielts",
+      "skill": "listening",
+      "type": "choice",
+      "prompt": "According to the lecturer, the MAIN cause of urban heat islands is…",
+      "options": [
+        "the number of cars",
+        "building materials such as concrete and asphalt",
+        "air conditioning"
+      ],
+      "answer": 1,
+      "explanation": "\"The main reason is the materials we use to build cities.\""
+    },
+    {
+      "id": "ielts-listening-02-q03",
+      "level": "B2",
+      "module": "exam",
+      "topic": "ielts-listening",
+      "exam": "ielts",
+      "skill": "listening",
+      "type": "fill",
+      "prompt": "Plants cool the air through a process called ___.",
+      "answer": [
+        "evapotranspiration"
+      ],
+      "explanation": "\"a process called evapotranspiration\"."
+    },
+    {
+      "id": "ielts-listening-02-q04",
+      "level": "B2",
+      "module": "exam",
+      "topic": "ielts-listening",
+      "exam": "ielts",
+      "skill": "listening",
+      "type": "choice",
+      "prompt": "Which group is especially at risk during heatwaves?",
+      "options": [
+        "children",
+        "elderly people",
+        "office workers"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "ielts-listening-02-q05",
+      "level": "B2",
+      "module": "exam",
+      "topic": "ielts-listening",
+      "exam": "ielts",
+      "skill": "listening",
+      "type": "choice",
+      "prompt": "Why is painting roofs white effective?",
+      "options": [
+        "It is cheap and reflects sunlight.",
+        "It stops rain getting in.",
+        "It makes buildings last longer."
+      ],
+      "answer": 0,
+      "explanation": "\"one of the cheapest… light colours reflect sunlight\"."
+    },
+    {
+      "id": "ielts-listening-02-q06",
+      "level": "B2",
+      "module": "exam",
+      "topic": "ielts-listening",
+      "exam": "ielts",
+      "skill": "listening",
+      "type": "fill",
+      "prompt": "A roof covered with plants is called a ___ roof.",
+      "answer": [
+        "green"
+      ],
+      "explanation": "\"the green roof\"."
+    },
+    {
+      "id": "ielts-listening-02-q07",
+      "level": "B2",
+      "module": "exam",
+      "topic": "ielts-listening",
+      "exam": "ielts",
+      "skill": "listening",
+      "type": "fill",
+      "prompt": "Street trees can lower pavement temperature by up to ___ degrees. (angka)",
+      "answer": [
+        "15",
+        "fifteen"
+      ],
+      "explanation": "\"by as much as fifteen degrees\"."
+    },
+    {
+      "id": "ielts-listening-02-q08",
+      "level": "B2",
+      "module": "exam",
+      "topic": "ielts-listening",
+      "exam": "ielts",
+      "skill": "listening",
+      "type": "choice",
+      "prompt": "Next week's lecture will be about…",
+      "options": [
+        "solutions in Singapore",
+        "measuring temperatures with satellite data",
+        "energy prices"
+      ],
+      "answer": 1
+    }
+  ]
+}

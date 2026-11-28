@@ -1,0 +1,368 @@
+{
+  "id": "b2-u05",
+  "level": "B2",
+  "order": 5,
+  "title": "Academic Skills",
+  "titleId": "Keterampilan Akademik",
+  "vocab": [
+    {
+      "word": "evidence",
+      "meaning": "bukti",
+      "example": "There is little evidence to support this claim."
+    },
+    {
+      "word": "significant",
+      "meaning": "signifikan / berarti",
+      "example": "There was a significant increase in sales."
+    },
+    {
+      "word": "approach",
+      "meaning": "pendekatan",
+      "example": "We need a new approach to the problem."
+    },
+    {
+      "word": "conclude",
+      "meaning": "menyimpulkan",
+      "example": "The study concluded that sleep affects memory."
+    },
+    {
+      "word": "furthermore",
+      "meaning": "selain itu",
+      "example": "Furthermore, the cost is too high."
+    },
+    {
+      "word": "whereas",
+      "meaning": "sedangkan",
+      "example": "Some students prefer essays, whereas others prefer exams."
+    },
+    {
+      "word": "despite",
+      "meaning": "meskipun (+ kata benda)",
+      "example": "Despite the rain, the event continued."
+    },
+    {
+      "word": "consequently",
+      "meaning": "akibatnya",
+      "example": "Prices rose; consequently, demand fell."
+    }
+  ],
+  "grammar": {
+    "topic": "linking-words",
+    "title": "Linking words untuk esai",
+    "explanation": "Kata penghubung membuat tulisan (IELTS Writing!) lebih runtut.\n\nKontras:\n• although / even though + kalimat: Although it was expensive, they bought it.\n• despite / in spite of + kata benda atau -ing: Despite the cost, … / Despite being tired, …\n• however (awal kalimat, diikuti koma): The plan is cheap. However, it is slow.\n• whereas / while → membandingkan dua hal.\n\nMenambah: furthermore, moreover, in addition.\nSebab-akibat: because (+ kalimat), because of / due to (+ kata benda), therefore, consequently, as a result.",
+    "examples": [
+      "Although the course was difficult, she passed with distinction.",
+      "Despite the high cost, many students study abroad.",
+      "Online learning is flexible. However, it requires discipline.",
+      "Prices increased; consequently, sales fell."
+    ]
+  },
+  "questions": [
+    {
+      "id": "b2-u05-q01",
+      "level": "B2",
+      "module": "vocab",
+      "topic": "b2-vocab-academic-skills",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Apa arti \"evidence\"?",
+      "options": [
+        "bukti",
+        "pendapat",
+        "hasil",
+        "teori"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "b2-u05-q02",
+      "level": "B2",
+      "module": "vocab",
+      "topic": "b2-vocab-academic-skills",
+      "exam": null,
+      "skill": null,
+      "type": "match",
+      "prompt": "Pasangkan kata bahasa Inggris dengan artinya",
+      "pairs": [
+        [
+          "approach",
+          "pendekatan"
+        ],
+        [
+          "conclude",
+          "menyimpulkan"
+        ],
+        [
+          "significant",
+          "signifikan"
+        ],
+        [
+          "consequently",
+          "akibatnya"
+        ]
+      ]
+    },
+    {
+      "id": "b2-u05-q03",
+      "level": "B2",
+      "module": "vocab",
+      "topic": "b2-vocab-academic-skills",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"Furthermore\" paling dekat artinya dengan…",
+      "options": [
+        "however",
+        "in addition",
+        "therefore"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "b2-u05-q04",
+      "level": "B2",
+      "module": "vocab",
+      "topic": "b2-vocab-academic-skills",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih yang kamu dengar",
+      "audio": "There is little evidence to support this claim.",
+      "answer": 1,
+      "options": [
+        "There is a lot of evidence to support this claim.",
+        "There is little evidence to support this claim.",
+        "There is little evidence to support these claims."
+      ]
+    },
+    {
+      "id": "b2-u05-q05",
+      "level": "B2",
+      "module": "vocab",
+      "topic": "b2-vocab-academic-skills",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Kita membutuhkan pendekatan baru untuk masalah ini.",
+      "answer": [
+        "We need a new approach to this problem",
+        "We need a new approach to the problem",
+        "We need a new approach for this problem"
+      ]
+    },
+    {
+      "id": "b2-u05-q06",
+      "level": "B2",
+      "module": "vocab",
+      "topic": "b2-vocab-academic-skills",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"Whereas\" dipakai untuk…",
+      "options": [
+        "membandingkan/kontras",
+        "menambah informasi",
+        "menyatakan sebab"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "b2-u05-q07",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "linking-words",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "___ the rain, the event continued.",
+      "options": [
+        "Although",
+        "Despite",
+        "However"
+      ],
+      "answer": 1,
+      "explanation": "Despite + kata benda."
+    },
+    {
+      "id": "b2-u05-q08",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "linking-words",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "___ it was expensive, they bought it.",
+      "options": [
+        "Despite",
+        "Although",
+        "Because of"
+      ],
+      "answer": 1,
+      "explanation": "Although + kalimat lengkap."
+    },
+    {
+      "id": "b2-u05-q09",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "linking-words",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Online learning is flexible. ___, it requires discipline.",
+      "options": [
+        "However",
+        "Although",
+        "Despite"
+      ],
+      "answer": 0,
+      "explanation": "However di awal kalimat + koma."
+    },
+    {
+      "id": "b2-u05-q10",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "linking-words",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "The flight was cancelled ___ to bad weather. (karena)",
+      "answer": [
+        "due"
+      ],
+      "explanation": "due to + kata benda."
+    },
+    {
+      "id": "b2-u05-q11",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "linking-words",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Prices rose sharply; ___, demand fell.",
+      "options": [
+        "consequently",
+        "whereas",
+        "although"
+      ],
+      "answer": 0,
+      "explanation": "Akibat → consequently."
+    },
+    {
+      "id": "b2-u05-q12",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "linking-words",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Meskipun lelah, dia tetap belajar.\"",
+      "words": [
+        "despite",
+        "being",
+        "tired",
+        "she",
+        "kept",
+        "studying",
+        "although"
+      ],
+      "answer": "Despite being tired, she kept studying.",
+      "explanation": "Despite + -ing."
+    },
+    {
+      "id": "b2-u05-q13",
+      "level": "B2",
+      "module": "practice",
+      "topic": "linking-words",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Meskipun biayanya tinggi, banyak mahasiswa kuliah di luar negeri.",
+      "answer": [
+        "Despite the high cost, many students study abroad",
+        "Although the cost is high, many students study abroad",
+        "In spite of the high cost, many students study abroad",
+        "Even though the cost is high, many students study abroad"
+      ]
+    },
+    {
+      "id": "b2-u05-q14",
+      "level": "B2",
+      "module": "practice",
+      "topic": "linking-words",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Penelitian itu menyimpulkan bahwa tidur memengaruhi ingatan.\"",
+      "words": [
+        "the",
+        "study",
+        "concluded",
+        "that",
+        "sleep",
+        "affects",
+        "memory",
+        "effects"
+      ],
+      "answer": "The study concluded that sleep affects memory."
+    },
+    {
+      "id": "b2-u05-q15",
+      "level": "B2",
+      "module": "practice",
+      "topic": "linking-words",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Ketik apa yang kamu dengar",
+      "audio": "Some students prefer essays, whereas others prefer exams.",
+      "answer": [
+        "Some students prefer essays, whereas others prefer exams",
+        "Some students prefer essays whereas others prefer exams"
+      ]
+    },
+    {
+      "id": "b2-u05-q16",
+      "level": "B2",
+      "module": "practice",
+      "topic": "linking-words",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "Although online learning is flexible, it requires a lot of discipline.",
+      "target": "Although online learning is flexible, it requires a lot of discipline."
+    },
+    {
+      "id": "b2-u05-q17",
+      "level": "B2",
+      "module": "practice",
+      "topic": "linking-words",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih kalimat yang benar.",
+      "options": [
+        "Despite it was late, we continued.",
+        "Although it was late, we continued.",
+        "Despite of the late, we continued."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "b2-u05-q18",
+      "level": "B2",
+      "module": "practice",
+      "topic": "linking-words",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Ada peningkatan penjualan yang signifikan.",
+      "answer": [
+        "There was a significant increase in sales",
+        "There has been a significant increase in sales",
+        "There is a significant increase in sales"
+      ]
+    }
+  ]
+}

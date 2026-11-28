@@ -1,5 +1,5 @@
 import { CircleCheck, CircleX, X } from 'lucide-react';
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useState, type ReactNode } from 'react';
 import { t } from '../../app/strings';
 import { Button } from '../../components/Button';
 import { ProgressBar } from '../../components/ProgressBar';
@@ -25,9 +25,11 @@ interface Props {
   onFinish: (r: QuizResult) => void;
   onQuit: () => void;
   header?: (done: number, total: number) => string;
+  /** shown above every question (reading passage, listening player) */
+  context?: ReactNode;
 }
 
-export function QuizRunner({ questions, requeue, onAnswer, onFinish, onQuit, header }: Props) {
+export function QuizRunner({ questions, requeue, onAnswer, onFinish, onQuit, header, context }: Props) {
   const [queue, setQueue] = useState<Question[]>(questions);
   const [step, setStep] = useState(0);
   const [response, setResponse] = useState<Response | null>(null);
@@ -101,6 +103,7 @@ export function QuizRunner({ questions, requeue, onAnswer, onFinish, onQuit, hea
       </div>
 
       <main className="flex-1 px-5 pb-48 pt-6">
+        {context && <div className="mb-5">{context}</div>}
         <QuestionView key={`${q.id}-${step}`} question={q} locked={!!feedback} onResponse={setResponse} />
       </main>
 

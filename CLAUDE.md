@@ -143,6 +143,14 @@ Aturan per `type`:
 - `match` → `pairs` (array `[en, id]`).
 - Soal ujian memakai `exam: "ielts" | "toefl"` dan `skill: "listening" | "reading" | "writing" | "speaking"`.
 
+### Format set Exam Prep
+
+File di `src/content/exam/<ielts|toefl>/<id>.json`, id `ielts-listening-01` / `ielts-reading-01`:
+`{ id, exam, skill: "listening" | "reading", level, order, title, titleId, intro, text, questions }`.
+- `text` = teks bacaan (reading; baris pertama = judul, paragraf dipisah baris kosong) atau skrip audio (listening; format `Pembicara: kalimat` per baris, dibacakan TTS dengan suara berbeda per pembicara).
+- Soal memakai `module: "exam"`, `exam` dan `skill` sama dengan set. TRUE/FALSE/NOT GIVEN ditulis sebagai `choice`.
+- Skor dikonversi ke perkiraan band IELTS (`src/lib/ielts.ts`). Soal ujian tidak masuk menu Ulang (butuh konteks teks).
+
 `id` harus unik dan stabil. Jangan mengganti `id` soal yang sudah ada, karena progres SRS tersimpan berdasarkan `id`.
 
 ## Logika belajar
@@ -173,7 +181,7 @@ Mockup ada di canvas Claude Design "Aplikasi Belajar Bahasa Inggris – UI/UX": 
 4. [x] XP, streak, target harian, simpan progres di IndexedDB
 5. [x] Menu Ulang (SRS), Vocab Bank, Grammar Book
 6. [x] Placement test + Ujian Naik Level
-7. [ ] Konten B1–B2 + Exam Prep IELTS Listening & Reading
+7. [x] Konten B1–B2 + Exam Prep IELTS Listening & Reading
 8. [ ] IELTS Writing/Speaking, TOEFL
 9. [ ] Konten C1–C2
 

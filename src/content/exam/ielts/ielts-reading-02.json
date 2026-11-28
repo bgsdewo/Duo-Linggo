@@ -1,0 +1,160 @@
+{
+  "id": "ielts-reading-02",
+  "exam": "ielts",
+  "skill": "reading",
+  "level": "B2",
+  "order": 2,
+  "title": "Rethinking the Four-Day Working Week",
+  "titleId": "Menimbang Ulang Empat Hari Kerja",
+  "intro": "Mirip IELTS Academic Reading (teks argumentatif). Perhatikan kata seperti \"however\", \"critics\", dan angka. TRUE / FALSE / NOT GIVEN mengikuti isi teks, bukan pendapatmu.",
+  "text": "Rethinking the Four-Day Working Week\n\nThe idea of a four-day working week, in which employees work fewer hours for the same pay, has moved from the margins of economic debate into the mainstream. Between 2022 and 2023, a large trial in the United Kingdom involved 61 companies and around 2,900 employees.\n\nThe results attracted considerable attention. Most participating companies reported that productivity remained stable, while staff reported lower levels of stress and burnout. Crucially, 56 of the 61 companies chose to continue with the shorter week after the trial ended, and 18 of them made the change permanent.\n\nSupporters argue that the model encourages organisations to eliminate unnecessary meetings and focus on essential tasks. They also point to environmental gains: fewer commuting days mean lower carbon emissions.\n\nCritics, however, are not convinced that the findings apply to every sector. Hospitals, schools and shops, they argue, cannot simply close for an extra day, and providing the same service with fewer working hours might require hiring additional staff, which would increase costs. Some economists also note that the companies in the trial volunteered to take part, so they may have been particularly well suited to the change.\n\nWhether the four-day week becomes the norm is likely to depend less on ideology than on careful, sector-specific evidence. What the trials have shown is that the traditional five-day model is not the only workable option.",
+  "questions": [
+    {
+      "id": "ielts-reading-02-q01",
+      "level": "B2",
+      "module": "exam",
+      "topic": "ielts-reading",
+      "exam": "ielts",
+      "skill": "reading",
+      "type": "fill",
+      "prompt": "The UK trial involved ___ companies. (angka)",
+      "answer": [
+        "61",
+        "sixty-one",
+        "sixty one"
+      ],
+      "explanation": "\"involved 61 companies\"."
+    },
+    {
+      "id": "ielts-reading-02-q02",
+      "level": "B2",
+      "module": "exam",
+      "topic": "ielts-reading",
+      "exam": "ielts",
+      "skill": "reading",
+      "type": "choice",
+      "prompt": "According to the passage, productivity in most companies…",
+      "options": [
+        "increased sharply",
+        "stayed about the same",
+        "fell slightly"
+      ],
+      "answer": 1,
+      "explanation": "\"productivity remained stable\"."
+    },
+    {
+      "id": "ielts-reading-02-q03",
+      "level": "B2",
+      "module": "exam",
+      "topic": "ielts-reading",
+      "exam": "ielts",
+      "skill": "reading",
+      "type": "choice",
+      "prompt": "TRUE / FALSE / NOT GIVEN: Most companies stopped the four-day week when the trial ended.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answer": 1,
+      "explanation": "56 dari 61 perusahaan melanjutkan."
+    },
+    {
+      "id": "ielts-reading-02-q04",
+      "level": "B2",
+      "module": "exam",
+      "topic": "ielts-reading",
+      "exam": "ielts",
+      "skill": "reading",
+      "type": "fill",
+      "prompt": "___ companies made the shorter week permanent. (angka)",
+      "answer": [
+        "18",
+        "eighteen"
+      ],
+      "explanation": "\"18 of them made the change permanent\"."
+    },
+    {
+      "id": "ielts-reading-02-q05",
+      "level": "B2",
+      "module": "exam",
+      "topic": "ielts-reading",
+      "exam": "ielts",
+      "skill": "reading",
+      "type": "choice",
+      "prompt": "Which environmental benefit is mentioned?",
+      "options": [
+        "less paper use",
+        "lower carbon emissions from commuting",
+        "reduced electricity in offices"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "ielts-reading-02-q06",
+      "level": "B2",
+      "module": "exam",
+      "topic": "ielts-reading",
+      "exam": "ielts",
+      "skill": "reading",
+      "type": "choice",
+      "prompt": "Why might the results not apply to hospitals and schools?",
+      "options": [
+        "They already work four days.",
+        "They cannot close for an extra day without extra staff or cost.",
+        "Their employees refused to take part."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "ielts-reading-02-q07",
+      "level": "B2",
+      "module": "exam",
+      "topic": "ielts-reading",
+      "exam": "ielts",
+      "skill": "reading",
+      "type": "choice",
+      "prompt": "TRUE / FALSE / NOT GIVEN: Companies were chosen randomly to take part in the trial.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answer": 1,
+      "explanation": "\"the companies in the trial volunteered to take part\" — jadi bukan dipilih acak."
+    },
+    {
+      "id": "ielts-reading-02-q08",
+      "level": "B2",
+      "module": "exam",
+      "topic": "ielts-reading",
+      "exam": "ielts",
+      "skill": "reading",
+      "type": "choice",
+      "prompt": "TRUE / FALSE / NOT GIVEN: Employees in the trial received a salary increase.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answer": 1,
+      "explanation": "Mereka bekerja lebih sedikit \"for the same pay\" — gaji tetap, tidak naik."
+    },
+    {
+      "id": "ielts-reading-02-q09",
+      "level": "B2",
+      "module": "exam",
+      "topic": "ielts-reading",
+      "exam": "ielts",
+      "skill": "reading",
+      "type": "choice",
+      "prompt": "The writer's overall view is that…",
+      "options": [
+        "the four-day week should be compulsory",
+        "more evidence for each sector is needed",
+        "the five-day week is the only option"
+      ],
+      "answer": 1
+    }
+  ]
+}

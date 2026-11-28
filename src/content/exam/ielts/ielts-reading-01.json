@@ -1,0 +1,142 @@
+{
+  "id": "ielts-reading-01",
+  "exam": "ielts",
+  "skill": "reading",
+  "level": "B1",
+  "order": 1,
+  "title": "The Benefits of Learning a Second Language",
+  "titleId": "Manfaat Belajar Bahasa Kedua",
+  "intro": "Mirip IELTS Academic Reading. TRUE = sesuai teks, FALSE = bertentangan dengan teks, NOT GIVEN = tidak dibahas. Jawaban isian diambil persis dari teks.",
+  "text": "The Benefits of Learning a Second Language\n\nFor many years, people believed that learning two languages at the same time could confuse young children. Today, however, most researchers agree that bilingualism brings a number of advantages.\n\nOne of the most widely reported benefits is improved attention. Bilingual people constantly switch between languages, and this practice appears to strengthen the brain's ability to focus on important information and ignore distractions. In several studies, bilingual children performed better than monolingual children on tasks that required them to change rules quickly.\n\nLearning a second language may also protect the brain in later life. A study carried out in Canada found that bilingual patients developed symptoms of dementia about four years later, on average, than patients who spoke only one language. The researchers stressed, however, that bilingualism does not prevent the disease; it only seems to delay its effects.\n\nThere are practical benefits too. Employers in many countries value candidates who can communicate with international clients, and some companies pay higher salaries to staff with language skills.\n\nOf course, learning a language as an adult is not easy. Adults often find pronunciation more difficult than children do. On the other hand, adults usually have better study strategies and can understand grammar rules more quickly. Experts therefore suggest that it is never too late to start.",
+  "questions": [
+    {
+      "id": "ielts-reading-01-q01",
+      "level": "B1",
+      "module": "exam",
+      "topic": "ielts-reading",
+      "exam": "ielts",
+      "skill": "reading",
+      "type": "choice",
+      "prompt": "TRUE / FALSE / NOT GIVEN: In the past, people thought learning two languages could confuse young children.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answer": 0,
+      "explanation": "Paragraf 1: \"people believed that learning two languages… could confuse young children.\""
+    },
+    {
+      "id": "ielts-reading-01-q02",
+      "level": "B1",
+      "module": "exam",
+      "topic": "ielts-reading",
+      "exam": "ielts",
+      "skill": "reading",
+      "type": "choice",
+      "prompt": "TRUE / FALSE / NOT GIVEN: All researchers now agree that bilingualism has no disadvantages.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answer": 2,
+      "explanation": "Teks hanya bilang \"most researchers agree… advantages\"; soal kerugian tidak dibahas."
+    },
+    {
+      "id": "ielts-reading-01-q03",
+      "level": "B1",
+      "module": "exam",
+      "topic": "ielts-reading",
+      "exam": "ielts",
+      "skill": "reading",
+      "type": "choice",
+      "prompt": "Bilingual children did better on tasks that required them to…",
+      "options": [
+        "memorise long lists",
+        "change rules quickly",
+        "solve maths problems"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "ielts-reading-01-q04",
+      "level": "B1",
+      "module": "exam",
+      "topic": "ielts-reading",
+      "exam": "ielts",
+      "skill": "reading",
+      "type": "fill",
+      "prompt": "Bilingual patients showed symptoms of dementia about ___ years later. (angka)",
+      "answer": [
+        "4",
+        "four"
+      ],
+      "explanation": "\"about four years later, on average\"."
+    },
+    {
+      "id": "ielts-reading-01-q05",
+      "level": "B1",
+      "module": "exam",
+      "topic": "ielts-reading",
+      "exam": "ielts",
+      "skill": "reading",
+      "type": "choice",
+      "prompt": "TRUE / FALSE / NOT GIVEN: Bilingualism prevents dementia.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answer": 1,
+      "explanation": "\"bilingualism does not prevent the disease; it only seems to delay its effects.\""
+    },
+    {
+      "id": "ielts-reading-01-q06",
+      "level": "B1",
+      "module": "exam",
+      "topic": "ielts-reading",
+      "exam": "ielts",
+      "skill": "reading",
+      "type": "choice",
+      "prompt": "TRUE / FALSE / NOT GIVEN: Some companies pay more to employees with language skills.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answer": 0,
+      "explanation": "\"some companies pay higher salaries to staff with language skills.\""
+    },
+    {
+      "id": "ielts-reading-01-q07",
+      "level": "B1",
+      "module": "exam",
+      "topic": "ielts-reading",
+      "exam": "ielts",
+      "skill": "reading",
+      "type": "fill",
+      "prompt": "Adults usually find ___ harder than children do. (satu kata)",
+      "answer": [
+        "pronunciation"
+      ],
+      "explanation": "\"Adults often find pronunciation more difficult than children do.\""
+    },
+    {
+      "id": "ielts-reading-01-q08",
+      "level": "B1",
+      "module": "exam",
+      "topic": "ielts-reading",
+      "exam": "ielts",
+      "skill": "reading",
+      "type": "choice",
+      "prompt": "What is the writer's main conclusion?",
+      "options": [
+        "Only children should learn languages.",
+        "It is never too late to learn a language.",
+        "Adults learn grammar more slowly."
+      ],
+      "answer": 1
+    }
+  ]
+}

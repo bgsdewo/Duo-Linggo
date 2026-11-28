@@ -24,6 +24,55 @@ export function speak(text: string, opts: { lang?: Accent; rate?: number } = {})
   synth.speak(u);
 }
 
+export function stopSpeaking(): void {
+  if (ttsSupported()) window.speechSynthesis.cancel();
+}
+
+/** Split long text into sentence chunks: some TTS engines cut off very long utterances. */
+export function chunkText(text: string, max = 180): string[] {
+  const sentences = text.match(/[^.!?]+[.!?]*/g)?.map((x) => x.trim()).filter(Boolean) ?? [];
+  const out: string[] = [];
+  for (const s of sentences) {
+    const last = out[out.length - 1];
+    if (last && last.length + s.length + 1 <= max) out[out.length - 1] = `${last} ${s}`;
+    else out.push(s);
+  }
+  return out;
+}
+
+/**
+ * Read a script aloud. Lines shaped "Speaker: text" are voiced per speaker
+ * (different voice if available, otherwise different pitch). Calls onEnd when finished.
+ */
+export function speakScript(script: string, opts: { lang?: Accent; rate?: number; onEnd?: () => void } = {}): void {
+  if (!ttsSupported()) return;
+  const lang = opts.lang ?? 'en-US';
+  const synth = window.speechSynthesis;
+  synth.cancel();
+  const voices = synth.getVoices().filter((v) => v.lang.replace('_', '-').startsWith(lang));
+  const speakers: string[] = [];
+  const parts: SpeechSynthesisUtterance[] = [];
+  for (const line of script.split('\n').map((l) => l.trim()).filter(Boolean)) {
+    const m = line.match(/^([A-Z][\w ]{0,20}):\s*(.*)$/);
+    const who = m ? m[1] : '';
+    const text = m ? m[2] : line;
+    if (!speakers.includes(who)) speakers.push(who);
+    const idx = speakers.indexOf(who);
+    for (const chunk of chunkText(text)) {
+      const u = new SpeechSynthesisUtterance(chunk);
+      u.lang = lang;
+      u.rate = opts.rate ?? 0.95;
+      if (voices.length > 1) u.voice = voices[idx % voices.length];
+      else if (voices[0]) u.voice = voices[0];
+      if (voices.length <= 1) u.pitch = idx % 2 === 0 ? 1 : 0.75;
+      parts.push(u);
+    }
+  }
+  if (parts.length === 0) return opts.onEnd?.();
+  parts[parts.length - 1].onend = () => opts.onEnd?.();
+  parts.forEach((u) => synth.speak(u));
+}
+
 // Minimal typing for SpeechRecognition (not in TS DOM lib everywhere)
 interface RecognitionLike {
   lang: string;

@@ -1,0 +1,363 @@
+{
+  "id": "b2-u03",
+  "level": "B2",
+  "order": 3,
+  "title": "Media & News",
+  "titleId": "Media & Berita",
+  "vocab": [
+    {
+      "word": "headline",
+      "meaning": "judul berita",
+      "example": "The headline was misleading."
+    },
+    {
+      "word": "reliable",
+      "meaning": "dapat dipercaya",
+      "example": "Is this source reliable?"
+    },
+    {
+      "word": "bias",
+      "meaning": "keberpihakan / bias",
+      "example": "The article shows a clear political bias."
+    },
+    {
+      "word": "misinformation",
+      "meaning": "informasi keliru",
+      "example": "Misinformation spreads quickly online."
+    },
+    {
+      "word": "coverage",
+      "meaning": "liputan",
+      "example": "The election received wide media coverage."
+    },
+    {
+      "word": "influence",
+      "meaning": "memengaruhi / pengaruh",
+      "example": "Advertising influences what we buy."
+    },
+    {
+      "word": "journalist",
+      "meaning": "wartawan",
+      "example": "The journalist interviewed the minister."
+    },
+    {
+      "word": "verify",
+      "meaning": "memverifikasi",
+      "example": "Always verify the facts before sharing."
+    }
+  ],
+  "grammar": {
+    "topic": "relative-clauses",
+    "title": "Relative clauses: defining & non-defining",
+    "explanation": "Relative clause menjelaskan kata benda.\n• who → orang, which → benda, that → orang/benda (hanya defining), whose → milik, where → tempat, when → waktu.\n\nDefining (penting untuk makna, tanpa koma):\n• The journalist who wrote the article won an award.\n• Who/which/that boleh dihilangkan jika menjadi objek: The book (that) I read was great.\n\nNon-defining (informasi tambahan, PAKAI koma, tidak boleh that):\n• The BBC, which was founded in 1922, is based in London.\n• My brother, who is a journalist, lives in Jakarta.",
+    "examples": [
+      "The journalist who wrote the article won an award.",
+      "This is the website where I read the news.",
+      "The BBC, which was founded in 1922, is based in London.",
+      "The reporter whose story went viral was interviewed on TV."
+    ]
+  },
+  "questions": [
+    {
+      "id": "b2-u03-q01",
+      "level": "B2",
+      "module": "vocab",
+      "topic": "b2-vocab-media",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Apa arti \"reliable\"?",
+      "options": [
+        "mahal",
+        "dapat dipercaya",
+        "populer",
+        "baru"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "b2-u03-q02",
+      "level": "B2",
+      "module": "vocab",
+      "topic": "b2-vocab-media",
+      "exam": null,
+      "skill": null,
+      "type": "match",
+      "prompt": "Pasangkan kata bahasa Inggris dengan artinya",
+      "pairs": [
+        [
+          "headline",
+          "judul berita"
+        ],
+        [
+          "bias",
+          "keberpihakan"
+        ],
+        [
+          "coverage",
+          "liputan"
+        ],
+        [
+          "journalist",
+          "wartawan"
+        ]
+      ]
+    },
+    {
+      "id": "b2-u03-q03",
+      "level": "B2",
+      "module": "vocab",
+      "topic": "b2-vocab-media",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"Misinformation\" artinya…",
+      "options": [
+        "informasi keliru",
+        "informasi rahasia",
+        "informasi lengkap"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "b2-u03-q04",
+      "level": "B2",
+      "module": "vocab",
+      "topic": "b2-vocab-media",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih yang kamu dengar",
+      "audio": "Always verify the facts before sharing.",
+      "answer": 0,
+      "options": [
+        "Always verify the facts before sharing.",
+        "Always verify the facts after sharing.",
+        "Always check the facts before posting."
+      ]
+    },
+    {
+      "id": "b2-u03-q05",
+      "level": "B2",
+      "module": "vocab",
+      "topic": "b2-vocab-media",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Iklan memengaruhi apa yang kita beli.",
+      "answer": [
+        "Advertising influences what we buy",
+        "Advertisements influence what we buy",
+        "Ads influence what we buy"
+      ]
+    },
+    {
+      "id": "b2-u03-q06",
+      "level": "B2",
+      "module": "vocab",
+      "topic": "b2-vocab-media",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Sinonim terdekat \"verify\" adalah…",
+      "options": [
+        "confirm",
+        "ignore",
+        "publish"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "b2-u03-q07",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "relative-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "The journalist ___ wrote the article won an award.",
+      "options": [
+        "which",
+        "who",
+        "whose"
+      ],
+      "answer": 1,
+      "explanation": "Orang → who."
+    },
+    {
+      "id": "b2-u03-q08",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "relative-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "This is the website ___ I read the news.",
+      "options": [
+        "which",
+        "where",
+        "who"
+      ],
+      "answer": 1,
+      "explanation": "Tempat → where."
+    },
+    {
+      "id": "b2-u03-q09",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "relative-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "The BBC, ___ was founded in 1922, is based in London.",
+      "options": [
+        "that",
+        "which",
+        "who"
+      ],
+      "answer": 1,
+      "explanation": "Non-defining (pakai koma) → which, bukan that."
+    },
+    {
+      "id": "b2-u03-q10",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "relative-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "The reporter ___ story went viral was interviewed on TV. (milik)",
+      "answer": [
+        "whose"
+      ],
+      "explanation": "Kepemilikan → whose."
+    },
+    {
+      "id": "b2-u03-q11",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "relative-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "The article ___ I shared was fake.",
+      "options": [
+        "who",
+        "(that)",
+        "where"
+      ],
+      "answer": 1,
+      "explanation": "Objek relative clause → that atau boleh dihilangkan."
+    },
+    {
+      "id": "b2-u03-q12",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "relative-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Saya tidak percaya berita yang tidak punya sumber.\"",
+      "words": [
+        "I",
+        "don't",
+        "trust",
+        "news",
+        "which",
+        "has",
+        "no",
+        "source",
+        "who"
+      ],
+      "answer": "I don't trust news which has no source."
+    },
+    {
+      "id": "b2-u03-q13",
+      "level": "B2",
+      "module": "practice",
+      "topic": "relative-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Judul beritanya menyesatkan.",
+      "answer": [
+        "The headline was misleading",
+        "The headline is misleading"
+      ]
+    },
+    {
+      "id": "b2-u03-q14",
+      "level": "B2",
+      "module": "practice",
+      "topic": "relative-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Informasi keliru menyebar cepat secara daring.\"",
+      "words": [
+        "misinformation",
+        "spreads",
+        "quickly",
+        "online",
+        "spread"
+      ],
+      "answer": "Misinformation spreads quickly online."
+    },
+    {
+      "id": "b2-u03-q15",
+      "level": "B2",
+      "module": "practice",
+      "topic": "relative-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Ketik apa yang kamu dengar",
+      "audio": "My brother, who is a journalist, lives in Jakarta.",
+      "answer": [
+        "My brother, who is a journalist, lives in Jakarta",
+        "My brother who is a journalist lives in Jakarta"
+      ]
+    },
+    {
+      "id": "b2-u03-q16",
+      "level": "B2",
+      "module": "practice",
+      "topic": "relative-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "The article which I read yesterday was very biased.",
+      "target": "The article which I read yesterday was very biased."
+    },
+    {
+      "id": "b2-u03-q17",
+      "level": "B2",
+      "module": "practice",
+      "topic": "relative-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih kalimat yang benar.",
+      "options": [
+        "Jakarta, that is the capital, is very busy.",
+        "Jakarta, which is the capital, is very busy.",
+        "Jakarta which is the capital, is very busy."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "b2-u03-q18",
+      "level": "B2",
+      "module": "practice",
+      "topic": "relative-clauses",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Apakah sumber ini dapat dipercaya?",
+      "answer": [
+        "Is this source reliable",
+        "Is this a reliable source"
+      ]
+    }
+  ]
+}

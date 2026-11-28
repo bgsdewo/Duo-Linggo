@@ -1,4 +1,4 @@
-import { LEVELS, placementSchema, unitSchema, type Level, type Question, type Unit } from '../content/schema';
+import { examSetSchema, LEVELS, placementSchema, unitSchema, type ExamSet, type Level, type Question, type Unit } from '../content/schema';
 
 const unitFiles = import.meta.glob('../content/{a1,a2,b1,b2,c1,c2}/*.json', { eager: true, import: 'default' });
 const placementFile = import.meta.glob('../content/placement/placement.json', { eager: true, import: 'default' });
@@ -6,6 +6,15 @@ const placementFile = import.meta.glob('../content/placement/placement.json', { 
 export const units: Unit[] = Object.values(unitFiles)
   .map((raw) => unitSchema.parse(raw))
   .sort((a, b) => LEVELS.indexOf(a.level) - LEVELS.indexOf(b.level) || a.order - b.order);
+
+const examFiles = import.meta.glob('../content/exam/*/*.json', { eager: true, import: 'default' });
+export const examSets: ExamSet[] = Object.values(examFiles)
+  .map((raw) => examSetSchema.parse(raw))
+  .sort((a, b) => a.exam.localeCompare(b.exam) || a.skill.localeCompare(b.skill) || a.order - b.order);
+
+export function getExamSet(id: string): ExamSet | undefined {
+  return examSets.find((s) => s.id === id);
+}
 
 export const placement = placementSchema.parse(Object.values(placementFile)[0]);
 

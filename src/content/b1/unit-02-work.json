@@ -1,0 +1,365 @@
+{
+  "id": "b1-u02",
+  "level": "B1",
+  "order": 2,
+  "title": "Work & Careers",
+  "titleId": "Pekerjaan & Karier",
+  "vocab": [
+    {
+      "word": "colleague",
+      "meaning": "rekan kerja",
+      "example": "My colleagues are very helpful."
+    },
+    {
+      "word": "salary",
+      "meaning": "gaji",
+      "example": "She earns a good salary."
+    },
+    {
+      "word": "interview",
+      "meaning": "wawancara",
+      "example": "I have a job interview tomorrow."
+    },
+    {
+      "word": "experience",
+      "meaning": "pengalaman",
+      "example": "Do you have any work experience?"
+    },
+    {
+      "word": "responsible for",
+      "meaning": "bertanggung jawab atas",
+      "example": "He is responsible for marketing."
+    },
+    {
+      "word": "promotion",
+      "meaning": "kenaikan jabatan",
+      "example": "She got a promotion last year."
+    },
+    {
+      "word": "apply for",
+      "meaning": "melamar",
+      "example": "I applied for a job at a bank."
+    },
+    {
+      "word": "resign",
+      "meaning": "mengundurkan diri",
+      "example": "He resigned because of stress."
+    }
+  ],
+  "grammar": {
+    "topic": "past-continuous",
+    "title": "Past continuous vs past simple",
+    "explanation": "Past continuous (was/were + V-ing) = kegiatan yang sedang berlangsung pada waktu tertentu di masa lalu.\n• At 9 p.m. yesterday I was working.\n\nGabungan dengan past simple:\n• Kegiatan panjang (past continuous) disela kejadian singkat (past simple):\n  I was having lunch when my boss called.\n• while + past continuous: While she was presenting, the projector broke.\n\nKata kerja keadaan (know, like, want, believe) biasanya tidak memakai -ing.",
+    "examples": [
+      "I was working when the manager called me.",
+      "While we were waiting for the interview, we chatted.",
+      "She was living in Surabaya when she got the job.",
+      "What were you doing at 8 o'clock?"
+    ]
+  },
+  "questions": [
+    {
+      "id": "b1-u02-q01",
+      "level": "B1",
+      "module": "vocab",
+      "topic": "b1-vocab-work",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Apa arti \"colleague\"?",
+      "options": [
+        "atasan",
+        "rekan kerja",
+        "pelanggan",
+        "karyawan baru"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "b1-u02-q02",
+      "level": "B1",
+      "module": "vocab",
+      "topic": "b1-vocab-work",
+      "exam": null,
+      "skill": null,
+      "type": "match",
+      "prompt": "Pasangkan kata bahasa Inggris dengan artinya",
+      "pairs": [
+        [
+          "salary",
+          "gaji"
+        ],
+        [
+          "interview",
+          "wawancara"
+        ],
+        [
+          "promotion",
+          "kenaikan jabatan"
+        ],
+        [
+          "resign",
+          "mengundurkan diri"
+        ]
+      ]
+    },
+    {
+      "id": "b1-u02-q03",
+      "level": "B1",
+      "module": "vocab",
+      "topic": "b1-vocab-work",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"He is responsible for marketing\" artinya…",
+      "options": [
+        "Dia menyukai pemasaran.",
+        "Dia bertanggung jawab atas pemasaran.",
+        "Dia belajar pemasaran."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "b1-u02-q04",
+      "level": "B1",
+      "module": "vocab",
+      "topic": "b1-vocab-work",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih yang kamu dengar",
+      "audio": "Do you have any work experience?",
+      "answer": 2,
+      "options": [
+        "Do you have any work experiences now?",
+        "Did you have any work experience?",
+        "Do you have any work experience?"
+      ]
+    },
+    {
+      "id": "b1-u02-q05",
+      "level": "B1",
+      "module": "vocab",
+      "topic": "b1-vocab-work",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Saya melamar pekerjaan di sebuah bank.",
+      "answer": [
+        "I applied for a job at a bank",
+        "I applied for a job in a bank",
+        "I have applied for a job at a bank"
+      ]
+    },
+    {
+      "id": "b1-u02-q06",
+      "level": "B1",
+      "module": "vocab",
+      "topic": "b1-vocab-work",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Bahasa Inggris dari \"gaji\" adalah…",
+      "options": [
+        "salary",
+        "reward",
+        "price"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "b1-u02-q07",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "past-continuous",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "I ___ lunch when my boss called.",
+      "options": [
+        "had",
+        "was having",
+        "am having"
+      ],
+      "answer": 1,
+      "explanation": "Kegiatan panjang yang disela → past continuous."
+    },
+    {
+      "id": "b1-u02-q08",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "past-continuous",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "While she ___, the projector broke.",
+      "options": [
+        "presented",
+        "was presenting",
+        "presents"
+      ],
+      "answer": 1,
+      "explanation": "While + past continuous."
+    },
+    {
+      "id": "b1-u02-q09",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "past-continuous",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "They ___ (wait) for the interview when the fire alarm rang.",
+      "answer": [
+        "were waiting"
+      ],
+      "explanation": "They + were + V-ing."
+    },
+    {
+      "id": "b1-u02-q10",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "past-continuous",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "What ___ you doing at 8 o'clock last night?",
+      "options": [
+        "was",
+        "were",
+        "did"
+      ],
+      "answer": 1,
+      "explanation": "You → were."
+    },
+    {
+      "id": "b1-u02-q11",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "past-continuous",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "He ___ the answer, so he helped me.",
+      "options": [
+        "knew",
+        "was knowing",
+        "was know"
+      ],
+      "answer": 0,
+      "explanation": "Know adalah kata kerja keadaan → tidak pakai -ing."
+    },
+    {
+      "id": "b1-u02-q12",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "past-continuous",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Saya sedang bekerja ketika manajer menelepon.\"",
+      "words": [
+        "I",
+        "was",
+        "working",
+        "when",
+        "the",
+        "manager",
+        "called",
+        "calling"
+      ],
+      "answer": "I was working when the manager called."
+    },
+    {
+      "id": "b1-u02-q13",
+      "level": "B1",
+      "module": "practice",
+      "topic": "past-continuous",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Dia (perempuan) mendapat kenaikan jabatan tahun lalu.",
+      "answer": [
+        "She got a promotion last year",
+        "She was promoted last year"
+      ]
+    },
+    {
+      "id": "b1-u02-q14",
+      "level": "B1",
+      "module": "practice",
+      "topic": "past-continuous",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Dia (laki-laki) mengundurkan diri karena stres.\"",
+      "words": [
+        "he",
+        "resigned",
+        "because",
+        "of",
+        "stress",
+        "resign"
+      ],
+      "answer": "He resigned because of stress."
+    },
+    {
+      "id": "b1-u02-q15",
+      "level": "B1",
+      "module": "practice",
+      "topic": "past-continuous",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Ketik apa yang kamu dengar",
+      "audio": "While we were waiting, we chatted about our plans.",
+      "answer": [
+        "While we were waiting, we chatted about our plans",
+        "While we were waiting we chatted about our plans"
+      ]
+    },
+    {
+      "id": "b1-u02-q16",
+      "level": "B1",
+      "module": "practice",
+      "topic": "past-continuous",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "I was working in a bank when I decided to study abroad.",
+      "target": "I was working in a bank when I decided to study abroad."
+    },
+    {
+      "id": "b1-u02-q17",
+      "level": "B1",
+      "module": "practice",
+      "topic": "past-continuous",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih kalimat yang benar.",
+      "options": [
+        "When the phone rang, I was taking a shower.",
+        "When the phone was ringing, I took a shower.",
+        "When the phone rang, I take a shower."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "b1-u02-q18",
+      "level": "B1",
+      "module": "practice",
+      "topic": "past-continuous",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Apa yang sedang kamu lakukan ketika dia datang?",
+      "answer": [
+        "What were you doing when she arrived",
+        "What were you doing when he arrived",
+        "What were you doing when she came",
+        "What were you doing when he came"
+      ]
+    }
+  ]
+}

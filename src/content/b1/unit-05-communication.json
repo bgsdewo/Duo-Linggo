@@ -1,0 +1,361 @@
+{
+  "id": "b1-u05",
+  "level": "B1",
+  "order": 5,
+  "title": "Communication",
+  "titleId": "Komunikasi",
+  "vocab": [
+    {
+      "word": "mention",
+      "meaning": "menyebutkan",
+      "example": "She mentioned that she was tired."
+    },
+    {
+      "word": "explain",
+      "meaning": "menjelaskan",
+      "example": "Can you explain the rule again?"
+    },
+    {
+      "word": "argue",
+      "meaning": "berdebat / berargumen",
+      "example": "They often argue about money."
+    },
+    {
+      "word": "agree",
+      "meaning": "setuju",
+      "example": "I agree with you."
+    },
+    {
+      "word": "complain",
+      "meaning": "mengeluh",
+      "example": "He complained about the noise."
+    },
+    {
+      "word": "advice",
+      "meaning": "nasihat",
+      "example": "Thanks for your advice."
+    },
+    {
+      "word": "misunderstanding",
+      "meaning": "kesalahpahaman",
+      "example": "It was just a misunderstanding."
+    },
+    {
+      "word": "apologise",
+      "meaning": "meminta maaf",
+      "example": "She apologised for being late."
+    }
+  ],
+  "grammar": {
+    "topic": "reported-speech",
+    "title": "Reported speech (kalimat tidak langsung)",
+    "explanation": "Reported speech dipakai untuk menyampaikan ucapan orang lain. Biasanya tense \"mundur\" satu langkah:\n• present simple → past simple: \"I am tired.\" → She said (that) she was tired.\n• present continuous → past continuous\n• will → would: \"I will call you.\" → He said he would call me.\n• past simple / present perfect → past perfect\n\nKata ganti & keterangan ikut berubah: I → he/she, today → that day, tomorrow → the next day.\n\nsay vs tell: said (that)…, told + orang: She told me (that)…\nPertanyaan: He asked if/whether I was ready. / She asked where I lived.",
+    "examples": [
+      "She said that she was tired.",
+      "He told me he would call later.",
+      "They said they had finished the project.",
+      "She asked me where I lived."
+    ]
+  },
+  "questions": [
+    {
+      "id": "b1-u05-q01",
+      "level": "B1",
+      "module": "vocab",
+      "topic": "b1-vocab-communication",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Apa arti \"complain\"?",
+      "options": [
+        "memuji",
+        "mengeluh",
+        "menjelaskan",
+        "setuju"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "b1-u05-q02",
+      "level": "B1",
+      "module": "vocab",
+      "topic": "b1-vocab-communication",
+      "exam": null,
+      "skill": null,
+      "type": "match",
+      "prompt": "Pasangkan kata bahasa Inggris dengan artinya",
+      "pairs": [
+        [
+          "explain",
+          "menjelaskan"
+        ],
+        [
+          "agree",
+          "setuju"
+        ],
+        [
+          "advice",
+          "nasihat"
+        ],
+        [
+          "apologise",
+          "meminta maaf"
+        ]
+      ]
+    },
+    {
+      "id": "b1-u05-q03",
+      "level": "B1",
+      "module": "vocab",
+      "topic": "b1-vocab-communication",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"It was just a misunderstanding\" artinya…",
+      "options": [
+        "Itu hanya kesalahpahaman.",
+        "Itu hanya lelucon.",
+        "Itu hanya kebetulan."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "b1-u05-q04",
+      "level": "B1",
+      "module": "vocab",
+      "topic": "b1-vocab-communication",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih yang kamu dengar",
+      "audio": "She apologised for being late.",
+      "answer": 2,
+      "options": [
+        "She apologised for being lazy.",
+        "She apologises for being late.",
+        "She apologised for being late."
+      ]
+    },
+    {
+      "id": "b1-u05-q05",
+      "level": "B1",
+      "module": "vocab",
+      "topic": "b1-vocab-communication",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Saya setuju denganmu.",
+      "answer": [
+        "I agree with you"
+      ]
+    },
+    {
+      "id": "b1-u05-q06",
+      "level": "B1",
+      "module": "vocab",
+      "topic": "b1-vocab-communication",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih kata yang tepat: Thanks for your ___.",
+      "options": [
+        "advise",
+        "advice",
+        "advices"
+      ],
+      "answer": 1,
+      "explanation": "Advice (kata benda, tak terhitung); advise = kata kerja."
+    },
+    {
+      "id": "b1-u05-q07",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "reported-speech",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"I am tired.\" → She said she ___ tired.",
+      "options": [
+        "is",
+        "was",
+        "will be"
+      ],
+      "answer": 1,
+      "explanation": "Present → past."
+    },
+    {
+      "id": "b1-u05-q08",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "reported-speech",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"I will call you.\" → He said he ___ call me.",
+      "options": [
+        "will",
+        "would",
+        "is going"
+      ],
+      "answer": 1,
+      "explanation": "Will → would."
+    },
+    {
+      "id": "b1-u05-q09",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "reported-speech",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "She ___ me that the meeting was cancelled.",
+      "options": [
+        "said",
+        "told",
+        "says to"
+      ],
+      "answer": 1,
+      "explanation": "Tell + orang; say tanpa orang."
+    },
+    {
+      "id": "b1-u05-q10",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "reported-speech",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "\"We have finished.\" → They said they ___ finished. (dua kata: had …)",
+      "answer": [
+        "had"
+      ],
+      "explanation": "Present perfect → past perfect (had + V3)."
+    },
+    {
+      "id": "b1-u05-q11",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "reported-speech",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"Where do you live?\" → She asked me where I ___.",
+      "options": [
+        "live",
+        "lived",
+        "did live"
+      ],
+      "answer": 1,
+      "explanation": "Pertanyaan tidak langsung: urutan subjek + kata kerja, tense mundur."
+    },
+    {
+      "id": "b1-u05-q12",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "reported-speech",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Dia (laki-laki) bertanya apakah saya siap.\"",
+      "words": [
+        "he",
+        "asked",
+        "if",
+        "I",
+        "was",
+        "ready",
+        "am"
+      ],
+      "answer": "He asked if I was ready."
+    },
+    {
+      "id": "b1-u05-q13",
+      "level": "B1",
+      "module": "practice",
+      "topic": "reported-speech",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Dia (perempuan) berkata bahwa dia lelah.",
+      "answer": [
+        "She said that she was tired",
+        "She said she was tired"
+      ]
+    },
+    {
+      "id": "b1-u05-q14",
+      "level": "B1",
+      "module": "practice",
+      "topic": "reported-speech",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Bisakah kamu menjelaskan aturannya lagi?\"",
+      "words": [
+        "can",
+        "you",
+        "explain",
+        "the",
+        "rule",
+        "again",
+        "explains"
+      ],
+      "answer": "Can you explain the rule again?"
+    },
+    {
+      "id": "b1-u05-q15",
+      "level": "B1",
+      "module": "practice",
+      "topic": "reported-speech",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Ketik apa yang kamu dengar",
+      "audio": "He told me he would call later.",
+      "answer": [
+        "He told me he would call later",
+        "He told me that he would call later"
+      ]
+    },
+    {
+      "id": "b1-u05-q16",
+      "level": "B1",
+      "module": "practice",
+      "topic": "reported-speech",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "She said that she would help me with my essay.",
+      "target": "She said that she would help me with my essay."
+    },
+    {
+      "id": "b1-u05-q17",
+      "level": "B1",
+      "module": "practice",
+      "topic": "reported-speech",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih kalimat yang benar.",
+      "options": [
+        "He said me that he was busy.",
+        "He told me that he was busy.",
+        "He told that he was busy."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "b1-u05-q18",
+      "level": "B1",
+      "module": "practice",
+      "topic": "reported-speech",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Dia (laki-laki) mengeluh tentang kebisingan.",
+      "answer": [
+        "He complained about the noise"
+      ]
+    }
+  ]
+}

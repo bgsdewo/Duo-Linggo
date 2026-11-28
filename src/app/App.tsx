@@ -2,6 +2,7 @@ import { HashRouter, Outlet, Route, Routes } from 'react-router-dom';
 import { BottomNav } from '../components/BottomNav';
 import { LevelExamPage } from '../features/exam/LevelExamPage';
 import { ExamPrepPage } from '../features/exam/ExamPrepPage';
+import { ExamSetPage } from '../features/exam/ExamSetPage';
 import { GrammarPage } from '../features/grammar/GrammarPage';
 import { PracticePage } from '../features/grammar/PracticePage';
 import { HomePage } from '../features/home/HomePage';
@@ -47,6 +48,7 @@ export function App() {
         <Route path="/flashcards" element={<FlashcardPage />} />
         <Route path="/placement" element={<PlacementPage />} />
         <Route path="/exam/:level" element={<LevelExamPage />} />
+        <Route path="/exam-prep/:setId" element={<ExamSetPage />} />
         <Route path="*" element={<HomePage />} />
       </Routes>
     </HashRouter>

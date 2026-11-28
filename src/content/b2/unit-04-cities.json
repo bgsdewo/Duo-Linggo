@@ -1,0 +1,364 @@
+{
+  "id": "b2-u04",
+  "level": "B2",
+  "order": 4,
+  "title": "Cities & Urbanisation",
+  "titleId": "Kota & Urbanisasi",
+  "vocab": [
+    {
+      "word": "urban",
+      "meaning": "perkotaan",
+      "example": "Urban areas are growing rapidly."
+    },
+    {
+      "word": "rural",
+      "meaning": "pedesaan",
+      "example": "Many young people leave rural areas."
+    },
+    {
+      "word": "infrastructure",
+      "meaning": "infrastruktur",
+      "example": "The city needs better infrastructure."
+    },
+    {
+      "word": "congestion",
+      "meaning": "kemacetan",
+      "example": "Traffic congestion wastes time and fuel."
+    },
+    {
+      "word": "commute",
+      "meaning": "perjalanan pulang-pergi kerja",
+      "example": "My daily commute takes an hour."
+    },
+    {
+      "word": "affordable",
+      "meaning": "terjangkau",
+      "example": "Affordable housing is hard to find."
+    },
+    {
+      "word": "overcrowded",
+      "meaning": "terlalu padat",
+      "example": "Public transport is overcrowded."
+    },
+    {
+      "word": "migrate",
+      "meaning": "berpindah (bermigrasi)",
+      "example": "People migrate to cities for work."
+    }
+  ],
+  "grammar": {
+    "topic": "modals-deduction",
+    "title": "Modals of deduction: must / might / can't (have)",
+    "explanation": "Dipakai untuk menebak berdasarkan bukti.\n\nMasa kini:\n• must → hampir pasti benar: The roads are wet. It must be raining.\n• might / may / could → mungkin: He might be stuck in traffic.\n• can't → hampir pasti tidak benar: She can't be at home; her car is gone.\n\nMasa lalu: modal + have + V3\n• must have + V3: The streets are flooded. It must have rained a lot.\n• might have + V3: He might have missed the bus.\n• can't have + V3: She can't have walked; it's 20 km.",
+    "examples": [
+      "The streets are empty. Everyone must be at the festival.",
+      "He's late. He might be stuck in traffic.",
+      "She can't have walked here; it's too far.",
+      "The road is wet. It must have rained last night."
+    ]
+  },
+  "questions": [
+    {
+      "id": "b2-u04-q01",
+      "level": "B2",
+      "module": "vocab",
+      "topic": "b2-vocab-cities",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Apa arti \"rural\"?",
+      "options": [
+        "perkotaan",
+        "pedesaan",
+        "pesisir",
+        "industri"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "b2-u04-q02",
+      "level": "B2",
+      "module": "vocab",
+      "topic": "b2-vocab-cities",
+      "exam": null,
+      "skill": null,
+      "type": "match",
+      "prompt": "Pasangkan kata bahasa Inggris dengan artinya",
+      "pairs": [
+        [
+          "urban",
+          "perkotaan"
+        ],
+        [
+          "congestion",
+          "kemacetan"
+        ],
+        [
+          "affordable",
+          "terjangkau"
+        ],
+        [
+          "migrate",
+          "bermigrasi"
+        ]
+      ]
+    },
+    {
+      "id": "b2-u04-q03",
+      "level": "B2",
+      "module": "vocab",
+      "topic": "b2-vocab-cities",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"My daily commute takes an hour\" artinya…",
+      "options": [
+        "Perjalanan pulang-pergi kerjaku makan waktu sejam.",
+        "Kerjaku selesai dalam sejam.",
+        "Aku istirahat sejam setiap hari."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "b2-u04-q04",
+      "level": "B2",
+      "module": "vocab",
+      "topic": "b2-vocab-cities",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih yang kamu dengar",
+      "audio": "Public transport is overcrowded.",
+      "answer": 2,
+      "options": [
+        "Public transport is overpriced.",
+        "Public transport was overcrowded.",
+        "Public transport is overcrowded."
+      ]
+    },
+    {
+      "id": "b2-u04-q05",
+      "level": "B2",
+      "module": "vocab",
+      "topic": "b2-vocab-cities",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Kota ini membutuhkan infrastruktur yang lebih baik.",
+      "answer": [
+        "This city needs better infrastructure",
+        "The city needs better infrastructure"
+      ]
+    },
+    {
+      "id": "b2-u04-q06",
+      "level": "B2",
+      "module": "vocab",
+      "topic": "b2-vocab-cities",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Lawan kata \"urban\" adalah…",
+      "options": [
+        "rural",
+        "modern",
+        "crowded"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "b2-u04-q07",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "modals-deduction",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "The streets are empty. Everyone ___ be at the festival.",
+      "options": [
+        "must",
+        "can't",
+        "should"
+      ],
+      "answer": 0,
+      "explanation": "Hampir pasti benar → must."
+    },
+    {
+      "id": "b2-u04-q08",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "modals-deduction",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "She ___ be at home — her car isn't there.",
+      "options": [
+        "must",
+        "can't",
+        "might have"
+      ],
+      "answer": 1,
+      "explanation": "Hampir pasti tidak → can't."
+    },
+    {
+      "id": "b2-u04-q09",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "modals-deduction",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "He's late. He ___ be stuck in traffic.",
+      "options": [
+        "might",
+        "must have",
+        "can't"
+      ],
+      "answer": 0,
+      "explanation": "Kemungkinan → might."
+    },
+    {
+      "id": "b2-u04-q10",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "modals-deduction",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "The road is wet. It must ___ rained last night.",
+      "answer": [
+        "have"
+      ],
+      "explanation": "Masa lalu: must have + V3."
+    },
+    {
+      "id": "b2-u04-q11",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "modals-deduction",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "She ___ walked here; it's 20 kilometres!",
+      "options": [
+        "must have",
+        "can't have",
+        "might"
+      ],
+      "answer": 1,
+      "explanation": "Mustahil di masa lalu → can't have + V3."
+    },
+    {
+      "id": "b2-u04-q12",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "modals-deduction",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Dia mungkin ketinggalan bus.\"",
+      "words": [
+        "he",
+        "might",
+        "have",
+        "missed",
+        "the",
+        "bus",
+        "miss"
+      ],
+      "answer": "He might have missed the bus."
+    },
+    {
+      "id": "b2-u04-q13",
+      "level": "B2",
+      "module": "practice",
+      "topic": "modals-deduction",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Perumahan yang terjangkau sulit ditemukan.",
+      "answer": [
+        "Affordable housing is hard to find",
+        "Affordable housing is difficult to find",
+        "It is hard to find affordable housing"
+      ]
+    },
+    {
+      "id": "b2-u04-q14",
+      "level": "B2",
+      "module": "practice",
+      "topic": "modals-deduction",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Banyak orang muda meninggalkan daerah pedesaan.\"",
+      "words": [
+        "many",
+        "young",
+        "people",
+        "leave",
+        "rural",
+        "areas",
+        "urban"
+      ],
+      "answer": "Many young people leave rural areas."
+    },
+    {
+      "id": "b2-u04-q15",
+      "level": "B2",
+      "module": "practice",
+      "topic": "modals-deduction",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Ketik apa yang kamu dengar",
+      "audio": "Traffic congestion wastes time and fuel.",
+      "answer": [
+        "Traffic congestion wastes time and fuel"
+      ]
+    },
+    {
+      "id": "b2-u04-q16",
+      "level": "B2",
+      "module": "practice",
+      "topic": "modals-deduction",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "The roads are wet, so it must have rained last night.",
+      "target": "The roads are wet, so it must have rained last night."
+    },
+    {
+      "id": "b2-u04-q17",
+      "level": "B2",
+      "module": "practice",
+      "topic": "modals-deduction",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih kalimat yang benar.",
+      "options": [
+        "He must has forgotten.",
+        "He must have forgotten.",
+        "He must forgotten."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "b2-u04-q18",
+      "level": "B2",
+      "module": "practice",
+      "topic": "modals-deduction",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Orang-orang pindah ke kota untuk bekerja.",
+      "answer": [
+        "People migrate to cities for work",
+        "People move to cities for work",
+        "People move to the city for work",
+        "People migrate to the city for work"
+      ]
+    }
+  ]
+}

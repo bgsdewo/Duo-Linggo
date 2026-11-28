@@ -23,6 +23,8 @@ export interface ProgressData {
   placementDone: boolean;
   startLevel: Level;
   srs: Record<string, SrsItem>;
+  /** IELTS/TOEFL practice sets: best score (0..1) and attempts per set id */
+  examPrep: Record<string, { best: number; attempts: number }>;
 }
 
 interface ProgressActions {
@@ -31,6 +33,7 @@ interface ProgressActions {
   recordAnswer: (itemId: string, correct: boolean) => void;
   setPlacement: (level: Level) => void;
   recordExam: (level: Level, score: number) => void;
+  recordExamPrep: (setId: string, score: number) => void;
   setDailyGoal: (n: number) => void;
   setAccent: (a: Accent) => void;
   importData: (d: ProgressData) => void;
@@ -48,6 +51,7 @@ const initial: ProgressData = {
   placementDone: false,
   startLevel: 'A1',
   srs: {},
+  examPrep: {},
 };
 
 export const useProgress = create<ProgressData & ProgressActions & { hydrated: boolean }>()(
@@ -84,6 +88,10 @@ export const useProgress = create<ProgressData & ProgressActions & { hydrated: b
       setPlacement: (level) => setState({ placementDone: true, startLevel: level }),
       recordExam: (level, score) =>
         setState({ examScores: { ...get().examScores, [level]: Math.max(get().examScores[level] ?? 0, score) } }),
+      recordExamPrep: (setId, score) => {
+        const prev = get().examPrep[setId];
+        setState({ examPrep: { ...get().examPrep, [setId]: { best: Math.max(prev?.best ?? 0, score), attempts: (prev?.attempts ?? 0) + 1 } } });
+      },
       setDailyGoal: (n) => {
         const s = get();
         const today = dayKey();

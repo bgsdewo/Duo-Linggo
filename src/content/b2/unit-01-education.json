@@ -1,0 +1,371 @@
+{
+  "id": "b2-u01",
+  "level": "B2",
+  "order": 1,
+  "title": "Education Systems",
+  "titleId": "Sistem Pendidikan",
+  "vocab": [
+    {
+      "word": "curriculum",
+      "meaning": "kurikulum",
+      "example": "The curriculum focuses on critical thinking."
+    },
+    {
+      "word": "assessment",
+      "meaning": "penilaian",
+      "example": "Assessment is based on essays and exams."
+    },
+    {
+      "word": "compulsory",
+      "meaning": "wajib",
+      "example": "Maths is compulsory until the age of 16."
+    },
+    {
+      "word": "tertiary education",
+      "meaning": "pendidikan tinggi",
+      "example": "Tertiary education is free in some countries."
+    },
+    {
+      "word": "rote learning",
+      "meaning": "belajar hafalan",
+      "example": "Rote learning does not encourage creativity."
+    },
+    {
+      "word": "dropout rate",
+      "meaning": "tingkat putus sekolah",
+      "example": "The dropout rate has fallen."
+    },
+    {
+      "word": "acquire",
+      "meaning": "memperoleh (ilmu/kemampuan)",
+      "example": "Children acquire languages quickly."
+    },
+    {
+      "word": "well-rounded",
+      "meaning": "berwawasan luas / seimbang",
+      "example": "Schools should produce well-rounded students."
+    }
+  ],
+  "grammar": {
+    "topic": "second-third-conditional",
+    "title": "Second & third conditional",
+    "explanation": "Second conditional → situasi tidak nyata / kecil kemungkinannya di masa kini atau masa depan.\nPola: If + past simple, would + kata kerja dasar\n• If education were free, more people would go to university.\n• (were dipakai untuk semua subjek dalam gaya formal: If I were you…)\n\nThird conditional → masa lalu yang tidak terjadi (penyesalan / bayangan).\nPola: If + past perfect, would have + V3\n• If I had studied harder, I would have passed the exam.\n\nMixed: If I had taken that course (masa lalu), I would be a nurse now (masa kini).",
+    "examples": [
+      "If I were the minister, I would reduce class sizes.",
+      "If tuition were free, more students would enrol.",
+      "If she had applied earlier, she would have got a place.",
+      "We wouldn't have missed the lecture if the bus had come on time."
+    ]
+  },
+  "questions": [
+    {
+      "id": "b2-u01-q01",
+      "level": "B2",
+      "module": "vocab",
+      "topic": "b2-vocab-education",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Apa arti \"compulsory\"?",
+      "options": [
+        "pilihan",
+        "wajib",
+        "gratis",
+        "sulit"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "b2-u01-q02",
+      "level": "B2",
+      "module": "vocab",
+      "topic": "b2-vocab-education",
+      "exam": null,
+      "skill": null,
+      "type": "match",
+      "prompt": "Pasangkan kata bahasa Inggris dengan artinya",
+      "pairs": [
+        [
+          "curriculum",
+          "kurikulum"
+        ],
+        [
+          "assessment",
+          "penilaian"
+        ],
+        [
+          "rote learning",
+          "belajar hafalan"
+        ],
+        [
+          "acquire",
+          "memperoleh"
+        ]
+      ]
+    },
+    {
+      "id": "b2-u01-q03",
+      "level": "B2",
+      "module": "vocab",
+      "topic": "b2-vocab-education",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"Tertiary education\" mengacu pada…",
+      "options": [
+        "sekolah dasar",
+        "sekolah menengah",
+        "pendidikan tinggi (universitas)"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "b2-u01-q04",
+      "level": "B2",
+      "module": "vocab",
+      "topic": "b2-vocab-education",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih yang kamu dengar",
+      "audio": "The dropout rate has fallen significantly.",
+      "answer": 0,
+      "options": [
+        "The dropout rate has fallen significantly.",
+        "The dropout rate has risen significantly.",
+        "The dropout rate fell slightly."
+      ]
+    },
+    {
+      "id": "b2-u01-q05",
+      "level": "B2",
+      "module": "vocab",
+      "topic": "b2-vocab-education",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Sekolah seharusnya menghasilkan siswa yang berwawasan luas.",
+      "answer": [
+        "Schools should produce well-rounded students",
+        "Schools should create well-rounded students"
+      ]
+    },
+    {
+      "id": "b2-u01-q06",
+      "level": "B2",
+      "module": "vocab",
+      "topic": "b2-vocab-education",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Sinonim terdekat \"acquire\" adalah…",
+      "options": [
+        "lose",
+        "obtain",
+        "require"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "b2-u01-q07",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "second-third-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "If education ___ free, more people would go to university.",
+      "options": [
+        "is",
+        "were",
+        "will be"
+      ],
+      "answer": 1,
+      "explanation": "Second conditional: if + past (were)."
+    },
+    {
+      "id": "b2-u01-q08",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "second-third-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "If I had studied harder, I ___ the exam.",
+      "options": [
+        "would pass",
+        "would have passed",
+        "had passed"
+      ],
+      "answer": 1,
+      "explanation": "Third conditional: would have + V3."
+    },
+    {
+      "id": "b2-u01-q09",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "second-third-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "If I ___ you, I would apply for that scholarship. (to be)",
+      "answer": [
+        "were",
+        "was"
+      ],
+      "explanation": "If I were you = saran (bentuk was juga diterima dalam bahasa lisan)."
+    },
+    {
+      "id": "b2-u01-q10",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "second-third-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "She would have got a place if she ___ earlier.",
+      "options": [
+        "applied",
+        "had applied",
+        "would apply"
+      ],
+      "answer": 1,
+      "explanation": "Third conditional: if + past perfect."
+    },
+    {
+      "id": "b2-u01-q11",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "second-third-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "If I had taken that course, I ___ a nurse now.",
+      "options": [
+        "would be",
+        "would have been",
+        "will be"
+      ],
+      "answer": 0,
+      "explanation": "Mixed conditional: masa lalu → akibat masa kini."
+    },
+    {
+      "id": "b2-u01-q12",
+      "level": "B2",
+      "module": "grammar",
+      "topic": "second-third-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Jika kelasnya lebih kecil, siswa akan belajar lebih baik.\"",
+      "words": [
+        "if",
+        "classes",
+        "were",
+        "smaller",
+        "students",
+        "would",
+        "learn",
+        "better",
+        "will"
+      ],
+      "answer": "If classes were smaller, students would learn better."
+    },
+    {
+      "id": "b2-u01-q13",
+      "level": "B2",
+      "module": "practice",
+      "topic": "second-third-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Jika saya punya lebih banyak waktu, saya akan belajar bahasa Jepang.",
+      "answer": [
+        "If I had more time, I would learn Japanese",
+        "If I had more time, I'd learn Japanese",
+        "If I had more time, I would study Japanese",
+        "If I had more time, I'd study Japanese"
+      ]
+    },
+    {
+      "id": "b2-u01-q14",
+      "level": "B2",
+      "module": "practice",
+      "topic": "second-third-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Belajar hafalan tidak mendorong kreativitas.\"",
+      "words": [
+        "rote",
+        "learning",
+        "does",
+        "not",
+        "encourage",
+        "creativity",
+        "encourages"
+      ],
+      "answer": "Rote learning does not encourage creativity."
+    },
+    {
+      "id": "b2-u01-q15",
+      "level": "B2",
+      "module": "practice",
+      "topic": "second-third-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Ketik apa yang kamu dengar",
+      "audio": "If she had applied earlier, she would have got a place.",
+      "answer": [
+        "If she had applied earlier, she would have got a place",
+        "If she had applied earlier she would have got a place",
+        "If she'd applied earlier, she would have got a place"
+      ]
+    },
+    {
+      "id": "b2-u01-q16",
+      "level": "B2",
+      "module": "practice",
+      "topic": "second-third-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "If I were the minister of education, I would reduce class sizes.",
+      "target": "If I were the minister of education, I would reduce class sizes."
+    },
+    {
+      "id": "b2-u01-q17",
+      "level": "B2",
+      "module": "practice",
+      "topic": "second-third-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih kalimat yang benar.",
+      "options": [
+        "If I would know, I would tell you.",
+        "If I knew, I would tell you.",
+        "If I knew, I will tell you."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "b2-u01-q18",
+      "level": "B2",
+      "module": "practice",
+      "topic": "second-third-conditional",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Matematika wajib sampai usia 16 tahun.",
+      "answer": [
+        "Maths is compulsory until the age of 16",
+        "Math is compulsory until the age of 16",
+        "Mathematics is compulsory until the age of 16",
+        "Maths is compulsory until age 16",
+        "Math is compulsory until age 16"
+      ]
+    }
+  ]
+}

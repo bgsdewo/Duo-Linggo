@@ -1,0 +1,360 @@
+{
+  "id": "b1-u03",
+  "level": "B1",
+  "order": 3,
+  "title": "Technology Today",
+  "titleId": "Teknologi Masa Kini",
+  "vocab": [
+    {
+      "word": "device",
+      "meaning": "perangkat",
+      "example": "Smartphones are useful devices."
+    },
+    {
+      "word": "invent",
+      "meaning": "menemukan (menciptakan)",
+      "example": "The telephone was invented in 1876."
+    },
+    {
+      "word": "download",
+      "meaning": "mengunduh",
+      "example": "You can download the app for free."
+    },
+    {
+      "word": "update",
+      "meaning": "memperbarui / pembaruan",
+      "example": "Please update your software."
+    },
+    {
+      "word": "battery",
+      "meaning": "baterai",
+      "example": "My battery is almost empty."
+    },
+    {
+      "word": "screen",
+      "meaning": "layar",
+      "example": "The screen is cracked."
+    },
+    {
+      "word": "online",
+      "meaning": "daring",
+      "example": "Many courses are now online."
+    },
+    {
+      "word": "security",
+      "meaning": "keamanan",
+      "example": "Online security is very important."
+    }
+  ],
+  "grammar": {
+    "topic": "passive",
+    "title": "Passive voice (present & past)",
+    "explanation": "Kalimat pasif dipakai saat pelaku tidak penting atau tidak diketahui; fokusnya pada benda/hasil.\n\nPola: be + past participle (V3)\n• Present: is/are + V3 → English is spoken in many countries.\n• Past: was/were + V3 → The telephone was invented in 1876.\n\nPelaku bisa disebut dengan by: The app was designed by students.\n\nUbah aktif → pasif:\nPeople use millions of apps. → Millions of apps are used.",
+    "examples": [
+      "The telephone was invented in 1876.",
+      "Millions of messages are sent every minute.",
+      "This app was designed by two students.",
+      "The software is updated every month."
+    ]
+  },
+  "questions": [
+    {
+      "id": "b1-u03-q01",
+      "level": "B1",
+      "module": "vocab",
+      "topic": "b1-vocab-technology",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Apa arti \"device\"?",
+      "options": [
+        "perangkat",
+        "aplikasi",
+        "jaringan",
+        "kabel"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "b1-u03-q02",
+      "level": "B1",
+      "module": "vocab",
+      "topic": "b1-vocab-technology",
+      "exam": null,
+      "skill": null,
+      "type": "match",
+      "prompt": "Pasangkan kata bahasa Inggris dengan artinya",
+      "pairs": [
+        [
+          "battery",
+          "baterai"
+        ],
+        [
+          "screen",
+          "layar"
+        ],
+        [
+          "download",
+          "mengunduh"
+        ],
+        [
+          "security",
+          "keamanan"
+        ]
+      ]
+    },
+    {
+      "id": "b1-u03-q03",
+      "level": "B1",
+      "module": "vocab",
+      "topic": "b1-vocab-technology",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "\"The course is online\" artinya kursusnya…",
+      "options": [
+        "luring",
+        "daring",
+        "gratis"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "b1-u03-q04",
+      "level": "B1",
+      "module": "vocab",
+      "topic": "b1-vocab-technology",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Pilih yang kamu dengar",
+      "audio": "Please update your software.",
+      "answer": 0,
+      "options": [
+        "Please update your software.",
+        "Please upload your software.",
+        "Please update your hardware."
+      ]
+    },
+    {
+      "id": "b1-u03-q05",
+      "level": "B1",
+      "module": "vocab",
+      "topic": "b1-vocab-technology",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Baterai saya hampir habis.",
+      "answer": [
+        "My battery is almost empty",
+        "My battery is almost dead",
+        "My battery is nearly empty",
+        "My battery is almost flat"
+      ]
+    },
+    {
+      "id": "b1-u03-q06",
+      "level": "B1",
+      "module": "vocab",
+      "topic": "b1-vocab-technology",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Bahasa Inggris dari \"menemukan/menciptakan (alat baru)\" adalah…",
+      "options": [
+        "discover",
+        "invent",
+        "find"
+      ],
+      "answer": 1,
+      "explanation": "Invent = menciptakan sesuatu yang baru; discover = menemukan yang sudah ada."
+    },
+    {
+      "id": "b1-u03-q07",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "passive",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "The telephone ___ in 1876.",
+      "options": [
+        "invented",
+        "was invented",
+        "is invented"
+      ],
+      "answer": 1,
+      "explanation": "Kejadian lampau, pasif → was + V3."
+    },
+    {
+      "id": "b1-u03-q08",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "passive",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Millions of emails ___ every day.",
+      "options": [
+        "send",
+        "are sent",
+        "were send"
+      ],
+      "answer": 1,
+      "explanation": "Fakta umum, jamak → are + V3."
+    },
+    {
+      "id": "b1-u03-q09",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "passive",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "English is ___ (speak) in many countries.",
+      "answer": [
+        "spoken"
+      ],
+      "explanation": "speak → spoken (V3)."
+    },
+    {
+      "id": "b1-u03-q10",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "passive",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "This app was designed ___ two students.",
+      "options": [
+        "from",
+        "by",
+        "with"
+      ],
+      "answer": 1,
+      "explanation": "Pelaku pada kalimat pasif → by."
+    },
+    {
+      "id": "b1-u03-q11",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "passive",
+      "exam": null,
+      "skill": null,
+      "type": "fill",
+      "prompt": "The computers ___ (repair) yesterday.",
+      "answer": [
+        "were repaired"
+      ],
+      "explanation": "Jamak, lampau → were + V3."
+    },
+    {
+      "id": "b1-u03-q12",
+      "level": "B1",
+      "module": "grammar",
+      "topic": "passive",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Perangkat lunak itu diperbarui setiap bulan.\"",
+      "words": [
+        "the",
+        "software",
+        "is",
+        "updated",
+        "every",
+        "month",
+        "updates"
+      ],
+      "answer": "The software is updated every month."
+    },
+    {
+      "id": "b1-u03-q13",
+      "level": "B1",
+      "module": "practice",
+      "topic": "passive",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Aplikasi ini bisa diunduh secara gratis.",
+      "answer": [
+        "This app can be downloaded for free",
+        "The app can be downloaded for free",
+        "This application can be downloaded for free"
+      ]
+    },
+    {
+      "id": "b1-u03-q14",
+      "level": "B1",
+      "module": "practice",
+      "topic": "passive",
+      "exam": null,
+      "skill": null,
+      "type": "arrange",
+      "prompt": "Susun: \"Layarnya retak.\"",
+      "words": [
+        "the",
+        "screen",
+        "is",
+        "cracked",
+        "crack"
+      ],
+      "answer": "The screen is cracked."
+    },
+    {
+      "id": "b1-u03-q15",
+      "level": "B1",
+      "module": "practice",
+      "topic": "passive",
+      "exam": null,
+      "skill": null,
+      "type": "listen",
+      "prompt": "Ketik apa yang kamu dengar",
+      "audio": "Smartphones are used by billions of people.",
+      "answer": [
+        "Smartphones are used by billions of people"
+      ]
+    },
+    {
+      "id": "b1-u03-q16",
+      "level": "B1",
+      "module": "practice",
+      "topic": "passive",
+      "exam": null,
+      "skill": null,
+      "type": "speak",
+      "prompt": "The internet was invented in the twentieth century.",
+      "target": "The internet was invented in the twentieth century."
+    },
+    {
+      "id": "b1-u03-q17",
+      "level": "B1",
+      "module": "practice",
+      "topic": "passive",
+      "exam": null,
+      "skill": null,
+      "type": "choice",
+      "prompt": "Pilih kalimat pasif yang benar.",
+      "options": [
+        "The bridge was build in 1990.",
+        "The bridge was built in 1990.",
+        "The bridge built in 1990."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "b1-u03-q18",
+      "level": "B1",
+      "module": "practice",
+      "topic": "passive",
+      "exam": null,
+      "skill": null,
+      "type": "translate",
+      "prompt": "Keamanan daring sangat penting.",
+      "answer": [
+        "Online security is very important",
+        "Online security is really important"
+      ]
+    }
+  ]
+}

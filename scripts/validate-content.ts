@@ -1,7 +1,7 @@
 /* Validate all content JSON against the zod schema + check that ids are unique. */
 import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
-import { placementSchema, unitSchema } from '../src/content/schema';
+import { examSetSchema, placementSchema, unitSchema } from '../src/content/schema';
 
 const root = join(import.meta.dirname, '..', 'src', 'content');
 const files: string[] = [];
@@ -27,7 +27,7 @@ for (const file of files) {
     errors++;
     continue;
   }
-  const schema = rel.startsWith('placement') ? placementSchema : unitSchema;
+  const schema = rel.startsWith('placement') ? placementSchema : rel.startsWith('exam') ? examSetSchema : unitSchema;
   const res = schema.safeParse(raw);
   if (!res.success) {
     for (const issue of res.error.issues) console.error(`✗ ${rel} [${issue.path.join('.')}]: ${issue.message}`);
