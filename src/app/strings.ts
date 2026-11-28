@@ -2,7 +2,7 @@
 const formatBandText = (n: number) => (Number.isInteger(n) ? `${n}.0` : String(n));
 
 export const t = {
-  appName: 'Duo Linggo',
+  appName: 'InggrisKu',
   nav: { learn: 'Belajar', review: 'Ulang', dict: 'Kamus', profile: 'Profil' },
   common: {
     check: 'Periksa',

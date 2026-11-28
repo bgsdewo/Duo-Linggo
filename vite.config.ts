@@ -16,8 +16,8 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['icons/icon.svg'],
       manifest: {
-        name: 'Duo Linggo – Belajar Bahasa Inggris',
-        short_name: 'Duo Linggo',
+        name: 'InggrisKu – Belajar Bahasa Inggris',
+        short_name: 'InggrisKu',
         description: 'Belajar bahasa Inggris A1–C2, IELTS & TOEFL. Offline.',
         lang: 'id',
         start_url: '.',
